@@ -1,7 +1,0 @@
-n_layer: 4
-n_head: 4
-n_embd: 160
-block_size: 156
-bias: true
-vocab_size: 137
-dropout: 0.1
