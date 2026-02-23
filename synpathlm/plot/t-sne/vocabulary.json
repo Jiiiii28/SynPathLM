@@ -1,0 +1,700 @@
+{
+  "metadata": {
+    "total_tokens": 118,
+    "vocab_size_original": 138,
+    "description": "Vocabulary for t-SNE visualization of SynPathLM embeddings"
+  },
+  "categories_summary": {
+    "element": 87,
+    "number": 10,
+    "special": 5,
+    "operation": 5,
+    "reaction_type": 3,
+    "other": 1,
+    "punctuation": 7
+  },
+  "tokens": [
+    {
+      "token": "Si",
+      "id": 0,
+      "category": "element",
+      "element_group": "metalloid"
+    },
+    {
+      "token": "C",
+      "id": 1,
+      "category": "element",
+      "element_group": "nonmetal"
+    },
+    {
+      "token": "Pb",
+      "id": 2,
+      "category": "element",
+      "element_group": "post_transition"
+    },
+    {
+      "token": "I",
+      "id": 3,
+      "category": "element",
+      "element_group": "nonmetal"
+    },
+    {
+      "token": "Br",
+      "id": 4,
+      "category": "element",
+      "element_group": "nonmetal"
+    },
+    {
+      "token": "Cl",
+      "id": 5,
+      "category": "element",
+      "element_group": "nonmetal"
+    },
+    {
+      "token": "Eu",
+      "id": 6,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "O",
+      "id": 7,
+      "category": "element",
+      "element_group": "nonmetal"
+    },
+    {
+      "token": "Fe",
+      "id": 8,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Sb",
+      "id": 9,
+      "category": "element",
+      "element_group": "metalloid"
+    },
+    {
+      "token": "In",
+      "id": 10,
+      "category": "element",
+      "element_group": "post_transition"
+    },
+    {
+      "token": "S",
+      "id": 11,
+      "category": "element",
+      "element_group": "nonmetal"
+    },
+    {
+      "token": "N",
+      "id": 12,
+      "category": "element",
+      "element_group": "nonmetal"
+    },
+    {
+      "token": "U",
+      "id": 13,
+      "category": "element",
+      "element_group": "actinide"
+    },
+    {
+      "token": "Mn",
+      "id": 14,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Lu",
+      "id": 15,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Se",
+      "id": 16,
+      "category": "element",
+      "element_group": "nonmetal"
+    },
+    {
+      "token": "Tl",
+      "id": 17,
+      "category": "element",
+      "element_group": "post_transition"
+    },
+    {
+      "token": "Hf",
+      "id": 18,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Ir",
+      "id": 19,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Ca",
+      "id": 20,
+      "category": "element",
+      "element_group": "alkaline_earth"
+    },
+    {
+      "token": "Ta",
+      "id": 21,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Cr",
+      "id": 22,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "K",
+      "id": 23,
+      "category": "element",
+      "element_group": "alkali_metal"
+    },
+    {
+      "token": "Pm",
+      "id": 24,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Mg",
+      "id": 25,
+      "category": "element",
+      "element_group": "alkaline_earth"
+    },
+    {
+      "token": "Zn",
+      "id": 26,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Cu",
+      "id": 27,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Sn",
+      "id": 28,
+      "category": "element",
+      "element_group": "post_transition"
+    },
+    {
+      "token": "Ti",
+      "id": 29,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "B",
+      "id": 30,
+      "category": "element",
+      "element_group": "metalloid"
+    },
+    {
+      "token": "W",
+      "id": 31,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "P",
+      "id": 32,
+      "category": "element",
+      "element_group": "nonmetal"
+    },
+    {
+      "token": "H",
+      "id": 33,
+      "category": "element",
+      "element_group": "nonmetal"
+    },
+    {
+      "token": "Pd",
+      "id": 34,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "As",
+      "id": 35,
+      "category": "element",
+      "element_group": "metalloid"
+    },
+    {
+      "token": "Co",
+      "id": 36,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Np",
+      "id": 37,
+      "category": "element",
+      "element_group": "actinide"
+    },
+    {
+      "token": "Tc",
+      "id": 38,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Hg",
+      "id": 39,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Pu",
+      "id": 40,
+      "category": "element",
+      "element_group": "actinide"
+    },
+    {
+      "token": "Al",
+      "id": 41,
+      "category": "element",
+      "element_group": "post_transition"
+    },
+    {
+      "token": "Tm",
+      "id": 42,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Tb",
+      "id": 43,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Ho",
+      "id": 44,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Nb",
+      "id": 45,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Ge",
+      "id": 46,
+      "category": "element",
+      "element_group": "metalloid"
+    },
+    {
+      "token": "Zr",
+      "id": 47,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Cd",
+      "id": 48,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "V",
+      "id": 49,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Sr",
+      "id": 50,
+      "category": "element",
+      "element_group": "alkaline_earth"
+    },
+    {
+      "token": "Ni",
+      "id": 51,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Rh",
+      "id": 52,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Th",
+      "id": 53,
+      "category": "element",
+      "element_group": "actinide"
+    },
+    {
+      "token": "Na",
+      "id": 54,
+      "category": "element",
+      "element_group": "alkali_metal"
+    },
+    {
+      "token": "Ru",
+      "id": 55,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "La",
+      "id": 56,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Re",
+      "id": 57,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Y",
+      "id": 58,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Er",
+      "id": 59,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Ce",
+      "id": 60,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Pt",
+      "id": 61,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Ga",
+      "id": 62,
+      "category": "element",
+      "element_group": "post_transition"
+    },
+    {
+      "token": "Li",
+      "id": 63,
+      "category": "element",
+      "element_group": "alkali_metal"
+    },
+    {
+      "token": "Cs",
+      "id": 64,
+      "category": "element",
+      "element_group": "alkali_metal"
+    },
+    {
+      "token": "F",
+      "id": 65,
+      "category": "element",
+      "element_group": "nonmetal"
+    },
+    {
+      "token": "Ba",
+      "id": 66,
+      "category": "element",
+      "element_group": "alkaline_earth"
+    },
+    {
+      "token": "Te",
+      "id": 67,
+      "category": "element",
+      "element_group": "metalloid"
+    },
+    {
+      "token": "Mo",
+      "id": 68,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Gd",
+      "id": 69,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Pr",
+      "id": 70,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Bi",
+      "id": 71,
+      "category": "element",
+      "element_group": "post_transition"
+    },
+    {
+      "token": "Sc",
+      "id": 72,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Ag",
+      "id": 73,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Rb",
+      "id": 74,
+      "category": "element",
+      "element_group": "alkali_metal"
+    },
+    {
+      "token": "Dy",
+      "id": 75,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Yb",
+      "id": 76,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Nd",
+      "id": 77,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Au",
+      "id": 78,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Os",
+      "id": 79,
+      "category": "element",
+      "element_group": "transition_metal"
+    },
+    {
+      "token": "Sm",
+      "id": 81,
+      "category": "element",
+      "element_group": "lanthanide"
+    },
+    {
+      "token": "Be",
+      "id": 82,
+      "category": "element",
+      "element_group": "alkaline_earth"
+    },
+    {
+      "token": "Ac",
+      "id": 83,
+      "category": "element",
+      "element_group": "actinide"
+    },
+    {
+      "token": "Am",
+      "id": 94,
+      "category": "element",
+      "element_group": "actinide"
+    },
+    {
+      "token": "Cm",
+      "id": 95,
+      "category": "element",
+      "element_group": "actinide"
+    },
+    {
+      "token": "Cf",
+      "id": 97,
+      "category": "element",
+      "element_group": "actinide"
+    },
+    {
+      "token": "No",
+      "id": 101,
+      "category": "element",
+      "element_group": "actinide"
+    },
+    {
+      "token": "0",
+      "id": 103,
+      "category": "number"
+    },
+    {
+      "token": "1",
+      "id": 104,
+      "category": "number"
+    },
+    {
+      "token": "2",
+      "id": 105,
+      "category": "number"
+    },
+    {
+      "token": "3",
+      "id": 106,
+      "category": "number"
+    },
+    {
+      "token": "4",
+      "id": 107,
+      "category": "number"
+    },
+    {
+      "token": "5",
+      "id": 108,
+      "category": "number"
+    },
+    {
+      "token": "6",
+      "id": 109,
+      "category": "number"
+    },
+    {
+      "token": "7",
+      "id": 110,
+      "category": "number"
+    },
+    {
+      "token": "8",
+      "id": 111,
+      "category": "number"
+    },
+    {
+      "token": "9",
+      "id": 112,
+      "category": "number"
+    },
+    {
+      "token": "<target>",
+      "id": 113,
+      "category": "special",
+      "special_type": "structure_marker"
+    },
+    {
+      "token": "<precursors>",
+      "id": 114,
+      "category": "special",
+      "special_type": "structure_marker"
+    },
+    {
+      "token": "<type>",
+      "id": 115,
+      "category": "special",
+      "special_type": "structure_marker"
+    },
+    {
+      "token": "<operations>",
+      "id": 116,
+      "category": "special",
+      "special_type": "operation_marker"
+    },
+    {
+      "token": "<end>",
+      "id": 117,
+      "category": "special",
+      "special_type": "end_marker"
+    },
+    {
+      "token": "dry",
+      "id": 118,
+      "category": "operation"
+    },
+    {
+      "token": "calcin",
+      "id": 119,
+      "category": "operation"
+    },
+    {
+      "token": "null",
+      "id": 120,
+      "category": "operation"
+    },
+    {
+      "token": "solution",
+      "id": 121,
+      "category": "reaction_type"
+    },
+    {
+      "token": "solid-state",
+      "id": 122,
+      "category": "reaction_type"
+    },
+    {
+      "token": "sol-gel",
+      "id": 123,
+      "category": "reaction_type"
+    },
+    {
+      "token": "sinter",
+      "id": 124,
+      "category": "operation"
+    },
+    {
+      "token": "anneal",
+      "id": 125,
+      "category": "operation"
+    },
+    {
+      "token": "z",
+      "id": 128,
+      "category": "other"
+    },
+    {
+      "token": ".",
+      "id": 129,
+      "category": "punctuation"
+    },
+    {
+      "token": "(",
+      "id": 130,
+      "category": "punctuation"
+    },
+    {
+      "token": ")",
+      "id": 131,
+      "category": "punctuation"
+    },
+    {
+      "token": ",",
+      "id": 133,
+      "category": "punctuation"
+    },
+    {
+      "token": " ",
+      "id": 134,
+      "category": "punctuation"
+    },
+    {
+      "token": "|",
+      "id": 136,
+      "category": "punctuation"
+    },
+    {
+      "token": ":",
+      "id": 137,
+      "category": "punctuation"
+    }
+  ]
+}

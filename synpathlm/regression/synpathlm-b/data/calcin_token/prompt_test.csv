@@ -1,0 +1,1197 @@
+prompt,target
+<target> K0.5Na0.5Nb0.95V0.05O3 <precursors> K2CO3 | Na2CO3 | Nb2O5 | V2O5 <type>,900
+<target> Ba0.6La0.4CoO3 <precursors> BaCO3 | Co3O4 | La2O3 <type>,1100
+<target> Fe0.95Zn0.05Bi1.1O3 <precursors> Bi2O3 | Fe2O3 | ZnO <type>,720
+<target> Ba2Fe10Co0.6Cu0.8Zn0.6O22 <precursors> BaCO3 | Co2O3 | CuO | Fe2O3 | ZnO <type>,1100
+<target> Na0.5Mg0.333La0.5Nb0.667O3 <precursors> La2O3 | MgO | Na2CO3 | Nb2O5 <type>,1200
+<target> Ba4Ti11ZnO27 <precursors> BaCO3 | TiO2 | ZnO <type>,1000
+<target> Sr0.762Y0.4Ti0.762O3 <precursors> SrCO3 | TiO2 | Y2O3 <type>,1250
+<target> BaCa5.73P4O17 <precursors> BaCO3 | CaCO3 | PH6NO4 <type>,1350
+<target> BaTh0.8Yb0.2O3 <precursors> BaCO3 | ThO2 | Yb2O3 <type>,1100
+<target> Ba0.333La0.667Mn0.9Sb0.1O3 <precursors> BaCO3 | La2O3 | MnO2 | Sb2O5 <type>,1100
+<target> Ba0.97Eu0.03Y2Si3O10 <precursors> BaCO3 | Eu2O3 | SiO2 | Y2O3 <type>,1300
+<target> VPb2BiO6 <precursors> Bi2O3 | PbO | V2O5 <type>,710
+<target> Na0.08Yb0.12Co2O4 <precursors> Co3O4 | Na2CO3 | Yb2(CO3)3 <type>,880
+<target> Ca0.375Pr0.35La0.275MnO3 <precursors> CaCO3 | La2O3 | MnO2 | Pr6O11 <type>,1200
+<target> Ba0.22TaO3 <precursors> BaCO3 | Ta2O5 <type>,1200
+<target> Ba0.7Sr0.3Ti0.995Ni0.005O2.995 <precursors> BaCO3 | NiO | SrCO3 | TiO2 <type>,1100
+<target> Na0.5BaTi2Bi0.5O6 <precursors> BaCO3 | Bi2O3 | NaCO3 | TiO2 <type>,900
+<target> AgAlO2 <precursors> AgNO3 | Al2O3 <type>,1050
+<target> Fe2NiO4 <precursors> Fe2O3 | Ni(NO3)2 <type>,800
+<target> V2Cu0.5Bi6.5O15 <precursors> Bi2O3 | CuO | V2O5 <type>,750
+<target> Sr0.15Ca0.85Mn0.95Sb0.05O3 <precursors> CaCO3 | Mn3O4 | Sb2O3 | SrCO3 <type>,1000
+<target> Na0.85CoO2 <precursors> Co3O4 | Na2Co3 <type>,850
+<target> BaDy0.16Ti0.9Sn0.1O3.24 <precursors> BaCO3 | Dy2O3 | SnO2 | TiO2 <type>,1200
+<target> Li4La0.1Ti4.9O12 <precursors> La(NO3)3 | Li2CO3 | TiO2 <type>,850
+<target> K0.036Na0.164Li0.6TiBi0.2O3 <precursors> Bi2O3 | K2CO3 | Li2CO3 | Na2CO3 | TiO2 <type>,850
+<target> Ba0.85Zr0.1Ti0.89Cu0.01C0.15Bi0.02O3 <precursors> BaCO3 | Bi2O3 | CuO | TiO2 | ZrO2 <type>,900
+<target> Ca0.8Mg0.8La0.2Ti3Al7.2O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 | TiO2 <type>,1500
+<target> Eu16Sm16O48 <precursors> Eu2O3 | Sm2O3 <type>,1200
+<target> Ba0.29Ti0.322Fe0.646Ni0.032Bi0.71O3 <precursors> BaCO3 | Bi2O3 | Fe2O3 | NiO | TiO2 <type>,850
+<target> Sr0.46Ca0.54Gd0.06Eu0.01WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type>,900
+<target> Y2Ti0.8Sn1.2O7 <precursors> SnO2 | TiO2 | Y2O3 <type>,1500
+<target> Na0.12Y0.48Co2O4 <precursors> Co3O4 | Na2CO3 | Y2(CO3)3 <type>,880
+<target> Na0.6Sr0.4Ti0.3Nb0.6Sn0.1O3 <precursors> Na2CO3 | Nb2O5 | SnO2 | SrCO3 | TiO2 <type>,1250
+<target> Na3Zr1.8Nb0.16Si2PO12 <precursors> Na3PO4 | Nb2O5 | SiO2 | ZrO2 <type>,1100
+<target> CaTi3.8Nb0.2Cu3O12.1 <precursors> CaCO3 | CuO | NbH25(C2O)5 | TiO2 <type>,1000
+<target> SrFe16Co2O27 <precursors> CoCO3 | Fe2O3 | SrCO3 <type>,1200
+<target> Lu0.97Nd0.03TaO4 <precursors> Lu2O3 | Nd2O3 | Ta2O5 <type>,1500
+<target> BaTi0.92Ni0.08O3 <precursors> BaCO3 | NiO | TiO2 <type>,1200
+<target> Fe2Ni0.44Zn0.56O4 <precursors> Fe2O3 | NiO | ZnO <type>,900
+<target> Li1.65Mg3AlSi4.95O14.225F2 <precursors> Al2O3 | Li2CO3 | MgF2 | MgO | SiO2 <type>,900
+<target> Lu1.8Nd1.2Al5O12 <precursors> Al2O3 | Lu2O3 | Nd2O3 <type>,800
+<target> BaCr2O4 <precursors> BaCO3 | Cr2O3 <type>,1200
+<target> RhCuO2 <precursors> CuO | Rh2O3 <type>,930
+<target> Na2P30O76 <precursors> Na2CO3 | PH6NO4 <type>,900
+<target> Ba0.5Sr0.5YFe0.25Co1.75O5 <precursors> Ba(NO3)2 | Co(NO3)2 | Fe(NO3)3 | Sr(NO3)2 | Y(NO3)3 <type>,600
+<target> LiMn0.8Co0.2Ni0.8O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Li2MnO3 <precursors> LiNO3 | Mn2O3 <type>,800
+<target> Sr3.1Y0.9RhCo3O10.5 <precursors> Co3O4 | Rh2O3 | SrCO3 | Y2O3 <type>,1100
+<target> Fe1.15Ni0.76Zn0.24O2.725 <precursors> Fe2O3 | NiO | ZnO <type>,950
+<target> Zr0.752Ti0.06Nb0.02Pb0.99Sn0.188O3 <precursors> Nb2O5 | PbO | SnO2 | TiO2 | ZrO2 <type>,900
+<target> Li6.4Ce0.6La2.4Zr2O12 <precursors> CeO2 | La(HO)3 | Li2CO3 | ZrO2 <type>,1000
+<target> Ba1.85GdNd0.15Cu3O7 <precursors> BaCO3 | CuO | Gd2O3 | Nd2O3 <type>,840
+<target> Ba0.75Sr0.25Ti0.975O3 <precursors> BaCO3 | SrCO3 | TiO2 <type>,1080
+<target> Sr2MoCrO6 <precursors> Cr2O3 | MoO3 | SrCO3 <type>,800
+<target> La0.1Cr0.1Fe0.9Bi0.9O3 <precursors> Bi2O3 | Cr2O3 | Fe2O3 | La2O3 <type>,825
+<target> Lu3Cr0.025Al4.975O12 <precursors> Al2O3 | Cr2O3 | Lu2O3 <type>,600
+<target> Ba0.8MgLa0.2O3 <precursors> BaCO3 | La2O3 | MgO <type>,950
+<target> Ba6Ti2Ta8O30 <precursors> BaCO3 | Ta2O5 | TiO2 <type>,1200
+<target> Ba0.2Sr0.8TiO3 <precursors> Ba(NO3)2 | Sr(NO3)2 | TiO2 <type>,1050
+<target> Sr2.85Dy0.15Ti2O7 <precursors> Dy2O3 | SrCO3 | TiO2 <type>,1200
+<target> Ca0.2Mg0.6La0.8Ti3Al7.4O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 | TiO2 <type>,1500
+<target> Y2GaSbO7 <precursors> Ga2O3 | Sb2O5 | Y2O3 <type>,1320
+<target> Ba0.8La0.133Ti0.8Sn0.2O3 <precursors> BaCO3 | La2O3 | SnO2 | TiO2 <type>,900
+<target> LaMn1.4Bi0.2O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type>,1000
+<target> Mn2.19Fe0.15Ni0.66O4 <precursors> Fe(NO3)3 | Mn(NO3)2 | Ni(NO3)2 <type>,700
+<target> SrEr0.002Ti4Bi3.998O15 <precursors> Bi2O3 | Er2O3 | SrCO3 | TiO2 <type>,850
+<target> Ca0.3La0.63Y0.07MnO3 <precursors> CaCO3 | La2O3 | MnCO3 | Y2O3 <type>,950
+<target> BaMg0.9Zr1.8Fe8.4Zn0.9O19 <precursors> BaCO3 | Fe2O3 | MgO | ZnO | ZrO2 <type>,1000
+<target> Sr0.6La0.4Fe0.4Ga0.6O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | SrCO3 <type>,1000
+<target> Li0.08NbAg0.92O3 <precursors> Ag2O | Li2CO3 | Nb2O5 <type>,850
+<target> TbWO4 <precursors> H2WO4 | Tb4O7 <type>,800
+<target> BaSr2V2O7 <precursors> BaCO3 | SrCO3 | V2O5 <type>,1000
+<target> LiMn0.333Co0.125Ni0.333Al0.208O2 <precursors> Al(NO3)3 | CoH3(CO)2 | LiH3(CO)2 | MnH3(CO)2 | NiH3(CO)2 <type>,900
+<target> Ba0.29Ti0.294Fe0.703Ni0.004Bi0.71O3 <precursors> BaCO3 | Bi2O3 | Fe2O3 | NiO | TiO2 <type>,850
+<target> Ba0.32Sr2V2O7 <precursors> BaCO3 | SrCO3 | V2O5 <type>,1000
+<target> LiFePO4 <precursors> Fe(CO2)2 | LiH3(CO)2 | PH6NO4 <type>,700
+<target> Sr2MoCr0.5Fe0.5O6 <precursors> Cr2O3 | Fe2O3 | MoO3 | SrCO3 <type>,900
+<target> Li0.4Lu0.4Mo2Ag0.6O8 <precursors> AgNO3 | Li2CO3 | Lu2O3 | Mo2O3 <type>,750
+<target> Na0.005CaCe0.005La2B10O19 <precursors> B(HO)3 | CaCO3 | CeO2 | La2O3 | Na2CO3 <type>,1000
+<target> LiFe0.1Ni0.9O2 <precursors> Fe(NO3)3 | LiNO3 | Ni(NO3)2 <type>,750
+<target> Nd0.6La0.4Ti3Bi3O12 <precursors> Bi2O3 | La2O3 | Nd2O3 | TiO2 <type>,800
+<target> Ca2.8Eu0.2Nb2Sn3O14 <precursors> CaCO3 | Eu2O3 | Nb2O5 | SnO2 <type>,1300
+<target> Na2Mg2Ti6O14 <precursors> MgH6(CO)4 | NaH3(CO)2 | TiO2 <type>,800
+<target> Sr0.8Gd0.2Mn0.2Co0.8O3 <precursors> Co3O4 | Gd2O3 | Mn2O3 | SrCO3 <type>,1000
+<target> Ca0.2La0.8Cr0.84Co0.1Cu0.06O3 <precursors> CaCO3 | Co3O4 | Cr2O3 | CuO | La2O3 <type>,1000
+<target> FeZn2InO5 <precursors> Fe2O3 | In2O3 | ZnO <type>,1000
+<target> La10AlSi5O27 <precursors> Al(NO3)3 | La2O3 | SiO2 <type>,750
+<target> Sr0.196La0.784MnO3 <precursors> La2O3 | Mn2O3 | SrCO3 <type>,1000
+<target> BaEu0.02Zr0.98O3 <precursors> BaCO3 | Eu2O3 | ZrO2 <type>,1300
+<target> Co91Ni <precursors> Co(NO3)2 | Co3O4 | NiO <type>,1150
+<target> Ti0.045Nb0.637Zn0.318PbO3 <precursors> Nb2O5 | PbO | TiO2 | ZnO <type>,800
+<target> Y0.5VBi0.5O4 <precursors> Bi2O3 | VH4NO3 | Y2O3 <type>,800
+<target> Ba0.5La0.5Ti0.3Mn0.7O3 <precursors> BaCO3 | La2O3 | MnO2 | TiO2 <type>,1350
+<target> Ba1.92Eu0.08B2O5 <precursors> B(HO)3 | BaCO3 | Eu2O3 <type>,800
+<target> Ce0.075Ti3.98Ta0.02Mn0.01C0.01Bi4O15.03 <precursors> Bi2O3 | CeO2 | MnCO3 | Ta2O5 | TiO2 <type>,800
+<target> Sr0.18La0.82Fe0.025Co0.975O3 <precursors> Co3O4 | Fe | La2O3 | SrCO3 <type>,980
+<target> LaFe0.2Ni0.8O3 <precursors> Fe2O3 | La2O3 | NiO <type>,1200
+<target> Sr0.17Ca0.83Mn0.95Sb0.05O3 <precursors> CaCO3 | Mn3O4 | Sb2O3 | SrCO3 <type>,1000
+<target> CaMg0.01Zr0.99O3 <precursors> CaCO3 | Mg5H2(C2O7)2 | ZrO2 <type>,1350
+<target> K0.4Ti0.2Mn0.8O2 <precursors> K2CO3 | Mn2O3 | TiO2 <type>,1000
+<target> Na3.12Fe2.44P4O14 <precursors> Fe(CO2)2 | Na2CO3 | PH9(NO2)2 <type>,300
+<target> Sr3LaFe3O10 <precursors> Fe2O3 | La2O3 | SrCO3 <type>,1200
+<target> Ca0.2Gd0.8CoO3 <precursors> CaCO3 | Co3O4 | Gd2O3 <type>,1000
+<target> Y3Fe4.7In0.3O12 <precursors> Fe2O3 | In2O3 | Y2O3 <type>,1350
+<target> TaInBi2O7 <precursors> Bi2O3 | In2O3 | Ta2O5 <type>,1320
+<target> Zr0.8TiTa0.133Zn0.067O4 <precursors> Ta2O5 | TiO2 | ZnO | ZrO2 <type>,1050
+<target> Ho0.9Pr0.1FeO3 <precursors> Fe2O3 | Ho2O3 | Pr6O11 <type>,1400
+<target> SrTa0.1Co0.9O3 <precursors> Co3O4 | SrCO3 | Ta2O5 <type>,1000
+<target> Sr0.4Pr0.6CoO3 <precursors> Co3O4 | Pr6O11 | SrCO3 <type>,1000
+<target> Ca1.6BO3Cl <precursors> B(HO)3 | CaCO3 | CaCl2 <type>,900
+<target> LiCo0.8O2 <precursors> Co(HO)2 | Li2CO3 <type>,900
+<target> Sr0.6Gd0.4Fe0.2Co0.8O3 <precursors> Co3O4 | Fe2O3 | Gd2O3 | SrCO3 <type>,1000
+<target> Fe2SiO4 <precursors> Fe2O3 | SiO2 <type>,400
+<target> Na0.5Sm0.03La0.5Ti7Bi7.97O27 <precursors> Bi2O3 | La2O3 | Na2CO3 | Sm2O3 | TiO2 <type>,780
+<target> Zn0.98Sn0.02O <precursors> SnO2 | ZnO <type>,1000
+<target> NaSrBO3 <precursors> B(HO)3 | Na2CO3 | SrCO3 <type>,850
+<target> BaTi0.4Ga0.3Sb0.3O3 <precursors> BaCO3 | Ga2O3 | Sb2O3 | TiO2 <type>,1320
+<target> Ba0.37Nb2Pb0.63O6 <precursors> BaCO3 | Nb2O5 | PbO <type>,1200
+<target> Ca0.5La0.4MnBi0.1O3 <precursors> Bi2O3 | CaCO3 | La2O3 | MnO2 <type>,700
+<target> Ba0.94Ca0.06Ti0.96Sn0.04O3 <precursors> BaCO3 | CaCO3 | SnO2 | TiO2 <type>,1050
+<target> KBa0.99Eu0.01BP2O8 <precursors> B(HO)3 | BaCO3 | Eu2O3 | K2CO3 | PH6NO4 <type>,900
+<target> Sr0.02Gd0.06Ce0.9Y0.02O2 <precursors> CeO2 | Gd2O3 | SrCO3 | Y2O3 <type>,600
+<target> Sr0.4Pr0.06La0.54MnO3 <precursors> La2O3 | MnO2 | Pr2O3 | SrCO3 <type>,900
+<target> LiMn0.2Co0.2Ni0.4O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> CaGd0.4W4O16 <precursors> CaCO3 | Gd2O3 | WO3 <type>,1000
+<target> Lu0.02Gd2SiO5 <precursors> Gd2O3 | Lu2O3 | SiO2 <type>,300
+<target> Li2MnO3 <precursors> Li2CO3 | MnCO3 <type>,700
+<target> Er1.8Nd0.2Mo4O15 <precursors> Er2O3 | MoO3 | Nd2O3 <type>,600
+<target> BaSrCa0.07Gd0.93Cu3O7 <precursors> BaCO3 | CaCO3 | CuO | Gd2O3 | SrCO3 <type>,950
+<target> Sr3Ti2O7 <precursors> SrCO3 | TiO2 <type>,1100
+<target> Ba0.6Mg0.466La0.4Nb0.534O3 <precursors> BaCO3 | La2O3 | MgO | Nb2O5 <type>,1200
+<target> Ba0.8La0.2InO3 <precursors> BaCO3 | In2O3 | La2O3 <type>,1100
+<target> Mn0.58Fe2.05Zn0.37O4 <precursors> Fe2O3 | MnCO3 | ZnO <type>,900
+<target> Ba4La2Ti4Ta6O30 <precursors> BaCO3 | La2O3 | Ta2O5 | TiO2 <type>,1260
+<target> Lu0.2NbAl0.8O4 <precursors> Al2O3 | Lu2O3 | Nb2O5 <type>,1350
+<target> K0.5Na0.5Nb0.96Fe0.04O3 <precursors> Fe2O3 | K2CO3 | Na2CO3 | Nb2O5 <type>,850
+<target> CaMg0.333Nb0.667O3 <precursors> CaCO3 | MgO | Nb2O5 <type>,1300
+<target> NaTa0.97Cr0.03O3 <precursors> Cr2O3 | Na2CO3 | Ta2O5 <type>,900
+<target> Ba4.2Nd9.2Ti18O54 <precursors> BaCO3 | Nd2O3 | TiO2 <type>,1250
+<target> LiMn1.35Ni0.5Si0.15O4 <precursors> LiH3CO2 | MnH9(CO)6 | Ni(NO3)2 | SiH20(C2O)4 <type>,900
+<target> Sr0.97Ti0.97Nb0.03Ag0.03O3 <precursors> NbAgO3 | SrTiO3 <type>,970
+<target> Li4Ti4.85Bi0.15O12 <precursors> Bi2O3 | Li2CO3 | TiO2 <type>,850
+<target> Sr0.1La0.9FeO3 <precursors> Fe2O3 | La2O3 | SrCO3 <type>,1100
+<target> Sr0.46Ca0.54Gd0.08Eu0.1WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type>,900
+<target> Li2Al2SiO6 <precursors> Al(HO)3 | LiHO | Si(HO)3 <type>,800
+<target> ScW2O8 <precursors> Sc2O3 | WO3 <type>,1200
+<target> Nb4Pb3O13 <precursors> Nb2O5 | Pb3O4 <type>,800
+<target> Sr0.05La0.01Zr0.53Ti0.47Pb0.94O3 <precursors> La2O3 | Pb3O4 | SrCO3 | TiO2 | ZrO2 <type>,800
+<target> La0.08Zr0.637Ti0.343Pb0.92O3 <precursors> La2O3 | PbO | TiO2 | ZrO2 <type>,1050
+<target> Cr0.97CuGe0.03O2 <precursors> Cr2O3 | CuO | GeO2 <type>,900
+<target> Nd0.1Ce0.9O1.95 <precursors> Ce(NO3)3 | Nd(NO3)3 <type>,700
+<target> Lu2.5Sc0.5Al5O12 <precursors> Al2O3 | Lu2O3 | Sc2O3 <type>,1500
+<target> Lu0.727La0.273Mn2O5 <precursors> La2O3 | Lu2O3 | MnO2 <type>,1000
+<target> LaCr0.9Ir0.1O3 <precursors> Cr2O3 | IrO2 | La2O3 <type>,1200
+<target> Ca0.4La0.6Ti3Al8O18 <precursors> Al2O3 | CaCO3 | La2O3 | TiO2 <type>,1500
+<target> Zn0.8Bi1.8Sb1.4O7 <precursors> Bi2O3 | Sb2O3 | ZnO <type>,800
+<target> BaY0.1Zr0.9O3 <precursors> BaCO3 | Y2O3 | ZrO2 <type>,1500
+<target> Na0.8Ni0.6Sb0.4O2 <precursors> Na2CO3 | NiO | Sb2O3 <type>,1100
+<target> Li3NbO4 <precursors> Li2CO3 | Nb2O5 <type>,800
+<target> Na0.8CaEu0.8La2B10O19 <precursors> B(HO)3 | CaCO3 | Eu2O3 | La2O3 | Na2CO3 <type>,1000
+<target> Na0.3Ca2.7Co2O6 <precursors> CaCO3 | Co3O4 | Na2CO3 <type>,1000
+<target> Ba0.2Sr0.8Nb0.5Fe0.5O3 <precursors> BaCO3 | Fe2O3 | Nb2O5 | SrCO3 <type>,1100
+<target> Na0.706CoO2 <precursors> Co3O4 | Na2CO3 <type>,800
+<target> Sr1.98Sm0.02SnO4 <precursors> Sm2O3 | SnO2 | SrCO3 <type>,900
+<target> La0.04Zr0.515Ti0.475Pb0.96O3 <precursors> La2O3 | PbO | TiO2 | ZrO2 <type>,800
+<target> Sr0.5Ca0.5FeO2.5 <precursors> CaCO3 | Fe2O3 | SrCO3 <type>,900
+<target> K0.495Na0.495Sr0.005NbO3 <precursors> K2CO3 | Na2CO3 | Nb2O5 | SrCO3 <type>,800
+<target> Li0.3Ba2Ca2Cu3Tl1.4O10 <precursors> Ba2Ca2Cu3O7 | Li2O | Tl2O3 <type>,900
+<target> Ba0.62Ti0.496Nb1.24Zn0.62O4.948 <precursors> BaCO3 | Nb2O5 | TiO2 | ZnO <type>,1110
+<target> Sr8La4Ti11Mn0.25Ga0.75O38 <precursors> Ga2O3 | La2O3 | Mn2O3 | SrCO3 | TiO2 <type>,1000
+<target> MgCeFeBiO6 <precursors> Bi2O3 | CeO2 | Fe2O3 | MgO <type>,1100
+<target> LiTi1.5Zn0.5O4 <precursors> Li2CO3 | TiO2 | ZnO <type>,850
+<target> Ca0.9Dy0.05MnBi0.05O3 <precursors> Bi2O3 | CaCO3 | Dy2O3 | MnO2 <type>,1150
+<target> Sr2Eu0.4La0.6Ga3Ge3O14 <precursors> Eu2O3 | Ga2O3 | GeO2 | La2O3 | SrCO3 <type>,1250
+<target> CaYb0.6Y0.4AlO4 <precursors> Al2O3 | CaCO3 | Y2O3 | Yb2O3 <type>,1000
+<target> MgTi3Al2O10 <precursors> Al2O3 | MgO | TiO2 <type>,1200
+<target> Mg0.333Nb0.667PbO3 <precursors> MgO | Nb2O5 | PbO <type>,800
+<target> BaYb0.038Ti0.925Nb0.038O3 <precursors> BaCO3 | Nb2O5 | TiO2 | Yb2O3 <type>,1100
+<target> Zr0.931Ti0.049Nb0.02Pb1.03O3 <precursors> Nb2O5 | Pb3O4 | TiO2 | ZrO2 <type>,850
+<target> Lu0.6LaSc4B4O12 <precursors> B2O3 | La2O3 | Lu2O3 | Sc2O3 <type>,1000
+<target> Eu0.05ZrTa0.05O2 <precursors> Eu2O3 | Ta2O5 | ZrO2 <type>,1350
+<target> Li0.48La0.51TiO3 <precursors> La2O3 | Li2CO3 | TiO2 <type>,800
+<target> Eu0.14Y1.83Bi0.03O3 <precursors> Bi2O3 | Eu2O3 | Y2O3 <type>,1300
+<target> Ba0.94Zr0.13Ti0.87Cd0.06O3 <precursors> BaCO3 | CdO | TiO2 | ZrO2 <type>,1200
+<target> BaMg0.333Ti0.083TaW0.083O3 <precursors> BaCO3 | Mg5H2(C2O7)2 | Ta2O5 | TiO2 | WO3 <type>,1200
+<target> Tb0.6Eu0.4B7PbO13 <precursors> B(HO)3 | Eu2O3 | PbO | Tb4O7 <type>,780
+<target> K2WO4 <precursors> K2CO3 | WO3 <type>,550
+<target> Ca0.4Mg0.4La0.6Al10.6O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 <type>,1500
+<target> LiMnCo0.4O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 <type>,900
+<target> Ba0.96La0.04Ti0.495Nb0.248Fe0.248O3 <precursors> BaCO3 | Fe2O3 | La2O3 | Nb2O5 | TiO2 <type>,1100
+<target> CaLaTiGaO6 <precursors> CaCO3 | GaO2 | La2O3 | TiO2 <type>,1200
+<target> SrLaGaO3 <precursors> Ga2O3 | La2O3 | SrCO3 <type>,1000
+<target> Sr0.8La0.2Ti0.5Mn0.5O3 <precursors> La2O3 | MnCO3 | SrCO3 | TiO2 <type>,1000
+<target> Sr0.3La0.7Cr0.5Mn0.5O3 <precursors> Cr2O3 | La2O3 | MnCO3 | SrCO3 <type>,1650
+<target> Tb0.97Eu0.03B7PbO13 <precursors> B(HO)3 | Eu2O3 | PbO | Tb4O7 <type>,780
+<target> BaTi0.4Sn0.6O3 <precursors> BaCO3 | SnO2 | TiO2 <type>,1300
+<target> SrMo0.92Ni0.08O4 <precursors> MoO3 | Ni | SrCO3 <type>,1200
+<target> LiCo0.15Ni0.8Al0.05O2 <precursors> Al2O3 | Co(NO3)2 | LiHO | Ni(HO)2 <type>,800
+<target> LiMn0.8Fe0.2PO4 <precursors> Fe(CO2)2 | LiP(HO2)2 | MnCO3 <type>,550
+<target> Ca0.925Ti4Cu3Bi0.05O12 <precursors> Bi2O3 | CaCO3 | CuO | TiO2 <type>,950
+<target> BaScFe11O19 <precursors> BaCO3 | Fe2O3 | Sc2O3 <type>,1250
+<target> Ba0.6Mg0.2La0.4Ga0.8O3 <precursors> BaCO3 | Ga2O3 | La2O3 | MgO <type>,950
+<target> NaW2In0.995Bi0.005O8 <precursors> Bi2O3 | In2O3 | Na2CO3 | WO3 <type>,900
+<target> Nd2MnCoO6 <precursors> Co2O3 | MnO2 | Nd2O3 <type>,1150
+<target> BaCa0.1Ce0.9O3 <precursors> BaH6(CO)4 | CaO | Ce(NO3)3 <type>,1050
+<target> Y1.6Si6O18 <precursors> SiO2 | Y2O3 <type>,1300
+<target> Ba0.3Nd0.014Ti0.3Fe0.7Bi0.686O3.03 <precursors> BaCO3 | Bi2O3 | Fe2O3 | Nd2O3 | TiO2 <type>,800
+<target> Sr0.23La0.77Mn0.7Cu0.3O3 <precursors> CuO | La(HO)3 | MnO | SrCO3 <type>,900
+<target> YCoO3 <precursors> CoO | Y2O3 <type>,1000
+<target> Ba5SmTi3V7O30 <precursors> BaCO3 | Sm2O3 | TiO2 | V2O5 <type>,950
+<target> Lu0.2Sc4B4O12 <precursors> B2O3 | Lu2O3 | Sc2O3 <type>,1000
+<target> Ba5EuTi3Nb7O30 <precursors> BaCO3 | Eu2O3 | Nb2O5 | TiO2 <type>,1000
+<target> Ba0.8Mg0.6La0.2Ga0.4O3 <precursors> BaCO3 | Ga2O3 | La2O3 | MgO <type>,950
+<target> Tb2GdGa5O12 <precursors> Ga2O3 | Gd2O3 | Tb2O3 <type>,1275
+<target> Gd0.2FeBi0.8O3 <precursors> Bi2O3 | Fe2O3 | Gd2O3 <type>,800
+<target> Ba0.94Ca0.06Dy0.16Ti0.9Sn0.1O3.24 <precursors> BaCO3 | CaCO3 | Dy2O3 | SnO2 | TiO2 <type>,1200
+<target> Sr2GdRuCu2O8 <precursors> Cu2O | Sr2GdRuO6 <type>,950
+<target> LaVO3 <precursors> La2O3 | V2O5 <type>,1000
+<target> La0.4MnBiO3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type>,1000
+<target> K3In3P4O16 <precursors> In2O3 | K2CO3 | PH6NO4 <type>,600
+<target> Ca0.2CuAl0.8O2 <precursors> Al2O3 | CaO | CuO <type>,800
+<target> Gd0.15Ce0.845Co0.005O2 <precursors> CeO2 | Co3O4 | Gd2O3 <type>,1250
+<target> Na0.4Li0.1Hf0.05Ti0.95Bi0.5O3 <precursors> Bi2O3 | HfO2 | Li2CO3 | Na2CO3 | TiO2 <type>,850
+<target> Ba4.99Eu0.01P3O12Cl <precursors> BaCO3 | BaCl2 | Eu2O3 | PH9(NO2)2 <type>,1100
+<target> Sr0.4Ca0.45MoO4 <precursors> CaCO3 | MoO3 | SrCO3 <type>,800
+<target> Sr0.94Pr0.06FeO3 <precursors> Fe2O3 | Pr6O11 | SrCO3 <type>,1300
+<target> LaMnBi0.4O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type>,1000
+<target> Ca0.95Yb0.05Nb0.02Mn0.98O3 <precursors> CaCO3 | MnO2 | Nb2O5 | Yb2O3 <type>,1200
+<target> Ca0.4Nd0.6MnO3 <precursors> CaCO3 | MnO2 | Nd2O3 <type>,900
+<target> Ta0.075Bi0.925O1.575 <precursors> Bi2O3 | Ta2O5 <type>,750
+<target> La10Al1.5Si4.5O27 <precursors> Al(NO3)3 | La2O3 | SiO2 <type>,750
+<target> BaFe0.3Co0.6Sn0.1O3 <precursors> BaCO3 | Co3O4 | Fe2O3 | SnO2 <type>,1100
+<target> Er0.1Si3Bi3.9O12 <precursors> Bi2O3 | Er2O3 | SiO2 <type>,850
+<target> Ba1.85Nd0.15YCu3O7 <precursors> BaCO3 | CuO | Nd2O3 | Y2O3 <type>,940
+<target> Gd0.95Ce0.05Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | CeO2 | Gd2O3 <type>,1100
+<target> BaCa0.2Y0.8Co4O7 <precursors> BaCO3 | CaCO3 | Co3O4 | Y2O3 <type>,1000
+<target> SrMn0.2Fe11.6Zn0.2O19 <precursors> Fe2O3 | MnCO3 | SrCO3 | ZnO <type>,1200
+<target> Li10Ti5Nb2O20 <precursors> Li2CO3 | Nb2O5 | TiO2 <type>,850
+<target> Pr0.002Ce0.01La0.988BSiO5 <precursors> B(HO)3 | CeO2 | La2O3 | Pr6O11 | SiO2 <type>,1175
+<target> SrLa0.25Ti4Bi3.75O15 <precursors> Bi2O3 | La2O3 | SrCO3 | TiO2 <type>,900
+<target> Ca0.99Mg0.01Ti4Cu3O12 <precursors> CaCO3 | CuO | MgO | TiO2 <type>,900
+<target> LaNi0.6Al0.4O3 <precursors> Al2O3 | La2O3 | NiO <type>,1200
+<target> Mg0.6Rh0.4Ag0.8Cu0.2O2 <precursors> Ag2O | CuO | MgO | Rh2O3 <type>,930
+<target> BaNb0.667MnCo0.333O5 <precursors> BaCO3 | CoO | MnO2 | Nb2O5 <type>,1100
+<target> Ca0.6MgLa0.4Ti3Al7O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 | TiO2 <type>,1500
+<target> K0.474Na0.494Li0.05Nb0.95Sb0.05O3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 | Sb2O3 <type>,850
+<target> BaYb0.05Ce0.95O3 <precursors> BaCO3 | CeO2 | Yb2O3 <type>,500
+<target> Ca4YB3O10 <precursors> B(HO)3 | CaCO3 | Y2O3 <type>,1000
+<target> Sr0.5Sm0.5CoO3 <precursors> Co(NO3)4 | Sm(NO3)3 | Sr(NO3)2 <type>,1100
+<target> La9.5Mn0.5Ge5.5O26 <precursors> GeO2 | La2O3 | MnO2 <type>,1100
+<target> Lu0.4Mo2AgO8 <precursors> AgNO3 | Lu2O3 | Mo2O3 <type>,750
+<target> NaCo1.7Cu0.3O4 <precursors> Co3O4 | CuO | Na2CO3 <type>,800
+<target> Mn1.8Bi0.8O3 <precursors> Bi2O3 | Mn2O3 <type>,1000
+<target> Sr2Ca0.99Ce0.01Cu2Bi2O8 <precursors> Bi2O3 | CaCO3 | CeO2 | CuO | SrCO3 <type>,750
+<target> Ba0.98Er0.013Zr0.35Ti0.65O3 <precursors> BaCO3 | Er2O3 | TiO2 | ZrO2 <type>,1200
+<target> Sr0.25La0.75FeO3 <precursors> Fe2O3 | La2O3 | SrCO3 <type>,1100
+<target> BaYFe0.2Co1.8O5 <precursors> BaCO3 | Co3O4 | Fe2O3 | Y2O3 <type>,1000
+<target> Mn0.2Fe2Co0.8O4 <precursors> Co3O4 | Fe2O3 | MnO2 <type>,900
+<target> Ca3Fe0.2Co3.8O9 <precursors> CaCO3 | Co3O4 | Fe2O3 <type>,900
+<target> La2TaFeO6 <precursors> Fe2O3 | La2O3 | Ta2O5 <type>,1000
+<target> Mg0.25Mn1.4Co0.15Ni1.2O4 <precursors> Co3O4 | MgO | Mn3O4 | NiO <type>,950
+<target> Zr0.44Ti0.56PbO3 <precursors> PbO | TiO2 | ZrO2 <type>,1000
+<target> Eu0.6La2.35Ga5GeBi0.05O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type>,1250
+<target> Cs1.33Ba1.33Ti4.01Ga3.99O16 <precursors> BaCO3 | Cs2CO3 | Ga2O3 | TiO2 <type>,1150
+<target> SrFe16Co1.5Zn0.5O27 <precursors> CoCO3 | Fe2O3 | SrCO3 | ZnO <type>,1200
+<target> Er0.4Bi1.6O2 <precursors> Bi2O3 | Er2O3 <type>,800
+<target> Mg0.026Nb0.75Mo0.25Pb0.349O3 <precursors> MgCO3 | MoO3 | Nb2O5 | PbO <type>,550
+<target> BaTi0.6Mn0.6Fe10.8O19 <precursors> BaCO3 | Fe2O3 | MnO2 | TiO2 <type>,1080
+<target> Sr0.96Pr0.04FeO3 <precursors> Fe2O3 | Pr6O11 | SrCO3 <type>,1300
+<target> LiMn0.6O2 <precursors> Li2CO3 | MnCO3 <type>,900
+<target> NaSrTb3BO3 <precursors> B(HO)3 | Na2CO3 | SrCO3 | Tb4O7 <type>,850
+<target> CaTi4Fe0.2Cu2.8O12 <precursors> CaCO3 | CuO | FeO | TiO2 <type>,800
+<target> Ba8MgNb6O24 <precursors> BaCO3 | MgO | Nb2O5 <type>,1250
+<target> Na1.96Zn0.82Ga0.18GeO4 <precursors> Ga2O3 | GeO2 | Na2CO3 | ZnO <type>,900
+<target> Ca14Zn6Ga9.8Al0.2O35 <precursors> Al2O3 | CaCO3 | Ga2O3 | ZnO <type>,1250
+<target> Sr6Ti2Ta8O30 <precursors> SrCO3 | Ta2O5 | TiO2 <type>,1000
+<target> Ba0.8Sr0.2Fe0.2Co0.8O3 <precursors> BaCO3 | Co2O3 | Fe2O3 | SrCO3 <type>,950
+<target> Ba0.25Sr0.75Al2Si2O8 <precursors> Al2O3 | BaCO3 | SiO2 | SrCO3 <type>,950
+<target> Ba0.29Mg0.01Ti0.3Fe0.69Bi0.71O3 <precursors> BaCO3 | Bi2O3 | Fe2O3 | MgO | TiO2 <type>,780
+<target> Li6Si2O7 <precursors> Li2CO3 | SiO2 <type>,800
+<target> Li2Ti3Cu0.1Zn0.9O8 <precursors> CuO | Li2CO3 | TiO2 | ZnO <type>,850
+<target> Nb0.5Fe0.5P2O7 <precursors> Fe2O3 | Nb2O5 | PH3O4 <type>,650
+<target> K0.095Na0.38Sr0.01TiBi0.5O3 <precursors> Bi2O3 | K2CO3 | Na2CO3 | SrCO3 | TiO2 <type>,850
+<target> BaFe16Co2O27 <precursors> BaCO3 | Co2O3 | Fe2O3 <type>,1250
+<target> ZrPbO3 <precursors> Pb3O4 | ZrO2 <type>,1000
+<target> Ca0.5La0.5MnO3 <precursors> CaCO3 | La2O3 | MnO2 <type>,1200
+<target> Na2MnO4 <precursors> Mn2O3 | Na2CO3 <type>,900
+<target> Nd0.6Sc1.4Zr2O7 <precursors> Nd2O3 | Sc2O3 | ZrO2 <type>,900
+<target> Y2.667Zr0.667Nb0.667O7 <precursors> Nb2O5 | Y2O3 | ZrO2 <type>,1500
+<target> Li6.6Ce0.4La2.6Zr2O12 <precursors> CeO2 | La(HO)3 | Li2CO3 | ZrO2 <type>,1000
+<target> Sr0.6La0.4Fe0.2Ni0.8O3 <precursors> Fe2O3 | La2O3 | NiO | SrCO3 <type>,1200
+<target> Ba1.9Gd1.1Cu3O7 <precursors> BaO2 | CuO | Gd2O3 <type>,900
+<target> Sr2YFeCu2O6 <precursors> CuO | Fe2O3 | Sr2CO3 | Y2O3 <type>,1000
+<target> BaTi0.98Nb0.02O3 <precursors> BaCO3 | Nb2O5 | TiO2 <type>,820
+<target> Na0.01Li0.99Mn2O4 <precursors> Li2CO3 | Mn3O4 | Na2CO3 <type>,750
+<target> LiMn0.4Co0.4Ni0.2O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> K2Ti6O13 <precursors> K2CO3 | K2Ti2O5 <type>,1180
+<target> Ba1.86Eu1.14Cu3O7 <precursors> BaCO3 | CuO | Eu2O3 <type>,800
+<target> LiMn0.4Co0.6Ni0.4O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Ba0.3Ca0.2La0.5MnO3 <precursors> BaCO3 | CaCO3 | La2O3 | MnCO3 <type>,1000
+<target> Sr3EuFe3O10 <precursors> Eu2O3 | Fe2O3 | SrCO3 <type>,1200
+<target> Ba1.5Sr1.5Fe21.6Co2O37.4 <precursors> BaCO3 | Co3O4 | Fe2O3 | SrCO3 <type>,1240
+<target> Sr1.5La0.4MnO4 <precursors> La2O3 | MnCO3 | SrCO3 <type>,1300
+<target> LiFePO4 <precursors> FeH6(CO)4 | LiHO | PH6NO4 <type>,450
+<target> Ba0.955Ce0.045Ti0.99Mn0.01O3 <precursors> BaCO3 | CeO2 | MnO2 | TiO2 <type>,1250
+<target> La0.15Cr0.1Fe0.9Bi0.85O3 <precursors> Bi2O3 | Cr2O3 | Fe2O3 | La2O3 <type>,825
+<target> Sr0.1Mg0.15La0.75MnO3 <precursors> La2O3 | MgO | MnO2 | SrCO3 <type>,1100
+<target> BaGd1.15Mo4O16 <precursors> BaCO3 | Gd2O3 | MoO3 <type>,900
+<target> Li0.4Mg0.2Fe2Al0.4O4 <precursors> Al2O3 | Fe2O3 | Li2CO3 | MgO <type>,950
+<target> Ca0.3La0.7MnO3 <precursors> Ca(NO3)2 | La(NO3)3 | Mn(NO3)2 <type>,600
+<target> Sr2Ca0.75Y0.25Cu2Bi2O8 <precursors> Bi2O3 | CaCO3 | CuO | SrO | Y2O3 <type>,830
+<target> Sr0.1Ca0.3Tb0.05La0.7MnO3 <precursors> CaCO3 | La2O3 | MnO2 | SrCO3 | Tb2O3 <type>,950
+<target> MgNb2O6 <precursors> MgCO3 | Nb2O5 <type>,800
+<target> K0.47Na0.53NbO3 <precursors> K2CO3 | Na2CO3 | Nb2O5 <type>,850
+<target> SrDy0.04TiO3 <precursors> Dy2O3 | SrCO3 | TiO2 <type>,1100
+<target> CaNb2O6 <precursors> CaO | Nb2O5 <type>,1200
+<target> Ca3Fe0.1Co3.9O9 <precursors> CaCO3 | Co3O4 | Fe2O3 <type>,900
+<target> Mg0.4Rh0.6Ag0.8Cu0.2O2 <precursors> Ag2O | CuO | MgO | Rh2O3 <type>,930
+<target> Ca0.85Yb0.1Dy0.05MnO3 <precursors> CaCO3 | Dy2O3 | MnO2 | Yb2O3 <type>,1150
+<target> Ca0.33La0.67Cr0.1Mn0.9O3 <precursors> CaCO3 | Cr2O3 | La2O3 | MnO <type>,1200
+<target> Ba2Ca0.005Eu0.99Pr0.005Cu3O7 <precursors> BaCO3 | CaCO3 | CuO | Eu2O3 | Pr6O11 <type>,930
+<target> LiCo0.15Ni0.8Al0.05O2 <precursors> Al2O3 | Co3O4 | LiHO | Ni(HO)2 <type>,800
+<target> Yb0.8Er0.2MnO3 <precursors> Er2O3 | MnCO3 | Yb2O3 <type>,1200
+<target> Sc0.6Ti2Bi1.6O7 <precursors> Bi2O3 | Sc2O3 | TiO2 <type>,650
+<target> BaLu1.4Si3O10 <precursors> BaCO3 | Lu2O3 | SiO2 <type>,1375
+<target> K0.099Na0.396Sr0.01Bi0.495O3 <precursors> Bi2O3 | K2CO3 | Na2CO3 | SrCO3 <type>,850
+<target> Ba1.2Zr4Si0.4P6O24 <precursors> BaCO3 | PH6NO4 | SiO2 | ZrO2 <type>,900
+<target> Na0.47Ba0.06TiBi0.47O3 <precursors> BaCO3 | Bi2O3 | Na2CO3 | TiO2 <type>,950
+<target> Sr0.875La0.125TiO3 <precursors> La2O3 | SrCO3 | TiO2 <type>,1200
+<target> Li6.8La3Zr1.8Ta0.2O12 <precursors> La2O3 | LiHO | Ta2O5 | ZrO2 <type>,1000
+<target> Na0.4Nd0.6Co2O4 <precursors> Co3O4 | Na2CO3 | Nd2(CO3)3 <type>,880
+<target> LiSr3.975B3O9 <precursors> B(HO)3 | LiNO3 | Sr(NO3)2 <type>,1000
+<target> Na0.463Ba0.075TiBi0.463O3 <precursors> BaCO3 | Bi2O3 | Na2CO3 | TiO2 <type>,900
+<target> La0.2NbAg0.8O3 <precursors> Ag2O | La2O3 | Nb2O5 <type>,970
+<target> Ba0.02SmTiO3.007 <precursors> BaCO3 | Sm2O3 | TiO2 <type>,1150
+<target> BaCe0.5Y0.16Zr0.3Zn0.04O3 <precursors> BaCO3 | CeO2 | Y2O3 | Zn(NO3)2 | ZrO2 <type>,1200
+<target> Nb0.3V0.7Bi2O5.5 <precursors> Bi2O3 | Nb2O5 | V2O5 <type>,800
+<target> La10AlSi5O27 <precursors> Al2O3 | La2O3 | SiO2 <type>,1300
+<target> Ba0.22Sm0.8TiO3.007 <precursors> BaCO3 | Sm2O3 | TiO2 <type>,1150
+<target> KBaYB2O6 <precursors> B(HO)3 | BaCO3 | K2CO3 | Y2O3 <type>,950
+<target> Ba0.2Ti0.2Fe0.8Bi0.8O3 <precursors> Ba(NO3)2 | Bi2O3 | Fe(NO3)3 | TiO2 <type>,600
+<target> BaPr0.94Co2O6 <precursors> BaCO3 | Co2O3 | Pr6O11 <type>,1050
+<target> V0.1Zn0.95O1.2 <precursors> V2O5 | ZnO <type>,700
+<target> Sr0.36La1.64Ga3O7.32 <precursors> Ga2O3 | La2O3 | SrCO3 <type>,1200
+<target> FePb0.6Bi0.4O3 <precursors> Bi2O3 | Fe2O3 | PbO <type>,850
+<target> LiSr0.87Eu0.03Y0.1PO4 <precursors> Eu2O3 | Li2CO3 | PH6NO4 | SrCO3 | Y2O3 <type>,1290
+<target> Ce0.6Y0.4O2 <precursors> Ce(NO3)3 | Y(NO3)3 <type>,600
+<target> MgLa10Si5O27 <precursors> La2O3 | MgO | SiO2 <type>,1300
+<target> Li0.316CaZr0.15Nb0.634O3 <precursors> CaCO3 | Li2CO3 | Nb2O5 | ZrO2 <type>,900
+<target> Ba1.9Sr0.1CuO3 <precursors> BaCO3 | CuO | SrCO3 <type>,650
+<target> K0.11Na0.39Zr0.04Ti0.96Bi0.5O3 <precursors> Bi2O3 | K2CO3 | Na2CO3 | TiO2 | ZrO2 <type>,850
+<target> Na0.15Li0.35La0.5TiO3 <precursors> La2O3 | Li2CO3 | Na2CO3 | TiO2 <type>,1050
+<target> Ca2.9Eu0.1WO6 <precursors> CaCO3 | Eu2O3 | WO3 <type>,1300
+<target> LiCoNi0.8O2 <precursors> Co(HO)2 | Li2CO3 | Ni(HO)2 <type>,900
+<target> SrLaRh0.1Ga0.9O4 <precursors> Ga2O3 | La2O3 | Rh2O3 | SrCO3 <type>,1200
+<target> Ba2Ca0.9Eu0.1WO6 <precursors> BaCO3 | CaCO3 | Eu2O3 | WO3 <type>,1250
+<target> Ba2Ca0.67NbMn0.33O6 <precursors> Ba(NO3)2 | CaCO3 | MnCO3 | Nb2O5 <type>,1000
+<target> Na0.463Ba0.075Zr0.04Ti0.96Bi0.463O3 <precursors> BaCO3 | Bi2O3 | Na2CO3 | TiO2 | ZrO2 <type>,900
+<target> Ba0.5La0.1Ti0.5Bi0.4O3 <precursors> BaCO3 | Bi2O3 | La2O3 | TiO2 <type>,1000
+<target> Li1.2Mn0.6Ni0.2O2 <precursors> LiHO | MnH21(CO)14 | NiH6(CO)4 <type>,1000
+<target> Li7La3Hf2O12 <precursors> HfO2 | La2O3 | Li2CO3 <type>,900
+<target> Y0.04Al1.96O3 <precursors> Al2O3 | Y(NO3)3 <type>,1200
+<target> Na0.376Ba0.06TiBi0.94O3 <precursors> BaCO3 | Bi2O3 | Na2CO3 | TiO2 <type>,800
+<target> Sr0.98Eu0.02ZnP2O7 <precursors> Eu2O3 | PH9(NO2)2 | SrCO3 | ZnO <type>,900
+<target> K0.5Na0.5NbMn0.01O3 <precursors> K2CO3 | MnO | Na2CO3 | Nb2O5 <type>,800
+<target> LaNiO3 <precursors> La2O3 | Ni2O3 <type>,1100
+<target> La1.8Nb0.2Mo1.8Bi0.2O9 <precursors> Bi2O3 | La2O3 | MoO3 | Nb2O5 <type>,950
+<target> Ba0.6Sr0.4TiBiO3 <precursors> BaCO3 | Bi2O3 | SrCO3 | TiO2 <type>,1100
+<target> Gd1.75TaGaO7 <precursors> Ga2O3 | Gd2O3 | Ta2O5 <type>,1500
+<target> LiMn2S0.6O3.4 <precursors> H8SN2 | LiH3(CO)2 | MnH6(CO)4 <type>,800
+<target> Sr0.7TiPb0.3O3 <precursors> PbO | SrCO3 | TiO2 <type>,1100
+<target> Ba0.2V0.02Fe0.98Bi0.8O3 <precursors> BaCO3 | Bi2O3 | Fe2O3 | V2O5 <type>,500
+<target> La0.4Mn1.4Bi0.2O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type>,1000
+<target> Ti2Nb10O29 <precursors> Nb2O5 | TiO2 <type>,1200
+<target> Na0.5La0.5WO4 <precursors> La2O3 | Na2CO3 | WO3 <type>,850
+<target> Eu0.4Y1.6Mo3O12 <precursors> Eu2O3 | MoO3 | Y2O3 <type>,500
+<target> Ca2Gd7.2Si6O26 <precursors> CaCO3 | Gd2O3 | SiO2 <type>,1400
+<target> Ba0.1ZrPb0.9O3 <precursors> BaCO3 | PbO | ZrO2 <type>,850
+<target> Ca0.4Nb0.5Fe0.5Pb0.6O3 <precursors> CaCO3 | Fe2O3 | Nb2O5 | PbO <type>,1100
+<target> MnGeO3 <precursors> GeO2 | MnCO3 <type>,1050
+<target> K0.46Na0.46Li0.08NbO3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 <type>,740
+<target> K0.099Na0.396Sr0.01Ti0.6Bi0.495O3 <precursors> Bi2O3 | K2CO3 | Na2CO3 | SrCO3 | TiO2 <type>,850
+<target> Ba2Ca0.67NbCo0.33O6 <precursors> Ba(NO3)2 | CaCO3 | Co(NO3)2 | Nb2O5 <type>,1000
+<target> BaTi0.95W0.05O3 <precursors> BaCO3 | TiO2 | WO3 <type>,1150
+<target> Ba0.98Mg0.02Zr0.02Ti0.98O3 <precursors> BaCO3 | MgCO3 | TiO2 | ZrO2 <type>,1000
+<target> Ba0.8TiBi0.2O3 <precursors> BaCO3 | Bi2O3 | TiO2 <type>,1050
+<target> Mg0.1Gd0.16La0.84Ga0.8Al0.1O2.95 <precursors> Al2O3 | Ga2O3 | Gd2O3 | La2O3 | MgO <type>,1100
+<target> Sr0.194Ca0.194La0.582Mn0.97O2.91 <precursors> CaCO3 | La2O3 | MnO2 | SrCO3 <type>,900
+<target> LiCo0.6Ni0.6O2 <precursors> Co(HO)2 | Li2CO3 | Ni(HO)2 <type>,900
+<target> BaYb0.15Zr0.81Zn0.04O3 <precursors> BaCO3 | Yb2O3 | ZnO | ZrO2 <type>,1250
+<target> Li2Ti3CuO8 <precursors> CuO | Li2CO3 | TiO2 <type>,750
+<target> Li56Si72O172 <precursors> Li2CO3 | SiO2 <type>,800
+<target> KTi0.2Mn0.8O2 <precursors> K2CO3 | Mn2O3 | TiO2 <type>,1000
+<target> Dy2Mo4O15 <precursors> Dy2O3 | MoO3 <type>,600
+<target> Ba3ZrNb4O15 <precursors> BaCO3 | Nb2O5 | Zr(NO3)4 <type>,1250
+<target> SrTa1.5Nb0.5Bi2O9 <precursors> Bi2O3 | Nb2O5 | SrCO3 | Ta2O5 <type>,850
+<target> Ca0.4CuO2 <precursors> CaCO3 | CuO <type>,800
+<target> Zn1.87SiO4 <precursors> SiO2 | ZnO <type>,800
+<target> Ba2Ti9O20 <precursors> BaCO3 | TiO2 <type>,1180
+<target> La1.88Nb0.12Mo1.88Bi0.12O9 <precursors> Bi2O3 | La2O3 | MoO3 | Nb2O5 <type>,950
+<target> La10In0.2Si5.8O27 <precursors> In2O3 | La2O3 | SiO2 <type>,900
+<target> NaBa3.57B3O9 <precursors> B(HO)3 | BaCO3 | Na2CO3 <type>,950
+<target> CaY0.05Ti3.95Cu3O11.975 <precursors> CaCO3 | CuO | TiO2 | Y2O3 <type>,900
+<target> BaMg0.49W0.5O3 <precursors> BaCO3 | MgO | WO3 <type>,1200
+<target> Mg7Ti6O19 <precursors> MgO | TiO2 <type>,1100
+<target> Ca0.993YbAlO4 <precursors> Al2O3 | CaCO3 | Yb2O3 <type>,1000
+<target> TaNb0.5Zn0.92Bi1.5O6.92 <precursors> Bi2O3 | Nb2O5 | Ta2O5 | ZnO <type>,800
+<target> Ba0.97Y0.03TiO3 <precursors> BaCO3 | TiO2 | Y2O3 <type>,1150
+<target> Sr0.01Zn0.99O <precursors> SrCO3 | ZnO <type>,1100
+<target> Sr2EuFeCu2O7 <precursors> CuO | Eu2O3 | Fe2O3 | SrCO3 <type>,900
+<target> Fe2CoO4 <precursors> CoCO3 | Fe2O3 <type>,1150
+<target> BaSc0.2Zr0.8O2.9 <precursors> BaCO3 | Sc2O3 | ZrO2 <type>,1000
+<target> Sr0.1La0.9CoO3 <precursors> Co3O4 | La2O3 | SrCO3 <type>,1100
+<target> LiMn0.8Co0.4Ni0.2O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> K0.44Na0.52Li0.04Ta0.15Nb0.85O3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 | Ta2O5 <type>,900
+<target> MgGd1.6TiO6 <precursors> Gd2O3 | MgO | TiO2 <type>,1400
+<target> Ce0.5La0.5O2 <precursors> Ce(NO3)3 | La2O3 <type>,850
+<target> LiMnCo0.4Ni0.4O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Ca2Co1.69Bi1.62O7.38 <precursors> Bi2O3 | CaCO3 | Co3O4 <type>,850
+<target> Sc0.5Ti2Bi1.6O7 <precursors> Bi2O3 | Sc2O3 | TiO2 <type>,650
+<target> Cu0.05Zn0.95Ga2O4 <precursors> CuO | Ga2O3 | ZnO <type>,1000
+<target> Ba5DyTi3V7O30 <precursors> BaCO3 | Dy2O3 | TiO2 | V2O5 <type>,950
+<target> Ba5SmTi3Ta7O30 <precursors> BaCO3 | Sm2O3 | Ta2O5 | TiO2 <type>,1300
+<target> Sr0.12Nd0.587TiO3 <precursors> Nd2O3 | SrCO3 | TiO2 <type>,1150
+<target> Ca0.8BO3Cl <precursors> B(HO)3 | CaCO3 | CaCl2 <type>,900
+<target> Nb2CuO6 <precursors> CuO | Nb2O5 <type>,1000
+<target> Sr0.46Ca0.54Gd0.16Eu0.12WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type>,900
+<target> Sr2.8Ca0.4La0.8Fe1.5Co1.5O10 <precursors> CaCO3 | Co3O4 | Fe2O3 | La2O3 | SrCO3 <type>,1000
+<target> Sr0.5Sm0.5Co0.7Cu0.3O3 <precursors> Co2O3 | CuO | Sm2O3 | SrCO3 <type>,900
+<target> Sr0.3Mg0.3Nd0.7Mn0.7O3 <precursors> MgO | MnO2 | Nd2O3 | SrCO3 <type>,1050
+<target> Li0.3La0.7MnO3 <precursors> La2O3 | Li2CO3 | MnO2 <type>,1000
+<target> CaMn0.95Sb0.05O3 <precursors> CaCO3 | Mn3O4 | Sb2O3 <type>,1000
+<target> Ba0.98Zr0.13Ti0.87Cd0.02O3 <precursors> BaCO3 | CdO | TiO2 | ZrO2 <type>,1200
+<target> Ti0.95Co0.7Zn0.3Sn0.05O3 <precursors> Co2O3 | SnO2 | TiO2 | ZnO <type>,1000
+<target> Na0.48La0.04TiBi0.48O3 <precursors> Bi2O3 | La2O3 | Na2CO3 | TiO2 <type>,1000
+<target> KNb0.99Ni0.01O3 <precursors> K2CO3 | Nb2O5 | NiO <type>,850
+<target> Sr0.5Sm0.5Cr0.2Co0.8O3 <precursors> Co2O3 | Cr2O3 | Sm2O3 | SrCO3 <type>,900
+<target> Ca0.2Mg0.2La0.8Ga0.8O3 <precursors> CaCO3 | Ga2O3 | La2O3 | MgO <type>,950
+<target> Ba0.5La0.5Ti0.1Mn0.6In0.3O3 <precursors> BaCO3 | In2O3 | La2O3 | MnO2 | TiO2 <type>,1350
+<target> La0.03Zr0.634Ti0.341Fe0.07Pb0.9O3 <precursors> Fe2O3 | La2O3 | PbO | TiO2 | ZrO2 <type>,800
+<target> Ca0.55Zr0.03Nb0.485Fe0.485Pb0.45O3 <precursors> CaCO3 | Fe2O3 | Nb2O5 | PbO | ZrO2 <type>,1100
+<target> Ba2Ca0.15Y0.85Cu3O7 <precursors> BaCO3 | CaCO3 | CuO | Y2O3 <type>,930
+<target> Sr0.46Ca0.54Gd0.08Eu0.02WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type>,900
+<target> Ba0.5Sr0.5Fe0.2Co0.8O3 <precursors> BaCO3 | CoO | Fe2O3 | SrCO3 <type>,1000
+<target> Yb2.1Ti1.9O7 <precursors> TiO2 | Yb2O3 <type>,650
+<target> Na3.256Mg0.128Zr1.872Si2PO12 <precursors> MgO | Na2CO3 | PH6NO4 | SiO2 | ZrO2 <type>,1150
+<target> Ba5Nb4O15 <precursors> BaCO3 | Nb2O5 <type>,1000
+<target> K0.47Na0.55Ta0.45Nb0.55O3 <precursors> K2CO3 | Na2CO3 | Nb2O5 | Ta2O5 <type>,850
+<target> Ba0.06TiBi0.376O3 <precursors> BaCO3 | Bi2O3 | TiO2 <type>,800
+<target> Mg0.9Mn0.1Fe1.8O4 <precursors> Fe(NO3)3 | Mg(NO3)2 | Mn(NO3)2 <type>,500
+<target> NdTi0.5Co0.2Zn0.3O3 <precursors> CoO | Nd2O3 | TiO2 | ZnO <type>,1250
+<target> Ba0.4La0.6Nb0.467Zn0.533O3 <precursors> BaCO3 | La2O3 | Nb2O5 | ZnO <type>,1250
+<target> BaLa2Mo4O16 <precursors> BaCO3 | La2O3 | MoO3 <type>,700
+<target> Ti0.42Nb0.267Zn0.133Sn0.18O2 <precursors> Nb2O5 | SnO2 | TiO2 | ZnO <type>,1150
+<target> LaFe0.4Ga0.6O3 <precursors> Fe2O3 | Ga2O3 | La2O3 <type>,1000
+<target> Sr0.6Gd0.4Mn0.8Co0.2O3 <precursors> Co3O4 | Gd2O3 | Mn2O3 | SrCO3 <type>,1000
+<target> Fe0.9Ni0.1BiO3 <precursors> Bi2O3 | Fe2O3 | NiO <type>,700
+<target> SrNdNi0.8Cu0.2O4 <precursors> CuO | Nd2O3 | NiO | SrCO3 <type>,950
+<target> Na0.4Ba0.051Sr0.15TiBi0.4O3 <precursors> BaCO3 | Bi2O3 | Na2CO3 | SrCO3 | TiO2 <type>,900
+<target> Tb0.005Gd0.995Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | Gd2O3 | Tb4O7 <type>,1100
+<target> SrLa4Zr0.1Ti4.9O17 <precursors> La2O3 | SrCO3 | TiO2 | ZrO2 <type>,1300
+<target> Ba2Ca0.66NbMn0.33O6 <precursors> BaNO3 | CaCO3 | MnCO3 | Nb2O5 <type>,1000
+<target> Ta0.15V0.85BiO4 <precursors> Bi2O3 | Ta2O5 | V2O5 <type>,800
+<target> NaBa2Ta5O15 <precursors> BaCO3 | Na2CO3 | Ta2O5 <type>,950
+<target> Na0.5Nd2Ti4Bi2.5O15 <precursors> Bi2O3 | Na2CO3 | Nd2O3 | TiO2 <type>,850
+<target> Ba0.35Eu0.65TiO3 <precursors> BaCO3 | Eu2O3 | Ti2O3 <type>,1150
+<target> SrFeO2.5 <precursors> Fe2O3 | SrCO3 <type>,900
+<target> Ba4.96P3O12Cl <precursors> BaCO3 | BaCl2 | PH9(NO2)2 <type>,1100
+<target> Ba0.94Ca0.06Zr0.1Ti0.9O3 <precursors> BaCO3 | CaCO3 | TiO2 | ZrO2 <type>,1280
+<target> Na3V2P2O8F3 <precursors> NaF | PH9(NO2)2 | V2O5 <type>,600
+<target> Ba2In1.8Ga0.2O5 <precursors> BaCO3 | Ga2O3 | In2O3 <type>,1100
+<target> Cs0.667Ba1.33Ti4.673Ga3.327O16 <precursors> BaCO3 | Cs2CO3 | Ga2O3 | TiO2 <type>,1150
+<target> Ba3MnSb2O9 <precursors> BaCO3 | MnO2 | Sb2O5 <type>,1200
+<target> Na0.1Ca0.8Ce0.1Nb2Bi2O9 <precursors> Bi2O3 | CaCO3 | CeO2 | Na2CO3 | Nb2O5 <type>,900
+<target> Ca0.04Ce0.5La1.96Zr1.5O7 <precursors> CaCO3 | CeO2 | La2O3 | ZrO2 <type>,900
+<target> LiTiCrO4 <precursors> Cr2O3 | Li2CO3 | TiO2 <type>,800
+<target> BaTi0.8Nb0.1Co0.1O3 <precursors> BaCO3 | Co2O3 | Nb2O5 | TiO2 <type>,1000
+<target> Ca2Zr0.3Ti3.7Cu2O12 <precursors> CaCO3 | CuO | TiO2 | ZrO2 <type>,900
+<target> LiMnCo0.4Ni0.2O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> La0.133WPb0.8O4 <precursors> H2WO4 | La2O3 | PbO <type>,700
+<target> La9.83Fe0.75Al0.25Si5O26 <precursors> Al(HO)3 | Fe2O3 | La2O3 | SiO2 <type>,1200
+<target> Ti2.98Nb0.02Bi4O12.01 <precursors> Bi2O3 | Nb2O5 | TiO2 <type>,850
+<target> Sr2YbRuO6 <precursors> RuO2 | SrCO3 | Yb2O3 <type>,900
+<target> Na0.468Ba0.065TiBi0.468O3 <precursors> BaCO3 | Bi2O3 | Na2CO3 | TiO2 <type>,850
+<target> Ho0.5La1.5W0.3Mo1.7O9 <precursors> Ho2O3 | La2O3 | MoO3 | WO3 <type>,800
+<target> Mg4Ti3O10 <precursors> MgO | TiO2 <type>,1100
+<target> Ba1.6Sr0.4PrCu3O7 <precursors> BaCO3 | CuO | Pr6O11 | SrCO3 <type>,930
+<target> Sr2.2La0.8Mn2O7 <precursors> La2O3 | Mn2O3 | SrCO3 <type>,800
+<target> Sr2.4La0.6Fe2O7 <precursors> Fe2O3 | La2O3 | SrCO3 <type>,1100
+<target> V1.6Mn0.4Bi4O11 <precursors> Bi2O3 | MnO | V2O5 <type>,700
+<target> Ca0.6Mg0.2La0.4Al10.8O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 <type>,1500
+<target> NiSb2O6 <precursors> Ni(NO3)2 | Sb2O5 <type>,700
+<target> FeZn3InO6 <precursors> Fe2O3 | In2O3 | ZnO <type>,1000
+<target> Ca0.8Dy0.1MnBi0.1O3 <precursors> Bi2O3 | CaCO3 | Dy2O3 | MnO2 <type>,1150
+<target> Na0.1Pr0.9MnO3 <precursors> MnCO3 | Na2CO3 | Pr6O11 <type>,900
+<target> Na0.5Nd0.02TiBi0.48O3 <precursors> Bi2O3 | NaNO3 | Nd2O3 | TiO2 <type>,900
+<target> Ho2Mo3O12 <precursors> Ho2O3 | MoO3 <type>,800
+<target> Tb0.05Y0.925Bi0.025PO4 <precursors> Bi2O3 | PH6NO4 | Tb4O7 | Y2O3 <type>,900
+<target> Dy0.1Fe0.97Co0.03Bi0.9O3 <precursors> Bi2O3 | Co3O4 | Dy2O3 | Fe2O3 <type>,600
+<target> Mg0.1Mn1.25Co0.9Ni0.75O4 <precursors> Co2O3 | MgO | Mn2O3 | Ni2O3 <type>,750
+<target> BaZr0.045Ti0.945Mn0.01O3 <precursors> BaCO3 | MnO2 | TiO2 | ZrO2 <type>,1100
+<target> BaTe4O9 <precursors> BaCO3 | TeO2 <type>,500
+<target> Li4Ti5O12 <precursors> Li2CO3 | TiO2 <type>,800
+<target> Sr0.3Ca0.4La0.2TiO3 <precursors> CaCO3 | La2O3 | SrCO3 | TiO2 <type>,1100
+<target> Li2Ba0.95Ti6Al0.05O14 <precursors> Al(NO3)3 | BaCO3 | Li2CO3 | TiO2 <type>,950
+<target> SrLaCoO4 <precursors> Co2O3 | La2O3 | SrCO3 <type>,1100
+<target> Ca0.15CuAl0.85O2 <precursors> Al2O3 | CaO | CuO <type>,800
+<target> Fe2Co0.3Ni0.7O4 <precursors> Co2O3 | Fe2O3 | Ni2O3 <type>,900
+<target> Mn2Bi0.4O3 <precursors> Bi2O3 | Mn2O3 <type>,1000
+<target> Na2Zr0.9Al0.1O2.95 <precursors> Al(NO3)3 | Na2CO3 | ZrO2 <type>,900
+<target> Pr0.06Ti0.06Fe0.94Bi0.94O3 <precursors> Bi2O3 | Fe2O3 | Pr6O11 | TiO2 <type>,700
+<target> LiMn0.2Co0.6Ni0.2O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Lu0.4LaSc4B4O12 <precursors> B2O3 | La2O3 | Lu2O3 | Sc2O3 <type>,1000
+<target> Ca0.8Mg0.2La0.2Al10.8O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 <type>,1500
+<target> Lu0.4La0.4Sc4B4O12 <precursors> B2O3 | La2O3 | Lu2O3 | Sc2O3 <type>,1000
+<target> Ca0.2La1.8Mo2O9 <precursors> CaCO3 | La2O3 | MoO3 <type>,550
+<target> K3Li1.4Nb5.6O16.2 <precursors> K2CO3 | Li2CO3 | Nb2O5 <type>,1000
+<target> Ca0.4Nd0.2MnBi0.4O3 <precursors> Bi2O3 | CaCO3 | MnO2 | Nd2O3 <type>,900
+<target> Na0.06Li0.04La0.9MnO3 <precursors> La2O3 | Li2CO3 | MnO2 | Na2CO3 <type>,1000
+<target> Ca0.04CeLa1.96ZrO7 <precursors> CaCO3 | CeO2 | La2O3 | ZrO2 <type>,900
+<target> Ca0.01Sm0.8La0.19NbO4 <precursors> CaCO3 | La2O3 | Nb2O5 | Sm2O3 <type>,900
+<target> Ba0.95TiNi0.05O3 <precursors> BaCO3 | NiO | TiO2 <type>,1200
+<target> Mn2.04Fe0.3Ni0.66O4 <precursors> Fe(NO3)3 | Mn(NO3)2 | Ni(NO3)2 <type>,700
+<target> Sr0.4La0.6Fe0.72Co0.18Zn0.1O3 <precursors> Co3O4 | Fe2O3 | La2O3 | SrCO3 | ZnO <type>,1000
+<target> Sr0.5La1.5NiO4 <precursors> La2O3 | NiO | SrCO3 <type>,1200
+<target> Cs0.667Ba0.667Ti5.999Ga2.001O16 <precursors> BaCO3 | Cs2CO3 | Ga2O3 | TiO2 <type>,1150
+<target> Ca0.33La0.67Mn0.85Co0.15O3 <precursors> CaCO3 | Co3O4 | La2O3 | MnO2 <type>,1200
+<target> LiMn1.5Fe0.5O4 <precursors> FeHO2 | Li2CO3 | MnCO3 <type>,600
+<target> Sr0.6CaLa1.4Cu2O6 <precursors> CaCO3 | CuO | La2O3 | SrCO3 <type>,920
+<target> LiCoPO4 <precursors> CoO | Li2CO3 | PH9(NO2)2 <type>,500
+<target> BaNb0.1Co0.8Bi0.1O3 <precursors> BaCO3 | Bi(NO3)3 | Co(NO3)2 | Nb2O5 <type>,850
+<target> Li7Dy1.8La1.2Hf2O12 <precursors> Dy2O3 | HfO2 | La2O3 | Li2CO3 <type>,900
+<target> Gd0.98Ce0.02Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | CeO2 | Gd2O3 <type>,1100
+<target> BaY0.01Ti0.99O2.995 <precursors> BaCO3 | TiO2 | Y2O3 <type>,1150
+<target> BaCe2Mo4O16 <precursors> BaCO3 | CeO2 | MoO3 <type>,700
+<target> Na0.24Sm0.16Co2O4 <precursors> Co3O4 | Na2CO3 | Sm2(CO3)3 <type>,880
+<target> K0.5Na0.5Nb0.2Mo0.8O3 <precursors> K2CO3 | MoO3 | Na2CO3 | Nb2O5 <type>,850
+<target> Ba11Ti27FeO66.5 <precursors> BaO | Fe2O3 | TiO2 <type>,1260
+<target> CaGd1.2W4O16 <precursors> CaCO3 | Gd2O3 | WO3 <type>,1000
+<target> Ca11B2Si4O22 <precursors> B(HO)3 | CaCO3 | SiO2 <type>,1500
+<target> BaGd0.1Ce0.89Cu0.01O3 <precursors> BaCO3 | CeO2 | CuO | Gd2O3 <type>,1150
+<target> Li0.43Ti0.13Fe2.17Zn0.27O4 <precursors> Fe2O3 | Li2CO3 | TiO2 | ZnO <type>,1250
+<target> Sr0.95Eu0.05Ta2Bi2O9 <precursors> Bi2O3 | Eu2O3 | SrCO3 | Ta2O5 <type>,900
+<target> Er2Mo4O15 <precursors> Er2O3 | MoO3 <type>,600
+<target> Ba0.9Ca0.1TiO3 <precursors> BaCO3 | CaCO3 | TiO2 <type>,1100
+<target> Ca2Ti5Bi4O18 <precursors> Bi2O3 | CaCO3 | TiO2 <type>,875
+<target> CaCe0.03La1.97B10O19 <precursors> B(HO)3 | CaCO3 | CeO2 | La2O3 <type>,1000
+<target> Ca0.2Mg0.4La0.8Al10.6O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 <type>,1500
+<target> GdPO4 <precursors> Gd2O3 | PH6NO4 <type>,1200
+<target> Li2.4TiO3 <precursors> LiHO | TiH2O3 <type>,500
+<target> MgLa1.667TaO6 <precursors> La2O3 | MgO | Ta2O5 <type>,1200
+<target> Sm0.4Ce0.8O2.2 <precursors> CeO2 | Sm2O3 <type>,400
+<target> Sr0.45TiPb0.55O3 <precursors> Pb3O4 | SrCO3 | TiO2 <type>,850
+<target> Sr2CuTeO6 <precursors> CuO | SrCO3 | TeO2 <type>,900
+<target> Ba1.2Ce0.9Y0.1O3 <precursors> BaH6(CO)4 | CeH9(CO)6 | Y2O3 <type>,1250
+<target> FeSbO4 <precursors> Fe2O3 | Sb2O5 <type>,1047
+<target> WPbO4 <precursors> PbO | WO3 <type>,800
+<target> CaEu0.2La0.8WSbO8 <precursors> CaCO3 | Eu2O3 | La2O3 | Sb2O5 | WO3 <type>,1200
+<target> Sr0.92Y0.08Ti0.8Fe0.2O3 <precursors> Fe2O3 | SrCO3 | TiO2 | Y2O3 <type>,1400
+<target> NaMgDy0.1La0.9WO6 <precursors> Dy2O3 | La2O3 | MgO | Na2CO3 | WO3 <type>,1100
+<target> Na3.6Y0.8Ga0.1Si2.9O9 <precursors> Ga2O3 | Na2CO3 | SiO2 | Y2O3 <type>,900
+<target> Li3Ti4CrNiO12 <precursors> CrH42(C5O2)6 | LiH3(CO)2 | NiH6(CO)4 | TiH28(C3O)4 <type>,850
+<target> Ba3V1.06Cr0.94O8 <precursors> BaCO3 | Cr2O3 | V2O5 <type>,1200
+<target> Sr0.2TiPb0.8O3 <precursors> PbO | SrCO3 | TiO2 <type>,700
+<target> Ba0.06TiBi0.752O3 <precursors> BaCO3 | Bi2O3 | TiO2 <type>,800
+<target> Ba2Fe12Co1.6Cu0.4Zn1.2O22 <precursors> BaCO3 | Co2O3 | CuO | Fe2O3 | ZnO <type>,1050
+<target> K0.15La0.15MnO3 <precursors> K2CO3 | La2(CO3)3 | MnCO3 <type>,1200
+<target> MgGdTiO6 <precursors> Gd2O3 | MgO | TiO2 <type>,1400
+<target> Zr0.52Ti0.48PbO3 <precursors> Pb3O4 | TiO2 | ZrO2 <type>,850
+<target> AgSbO3 <precursors> Ag2O | Sb2O5 <type>,900
+<target> Ba0.4La0.6ScO2.8 <precursors> BaCO3 | La2O3 | Sc2O3 <type>,1100
+<target> Na0.376Ba0.048Sr0.2TiBi0.376O3 <precursors> BaCO3 | Bi2O3 | Na2CO3 | SrCO3 | TiO2 <type>,900
+<target> Sr0.75Gd0.25Fe10.5O16.75 <precursors> Fe2O3 | Gd2O3 | SrCO3 <type>,900
+<target> WMnO4 <precursors> MnCO3 | WO3 <type>,1050
+<target> Sr2.7Gd0.3Fe1.4Co0.6O7 <precursors> Co3O4 | Fe2O3 | Gd2O3 | SrCO3 <type>,1000
+<target> MoZnO4 <precursors> Mo7H24(NO4)6 | ZnO <type>,900
+<target> CeTiO4 <precursors> CeO2 | TiO2 <type>,1250
+<target> Ba2.8Ca1.2Sm2Nb8Fe2O30 <precursors> BaCO3 | CaCO3 | Fe2O3 | Nb2O5 | Sm2O3 <type>,1200
+<target> La10Si6O26 <precursors> La2O3 | SiO2 <type>,1200
+<target> K0.496Na0.496Yb0.006Er0.002NbO3 <precursors> Er2O3 | K2CO3 | Na2CO3 | Nb2O5 | Yb2O3 <type>,850
+<target> Ba6Nb4WO19 <precursors> Ba5Nb4O15 | BaWO4 <type>,1000
+<target> Ca2.998Pr0.002Ti2O7 <precursors> CaCO3 | Pr6O11 | TiO2 <type>,1350
+<target> Sr0.3La0.7Mn0.93Fe0.07O3 <precursors> Fe2O3 | La2O3 | Mn2O3 | SrCO3 <type>,900
+<target> Sr2TbRuO6 <precursors> RuO2 | SrCO3 | Tb2O3 <type>,900
+<target> Ca0.82Yb0.1Dy0.08MnO3 <precursors> CaCO3 | Dy2O3 | MnO2 | Yb2O3 <type>,1150
+<target> Fe1.98Ni0.9Zn0.1O4 <precursors> Fe2O3 | NiO | ZnO <type>,1250
+<target> Ba0.985Mg0.5W0.5O3 <precursors> BaCO3 | MgO | WO3 <type>,1200
+<target> Li0.2Lu0.4Mo2Ag0.8O8 <precursors> AgNO3 | Li2CO3 | Lu2O3 | Mo2O3 <type>,750
+<target> Ca0.98Dy0.02SnSiO5 <precursors> CaCO3 | Dy2O3 | SiO2 | SnO2 <type>,900
+<target> TiWBi2O8 <precursors> Bi2O3 | TiO2 | WO3 <type>,850
+<target> Ba0.5Sr0.5Nb0.2Fe0.16Co0.64O3 <precursors> BaCO3 | Co3O4 | Fe2O3 | Nb2O5 | SrCO3 <type>,1000
+<target> Ba0.99Mg0.1La0.007Nb0.667Co0.233O3 <precursors> BaCO3 | CoO | La2O3 | MgO | Nb2O5 <type>,1100
+<target> BaY0.2Fe0.8O3 <precursors> BaCO3 | Fe2O3 | Y2O3 <type>,1000
+<target> Ca0.9Yb0.1Nb0.02Mn0.98O3 <precursors> CaCO3 | MnO2 | Nb2O5 | Yb2O3 <type>,1200
+<target> Ba0.65Sr0.35Nb2O6 <precursors> BaCO3 | Nb2O5 | SrCO3 <type>,900
+<target> La10W0.3Si5.7O27 <precursors> La2O3 | SiO2 | WO3 <type>,1350
+<target> Ba2Ca0.65Eu0.35WO6 <precursors> BaCO3 | CaCO3 | Eu2O3 | WO3 <type>,1250
+<target> CaMg0.8Ti3Al7.2O18 <precursors> Al2O3 | CaCO3 | MgCO3 | TiO2 <type>,1500
+<target> Li3.95Ti4.9Al0.15O12 <precursors> Al2O3 | Li2CO3 | TiO2 <type>,950
+<target> Li7Mg0.2La3Zr1.9O12 <precursors> La2O3 | LiHO | MgO | ZrO2 <type>,1000
+<target> Cr0.94Ni0.06CuO2 <precursors> Cr2O3 | Cu2O | NiO <type>,1150
+<target> Na0.32Yb0.08Co2O4 <precursors> Co3O4 | Na2CO3 | Yb2(CO3)3 <type>,880
+<target> Hf0.5Zr0.5SiO4 <precursors> HfO2 | SiO2 | ZrO2 <type>,1550
+<target> BaGd0.15Pr0.05Ce0.7Zr0.1O3 <precursors> BaCO3 | CeO2 | Gd2O3 | Pr6O11 | ZrO2 <type>,1350
+<target> Ca0.5TiZn0.5O3 <precursors> CaCO3 | TiO2 | ZnO <type>,950
+<target> K0.3Sr0.7SiO3 <precursors> K2CO3 | SiO2 | SrCO3 <type>,900
+<target> CaAl2O4 <precursors> Al2O3 | CaCO3 <type>,1400
+<target> Mn0.2Fe2Co0.3Zn0.5O4 <precursors> CoCO3 | Fe2O3 | MnO | ZnO <type>,900
+<target> Nb1.4W0.02Zn0.8Sn0.02Bi1.8O7 <precursors> Bi2O3 | Nb2O5 | SnO2 | WO3 | ZnO <type>,750
+<target> Ba0.9Sr0.9Zr0.3Ti0.6Mn0.1O3 <precursors> BaCO3 | MnO2 | SrCO3 | TiO2 | ZrO2 <type>,1550
+<target> Ca0.4Gd1.6Zr1.6Ta0.4O7 <precursors> CaCO3 | Gd2O3 | Ta2O5 | ZrO2 <type>,1400
+<target> Ca2.975Si2O7 <precursors> CaCO3 | SiO2 <type>,1300
+<target> BaFe0.4Ir0.6O3 <precursors> BaCO3 | Fe2O3 | Ir <type>,800
+<target> Na0.25Ca10.375P7O28 <precursors> Ca2PO4 | CaCO3 | Na2CO3 <type>,1000
+<target> Ti0.94Nb0.04Ni0.02O2 <precursors> Nb2O5 | NiO | TiO2 <type>,850
+<target> La0.2Mn2Bi0.4O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type>,1000
+<target> Ca0.4La0.6MnO3 <precursors> CaCO3 | La2O3 | MnCO3 <type>,1200
+<target> Ca0.667Y1.333Ti1.333Nb0.667O7 <precursors> CaCO3 | Nb2O5 | TiO2 | Y2O3 <type>,1200
+<target> Ba0.96Mg0.1Nd0.027Nb0.667Co0.233O3 <precursors> BaCO3 | CoO | MgO | Nb2O5 | Nd2O3 <type>,1100
+<target> SrLa0.6Nb2Bi1.4O9 <precursors> Bi2O3 | La2O3 | Nb2O5 | SrCO3 <type>,600
+<target> La0.1Ti0.96Mn0.04Pb0.9O3 <precursors> La2O3 | MnO2 | PbO | TiO2 <type>,400
+<target> Li1.3CoO2 <precursors> Co(NO3)2 | LiNO3 <type>,800
+<target> Sr2.77P2O8 <precursors> PH9(NO2)2 | SrCO3 <type>,1350
+<target> LiCo0.8Ni0.2O2 <precursors> Co(HO)2 | Li2CO3 | Ni(HO)2 <type>,900
+<target> BaNd1.9Y0.1CuO5 <precursors> BaCO3 | CuO | Nd2O3 | Y2O3 <type>,850
+<target> Sr0.6Gd0.4Mn0.4Co0.6O3 <precursors> Co3O4 | Gd2O3 | Mn2O3 | SrCO3 <type>,1000
+<target> Li1.04Ti0.39Ta0.89O3 <precursors> Li2CO3 | Ta2O5 | TiO2 <type>,1100
+<target> Na0.2Sr0.6Nb2Bi2.2O9 <precursors> Bi2O3 | Na2CO3 | Nb2O5 | SrCO3 <type>,800
+<target> LiMn1.8Cu0.2O4 <precursors> CuH14(C5O2)2 | Li2CO3 | MnH21(C5O2)3 <type>,800
+<target> K0.474Na0.474Li0.052Nb0.948Sb0.052O3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 | Sb2O3 <type>,850
+<target> LiTi0.05Fe0.95PO4 <precursors> Fe(CO2)2 | Li2CO3 | PH6NO4 | TiH12(CO)4 <type>,350
+<target> Ba2Fe12Co0.8Cu0.4Zn2O22 <precursors> BaCO3 | Co2O3 | CuO | Fe2O3 | ZnO <type>,1050
+<target> Ti0.8Nb1.2Bi3O9 <precursors> Bi2O3 | Nb2O5 | TiO2 <type>,900
+<target> Ti0.93Mn0.02Fe0.05PbO3 <precursors> Fe2O3 | MnO2 | PbO | TiO2 <type>,1050
+<target> LiMn0.333Co0.333Ni0.333O2 <precursors> CoH3(CO)2 | LiH3(CO)2 | MnH3(CO)2 | NiH3(CO)2 <type>,900
+<target> Sr0.95B6Bi0.05O10 <precursors> B(HO)3 | Bi2O3 | SrCO3 <type>,500
+<target> Sr1.2La0.8MoFeO6 <precursors> Fe2O3 | La2O3 | MoO6 | SrCO3 <type>,1000
+<target> GdMn0.8Co0.2O3 <precursors> Co3O4 | Gd2O3 | Mn2O3 <type>,1000
+<target> Ba4Sm2Nb8Fe2O30 <precursors> BaCO3 | Fe2O3 | Nb2O5 | Sm2O3 <type>,1200
+<target> Sr0.2La0.8Fe0.6Ga0.4O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | SrCO3 <type>,1000
+<target> Ca0.99Eu0.01AlSiN3 <precursors> Al(NO3)3 | AlN | Ca3N2 | EuN | Si3N4 <type>,1000
+<target> La0.2MnO3 <precursors> La2O3 | Mn2O3 <type>,1000
+<target> Ba0.9Ca0.1Fe12O19 <precursors> BaCO3 | CaCO3 | Fe2O3 <type>,900
+<target> BaCe0.8Y0.1Mn0.1O3 <precursors> BaCO3 | CeO2 | MnO | Y2O3 <type>,1200
+<target> Sr0.1Nd0.9CoO3 <precursors> Co2O3 | Nd2O3 | SrCO3 <type>,900
+<target> Ba0.18Ca0.32La0.5MnO3 <precursors> BaCO3 | CaCO3 | La2O3 | MnCO3 <type>,1000
+<target> BaNd1.2La0.8ZnO5 <precursors> BaCO3 | La2O3 | Nd2O3 | ZnO <type>,950
+<target> K2SrP2O7 <precursors> K2CO3 | PH6NO4 | SrCO3 <type>,300
+<target> Ba1.5Ce3La1.5Ti5Nb5O30 <precursors> BaCO3 | CeO2 | La2O3 | Nb2O5 | TiO2 <type>,1300
+<target> Ca0.33La0.67MnO3 <precursors> CaCO3 | La2O3 | MnO <type>,800
+<target> LiMn0.2Co0.2Ni0.6O2 <precursors> Co3O4 | LiHO | MnO2 | NiO <type>,1000
+<target> Dy0.07FeBi0.93O3 <precursors> Bi2O3 | Dy2O3 | Fe2O3 <type>,700
+<target> Sr0.5La0.5Fe0.8Cu0.2O3 <precursors> CuO | Fe2O3 | La2O3 | SrCO3 <type>,1100
+<target> Sr2MgMoO6 <precursors> MgO | MoO3 | SrCO3 <type>,1000
+<target> CaGdZrTa0.4Nb0.6O7 <precursors> CaCO3 | Gd2O3 | Nb2O5 | Ta2O5 | ZrO2 <type>,1400
+<target> LiMn0.8NiO2 <precursors> Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> LiMnCoO3.95F0.05 <precursors> Co3O4 | LiF | LiHO | MnCO3 <type>,800
+<target> Sm0.02Y0.955Bi0.025PO4 <precursors> Bi2O3 | PH6NO4 | Sm2O3 | Y2O3 <type>,900
+<target> Ba0.6Ca0.4SiO3 <precursors> BaCO3 | CaCO3 | SiO2 <type>,1100
+<target> LiMn0.4Co0.6Ni0.2O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Pr1.85Ce0.15V0.04Cu0.96O4 <precursors> CeO2 | CuO | Pr6O11 | V2O <type>,960
+<target> SrSc0.15Zr0.85O3 <precursors> Sc2O3 | SrCO3 | ZrO2 <type>,1350
+<target> K0.452Na0.514Li0.058NbO3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 <type>,750
+<target> Tb3Al5O12 <precursors> Al(HO)3 | Tb4O7 <type>,1500
+<target> Sr2LaMn1.92Co0.08O7 <precursors> Co2O3 | La2O3 | MnO2 | SrCO3 <type>,1200
+<target> Ba0.9Ca0.1YCo2O5.5 <precursors> BaCO3 | CaCO3 | Co(NO3)2 | Y2O3 <type>,450
+<target> Na0.64Sm0.16Co2O4 <precursors> Co3O4 | Na2CO3 | Sm2(CO3)3 <type>,880
+<target> Sr1.95Ca0.05Ti5Bi4O18 <precursors> Bi2O3 | CaCO3 | SrCO3 | TiO2 <type>,1000
+<target> Y6W0.8Mo0.2O12 <precursors> MoO3 | WO3 | Y2O3 <type>,1300
+<target> Yb2.02Ti1.98O7 <precursors> TiO2 | Yb2O3 <type>,650
+<target> Ba0.952Ca0.048Zr0.02Ti0.97Sn0.01O3 <precursors> BaCO3 | CaCO3 | SnO2 | TiO2 | ZrO2 <type>,1250
+<target> Sr0.09Gd0.91FeO3 <precursors> Fe2O3 | Gd2O3 | SrCO3 <type>,1000
+<target> Ba0.99Mg0.1Sm0.007Nb0.667Co0.233O3 <precursors> BaCO3 | CoO | MgO | Nb2O5 | Sm2O3 <type>,1100
+<target> CaZrTi2O7 <precursors> CaO | TiO2 | ZrO2 <type>,900
+<target> Tb0.05Y0.95PO4 <precursors> PH6NO4 | Tb4O7 | Y2O3 <type>,900
+<target> Na0.446Ba0.057Sr0.05TiBi0.446O3 <precursors> BaCO3 | Bi2O3 | Na2CO3 | SrCO3 | TiO2 <type>,900
+<target> Cd0.1Bi0.9O3 <precursors> Bi(NO3)2 | Cd(NO3)2 <type>,600
+<target> LaMnO3 <precursors> La2O3 | MnCO3 <type>,1000
+<target> BaCe0.125Ti0.75Ni0.125O3 <precursors> BaCO3 | CeO2 | NiO | TiO2 <type>,1050
+<target> BaY0.08Zr0.92O3 <precursors> BaCO3 | Y2O3 | ZrO2 <type>,1350
+<target> La0.6Mn2O3 <precursors> La2O3 | Mn2O3 <type>,1000
+<target> Ba0.25Zr0.012Ti0.238Fe0.75Bi0.75O3 <precursors> BaCO3 | Bi2O3 | Fe2O3 | TiO2 | ZrO2 <type>,800
+<target> Ba5NdZr2TiNb7O30 <precursors> BaCO3 | Nb2O5 | Nd2O3 | TiO2 | ZrO2 <type>,1000
+<target> Ca0.6V0.4Mo0.6Bi0.4O4 <precursors> Bi2O3 | CaCO3 | MoO3 | V2O5 <type>,800
+<target> Ba0.5Sr0.5Fe0.8Cu0.2O3 <precursors> BaCO3 | CuO | Fe2O3 | SrCO3 <type>,850
+<target> Na2Ti3O7 <precursors> Na2CO3 | TiO2 <type>,800
+<target> Gd0.2La0.3TiO3 <precursors> Gd2O3 | La2O3 | TiO2 <type>,1100
+<target> Ba0.55Sr0.25Ca0.2Nb2O6 <precursors> BaCO3 | CaCO3 | Nb2O5 | SrCO3 <type>,1300
+<target> CaTi4Cr0.04Cu2.96O12 <precursors> Ca(NO3)2 | Cr(NO3)3 | Cu(NO3)2 | Ti <type>,850
+<target> TiNb2Ni0.4Zn0.6O8 <precursors> Nb2O5 | Ni2O3 | TiO2 | ZnO <type>,1050
+<target> ZrCdSO2 <precursors> CdS | ZrO2 <type>,300
+<target> Na0.08Yb0.32Co2O4 <precursors> Co3O4 | Na2CO3 | Yb2(CO3)3 <type>,880
+<target> Ca3Si3O9 <precursors> CaCO3 | SiO2 <type>,1250
+<target> Sr0.2Ca0.1La0.7MnO3 <precursors> Ca(NO3)2 | La(NO3)3 | Mn(NO3)2 | Sr(NO3)2 <type>,600
+<target> BaZr0.4Ti0.6O3 <precursors> BaCO3 | TiO2 | ZrO2 <type>,1600
+<target> Sr2.17P2O8 <precursors> PH9(NO2)2 | SrCO3 <type>,1350
+<target> Ca0.6Mg0.8La0.4Ti3Al7.2O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 | TiO2 <type>,1500
+<target> Na0.08CaCe0.08La2B10O19 <precursors> B(HO)3 | CaCO3 | CeO2 | La2O3 | Na2CO3 <type>,1000
+<target> Ca0.9Y0.1Mn0.85Fe0.15O3 <precursors> CaCO3 | Fe2O3 | MnO2 | Y2O3 <type>,1000
+<target> Ca2.97Dy0.03Si2O7 <precursors> CaCO3 | Dy2O3 | SiO2 <type>,1350
+<target> Mn2.25Ni0.75O4 <precursors> Mn(NO3)2 | Ni(NO3)2 <type>,750
+<target> Ba0.8Ti0.8Bi0.2O3 <precursors> BaTiO3 | Bi2O3 | TiO2 <type>,900
+<target> Na0.47Ba0.06TiBi0.446O3 <precursors> BaCO3 | Bi2O3 | NaCO3 | TiO2 <type>,900
+<target> K0.3Na0.7NbO3 <precursors> K2CO3 | Na2CO3 | Nb2O5 <type>,950
+<target> Y6MoO12 <precursors> MoO3 | Y2O3 <type>,850
+<target> CaAl2O4 <precursors> Al(NO3)3 | Ca(NO3)2 <type>,950
+<target> NaTb0.45Y0.55W2O8 <precursors> Na2CO3 | Tb4O7 | WO3 | Y2O3 <type>,900
+<target> Ti0.4Nb0.4Cu0.2O2 <precursors> CuO | Nb2O5 | TiO2 <type>,850
+<target> BaNd2Ti3O10 <precursors> BaCO3 | Nd2O3 | TiO2 <type>,1250
+<target> Sr0.875Sm0.125Fe12O19 <precursors> Fe2O3 | Sm2O3 | SrCO3 <type>,1200
+<target> BaLu1.6Si3O10 <precursors> BaCO3 | Lu2O3 | SiO2 <type>,1375
+<target> Sr2RhO4 <precursors> Rh2O3 | SrO <type>,1200
+<target> LaMnO3 <precursors> LaO3 | Mn2O3 <type>,1100
+<target> Nb0.2V0.8Bi2O5.5 <precursors> Bi2O3 | Nb2O5 | V2O5 <type>,800
+<target> BaCu2Ge2O7 <precursors> BaCO3 | CuO | GeO2 <type>,850
+<target> Eu0.7La2.24Ga5GeBi0.06O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type>,1250
+<target> BaFe0.7Ir0.3O3 <precursors> BaCO3 | Fe2O3 | Ir <type>,800
+<target> Ba0.05Eu0.95TiO3 <precursors> BaCO3 | Eu2O3 | Ti2O3 <type>,1150
+<target> Ca0.5La0.5Fe0.7Ga0.3O3 <precursors> CaCO3 | Fe2O3 | Ga2O3 | La2O3 <type>,1000
+<target> Ti0.6Mn0.4O2 <precursors> Mn2O3 | TiO2 <type>,1000
+<target> La0.15TiMo0.02Fe0.02Pb0.85O3 <precursors> Fe2O3 | La2O3 | MoO3 | PbO | TiO2 <type>,900
+<target> LaCr0.95Co0.05O3 <precursors> Co2O3 | Cr2O3 | La2O3 <type>,1200
+<target> Ba1.95La0.05YCu3O <precursors> BaCO3 | CuO | La2O3 | Y2O3 <type>,950
+<target> Ba0.8Ti1.8Nb0.534Zn0.266Pb1.8O7.848 <precursors> BaCO3 | Nb2O5 | PbO | TiO2 | ZnO <type>,1100
+<target> Ce0.5La0.5Mn0.9Co0.1O3 <precursors> CeO2 | CoO3 | La2O3 | MnO2 <type>,900
+<target> BaSrAl2SiO7 <precursors> Al2O3 | BaCO3 | SiO2 | SrCO3 <type>,950
+<target> BaLa0.4Ti7Bi7.6O27 <precursors> BaCO3 | Bi2O3 | La2O3 | TiO2 <type>,800
+<target> Mg0.6Rh0.4CuO2 <precursors> CuO | MgO | Rh2O3 <type>,930
+<target> Sr0.3Ca2.7Co4O9 <precursors> CaCO3 | Co3O4 | SrCO3 <type>,900
+<target> SrTa1.6W0.4Bi2O9 <precursors> Bi2O3 | SrCO3 | Ta2O5 | WO3 <type>,900
+<target> BaTi2.5Mn2.5Fe7O19 <precursors> BaCO3 | Fe2O3 | MnO2 | TiO2 <type>,1100
+<target> Sr0.2La0.8MnO3 <precursors> La2CO3 | MnCO3 | SrCO3 <type>,1200
+<target> Ba3Fe24.2Co1.8O41 <precursors> BaCO3 | Co3O4 | Fe2O3 <type>,1000
+<target> Sr0.2La0.8V0.02Cr0.98O3 <precursors> Cr2O3 | La2O3 | SrCO3 | V2O5 <type>,800
+<target> Sr0.941La0.026MoO4 <precursors> La2O3 | MoO3 | SrCO3 <type>,750
+<target> Gd2.85Eu0.15NbO7 <precursors> Eu2O3 | Gd2O3 | Nb2O5 <type>,1400
+<target> Ca0.55Ta0.5Fe0.5Pb0.45O3 <precursors> CaCO3 | Fe2O3 | PbO | Ta2O5 <type>,900
+<target> Tm0.06Y2.94Al5O12 <precursors> Al2O3 | Tm2O3 | Y2O3 <type>,750
+<target> NaTi3Ta0.5Cu3Sb0.5O12 <precursors> CuO | Na2CO3 | Sb2O3 | Ta2O5 | TiO2 <type>,950
+<target> Nb2Mn0.15Zn2.85O8 <precursors> MnCO3 | Nb2O5 | ZnO <type>,1100
+<target> Ba0.91Sr0.01Ca0.08Ti0.92Sn0.08O3 <precursors> BaCO3 | CaCO3 | SnO2 | SrCO3 | TiO2 <type>,1200
+<target> Eu0.2La2.8Ga5GeO14 <precursors> Eu2O3 | Ga2O3 | GeO2 | La2O3 <type>,1250
+<target> LiCr0.1Mn1.5Ni0.4O4 <precursors> Cr2O3 | Li2CO3 | MnO2 | Ni(HO)2 <type>,900
+<target> BaNd2TiO6 <precursors> BaCO3 | Nd2O3 | TiO2 <type>,1100
+<target> Mg0.95TiCo0.05O3 <precursors> CoO2 | MgO | TiO2 <type>,1100
+<target> Sr2YbRuCu2O8 <precursors> CuO | RuO2 | SrCO3 | Yb2O3 <type>,900
+<target> Li2Mg0.08Ti0.76Nb0.16O3 <precursors> Li2CO3 | MgO | Nb2O5 | TiO2 <type>,800
+<target> Ti0.945Mn0.01O3 <precursors> MnO2 | TiO2 <type>,1100
+<target> Fe2.32Ni0.68O4 <precursors> Fe2O3 | NiO <type>,1200
+<target> CsGd0.2Eu0.8Mo2O8 <precursors> Cs2CO3 | Eu2O3 | Gd2O3 | MoO3 <type>,950
+<target> Zr0.7Ti0.7O3.01 <precursors> TiO2 | ZrO2 <type>,1200
+<target> Pr2Fe0.3Ni0.5Cu0.2O4 <precursors> Cu(NO3)2 | Fe(NO3)3 | NiH6(CO)4 | Pr(NO3)3 <type>,800
+<target> Ba0.15La0.85CoO3 <precursors> BaCO3 | Co3O4 | La2O3 <type>,950
+<target> Sr0.2Ti0.2O0.6 <precursors> SrCO3 | TiO2 <type>,1150
+<target> LiMn0.6Co0.6Ni0.8O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> La9.83Fe0.75Al1.5Si3.75O26 <precursors> Al(HO)3 | Fe2O3 | La2O3 | SiO2 <type>,1200
+<target> SrTi1.5Fe9Ni1.5O19 <precursors> Fe2O3 | NiO | SrCO3 | TiO2 <type>,1250
+<target> Ca0.04CuGa0.96O2 <precursors> CaO | Cu2O | Ga2O3 <type>,1000
+<target> Ca0.05La0.95Nb0.8Ni0.2O4 <precursors> CaO | La2O3 | Nb2O5 | NiO <type>,1150
+<target> BaCa0.1Pr0.9Co2O5 <precursors> BaCO3 | CaCO3 | Co3O4 | Pr6O11 <type>,1050
+<target> Sr3YP3O12 <precursors> PH6NO4 | SrCO3 | Y2O3 <type>,1200
+<target> Na0.01Ba0.27Ti0.28Fe0.72Bi0.72O3 <precursors> BaCO3 | Bi2O3 | Fe2O3 | Na2CO3 | TiO2 <type>,800
+<target> K0.48Na0.48Li0.04NbO3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 <type>,740
+<target> LiTi2O4 <precursors> Li2CO3 | TiO2 <type>,800
+<target> Nd0.062FeBi0.938O3 <precursors> Bi2O3 | Fe2O3 | Nd2O3 <type>,800
+<target> Na0.48Nd0.12Co2O4 <precursors> Co3O4 | Na2CO3 | Nd2(CO3)3 <type>,880
+<target> Ti2PbO6 <precursors> PbO | TiO2 <type>,900
+<target> Ca0.45La0.66Fe11.82O19 <precursors> CaCO3 | Fe2O3 | La2O3 <type>,900
+<target> Ba4.5La9Ti18O54 <precursors> BaCO3 | La2O3 | TiO2 <type>,1200
+<target> LiFeP2O7 <precursors> Fe2O3 | Li2CO3 | PH6NO4 <type>,300
+<target> Zr0.475Ti0.475Nb0.033Mn0.017PbO3 <precursors> MnO | Nb2O5 | PbO | TiO2 | ZrO2 <type>,950
+<target> Ba1.04Gd0.15Ce0.85O3 <precursors> BaCO3 | CeO2 | Gd2O3 <type>,1300
+<target> Sr0.115Ce0.02La1.865CuO4 <precursors> CeO2 | CuO | La2O3 | SrCO3 <type>,900
+<target> BaCe0.08Ti0.92O3 <precursors> BaCO3 | CeO2 | TiO2 <type>,1100
+<target> Zn1.92P2O7 <precursors> PH9(NO2)2 | ZnO <type>,850
+<target> In4.875Ga0.125SnSbO12 <precursors> Ga2O3 | In2O3 | Sb2O3 | SnO2 <type>,600
+<target> BaTa0.225Bi0.775O3 <precursors> BaCO3 | Bi2O3 | Ta2O5 <type>,750
+<target> CaZr0.8Fe0.4O3.2 <precursors> CaCO3 | Fe2O3 | ZrO2 <type>,1200
+<target> LaCr0.95Ir0.05O3 <precursors> Cr2O3 | IrO2 | La2O3 <type>,1200
+<target> NaSr2.99Y0.8P3O12F <precursors> Na2CO3 | PH9(NO2)2 | SrCO3 | SrF2 | Y2O3 <type>,1100
+<target> Ca0.6V0.4W0.6Bi0.4O4 <precursors> Bi2O3 | CaCO3 | V2O5 | WO3 <type>,650
+<target> NaCo1.9Ni0.1O4 <precursors> Co3O4 | Na2CO3 | NiO <type>,800
+<target> LiMn0.4Co0.4Ni0.8O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Sr0.3La0.7CuO3 <precursors> CuO | La2O3 | SrCO3 <type>,1200
+<target> Eu0.12Y2.88Al5O12 <precursors> Al2O3 | Eu2O3 | Y2O3 <type>,600
+<target> Mg2SiO4 <precursors> Mg(HO)2 | SiO4 <type>,1150
+<target> Li2WO4 <precursors> H2WO4 | Li2CO3 <type>,870
+<target> Mg3Ti3Al2O12 <precursors> Al2O3 | MgO | TiO2 <type>,1225
+<target> La0.6Mn1.4Bi0.8O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type>,1000
+<target> Sr0.5Sm0.5CoO3 <precursors> CoO | Sm2O3 | SrCO3 <type>,1000
+<target> Ba0.94Ca0.06Ti0.95Sn0.05O3 <precursors> BaCO3 | CaCO3 | SnO2 | TiO2 <type>,1200
+<target> Mg0.5TiZn0.5O3 <precursors> Mg | Ti | Zn <type>,700
+<target> Li0.25La0.25V0.5Mo0.5Bi0.5O4 <precursors> Bi2O3 | La2O3 | Li2CO3 | MoO3 | V2O5 <type>,700
+<target> Sr0.8Ti0.8Cr0.2Bi0.2O3 <precursors> Bi2O3 | Cr2O3 | SrCO3 | TiO2 <type>,1200
+<target> Sr4Mn2ZnO9 <precursors> MnO2 | SrCO3 | ZnO <type>,800
+<target> NdTi3Fe0.3Co0.7Bi4O15 <precursors> Bi2O3 | Co2O3 | Fe2O3 | Nd2O3 | TiO2 <type>,900
+<target> Gd0.06Mn0.5Fe1.94Ni0.1Zn0.4O4 <precursors> Fe2O3 | Gd2O3 | MnCO3 | NiO | ZnO <type>,900
+<target> FeSbO4 <precursors> Fe(NO3)3 | Sb2O3 <type>,900
+<target> Sr2CeSbO6 <precursors> Ce2(CO3)3 | Sb2O5 | SrCO3 <type>,1350
+<target> Ba0.6Sr0.4SnO3 <precursors> BaCO3 | SnO2 | SrCO3 <type>,1197
+<target> MnBiO3 <precursors> Bi2O3 | Mn2O3 <type>,1000
+<target> LiTi2P3O12 <precursors> Li2CO3 | PH6NO4 | TiH14(C2O)5 <type>,850
+<target> Lu0.99Nd0.01TaO4 <precursors> Lu2O3 | Nd2O3 | Ta2O5 <type>,1500
+<target> BaGdCo2O5 <precursors> BaCO3 | Co3O4 | Gd2O3 <type>,1000
+<target> Sr0.75Gd0.25Fe11.75Co0.25O19 <precursors> Co3O4 | Fe2O3 | Gd2O3 | SrCO3 <type>,900
+<target> Ca0.005Ce0.1La0.895NbO4 <precursors> CaCO3 | CeO2 | La2O3 | Nb2O5 <type>,1150
+<target> BaNd1.8Y0.2CuO5 <precursors> BaCO3 | CuO | Nd2O3 | Y2O3 <type>,850
+<target> CaTi0.6Fe0.4O3 <precursors> CaCO3 | Fe2O3 | TiO2 <type>,1100
+<target> Ca0.76MnBi0.24O3 <precursors> Bi2O3 | CaCO3 | MnO2 <type>,800
+<target> BaLa2ZnO5 <precursors> BaCO3 | La2O3 | ZnO <type>,1250
+<target> Gd0.333Sm0.667TiNbO6 <precursors> Gd2O3 | Nb2O5 | Sm2O3 | TiO2 <type>,1250
+<target> Gd0.97Sm0.03Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | Gd2O3 | Sm2O3 <type>,1100
+<target> Fe0.5Ni0.125Zn0.125O <precursors> Fe2O3 | NiO | ZnO <type>,700
+<target> Sr2MoFeO6 <precursors> Fe2O3 | MoO3 | SrCO3 <type>,900
+<target> K0.64Na0.16Co2O4 <precursors> Co3O4 | K2CO3 | Na2CO3 <type>,880
+<target> Lu0.8La0.2Sc4B4O12 <precursors> B2O3 | La2O3 | Lu2O3 | Sc2O3 <type>,1000
+<target> Sr0.5Nd0.5MnO3 <precursors> MnO2 | Nd2O3 | SrCO3 <type>,1300
+<target> Fe2Co0.9Zn0.1O4 <precursors> CoCO3 | Fe2O3 | ZnO <type>,1100
+<target> Sr0.97Eu0.03Al2Si2O8 <precursors> Al2O3 | Eu2O3 | SiO2 | SrCO3 <type>,1400
+<target> LiMn0.5Ni0.5O2 <precursors> LiHO | MnHO2 | Ni(HO)2 <type>,950
+<target> La3Ta0.475Ga5.525O14 <precursors> Ga2O3 | La2O3 | Ta2O5 <type>,1420
+<target> Na4Ti5Mn4O18 <precursors> Mn2O3 | Na2CO3 | TiO2 <type>,1100
+<target> Sr0.911La0.046MoO4 <precursors> La2O3 | MoO3 | SrCO3 <type>,750
+<target> Sr0.3La0.7MnO3 <precursors> LaO3 | Mn2O3 | SrO2 <type>,1100
+<target> Ba2Sr2V2O7 <precursors> BaCO3 | SrCO3 | V2O5 <type>,1000
+<target> Al6Si2O13 <precursors> Al | Si <type>,1200
+<target> K0.5Na0.5Ti0.4Nb0.6O3 <precursors> K2CO3 | Na2CO3 | Nb2O5 | TiO2 <type>,850
+<target> BaMg0.333Ti0.233TaW0.233O3 <precursors> BaCO3 | Mg5H2(C2O7)2 | Ta2O5 | TiO2 | WO3 <type>,1200
+<target> SrYb0.1Zr0.9O2.95 <precursors> SrCO3 | Yb2O3 | ZrO2 <type>,1250
+<target> Li6.16V0.61Si0.39O5.36 <precursors> Li2CO3 | SiO2 | V2O5 <type>,1000
+<target> La0.02Ti0.01Fe0.99Bi0.98O3 <precursors> Bi2O3 | Fe2O3 | La2O3 | TiO2 <type>,680
+<target> LiCo0.4Ni0.8O2 <precursors> Co(HO)2 | Li2CO3 | Ni(HO)2 <type>,900
+<target> LiMn0.6Co0.4Ni0.2O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Na3Zr2Si2PO12 <precursors> Na3PO12 | SiO2 | ZrO2 <type>,1100
+<target> BaTi0.8Nb0.1Al0.1O3 <precursors> Al2O3 | BaCO3 | Nb2O5 | TiO2 <type>,1150
+<target> Fe1.94Co0.3Ni0.7Bi0.06O4 <precursors> Bi2O3 | Co2O3 | Fe2O3 | Ni2O3 <type>,900
+<target> Ba4.6P3O12Cl <precursors> BaCO3 | BaCl2 | PH9(NO2)2 <type>,1100
+<target> Ca3MnCuO6 <precursors> CaCO3 | CuO | MnO2 <type>,700
+<target> Ca0.98Yb0.02Nb0.01Mn0.99O3 <precursors> CaCO3 | MnO2 | Nb2O5 | Yb2O3 <type>,1000
+<target> Nd0.2V1.8Bi4O11 <precursors> Bi2O3 | Nd2O3 | V2O5 <type>,700
+<target> Ca2.5Co4B0.5O9 <precursors> B2O3 | CaCO3 | Co2O3 <type>,900
+<target> Na0.09Sr0.91RuO3 <precursors> Na2CO3 | RuO2 | SrCO3 <type>,600
+<target> BaCa0.15Ce0.85O3 <precursors> BaH6(CO)4 | CaO | Ce(NO3)3 <type>,1050
+<target> LiNb3CuO9 <precursors> CuO | Li2CO3 | Nb2O5 <type>,900
+<target> Dy0.099Ti0.34Fe0.66Pb0.34Bi0.561O3 <precursors> Bi2O3 | Dy2O3 | Fe2O3 | PbO | TiO2 <type>,850
+<target> BaFe0.6In0.4O3 <precursors> BaCO3 | Fe2O3 | In2O3 <type>,1000
+<target> Sr2Ca0.5Eu0.5Cu2.25Pb0.75O <precursors> CaCO3 | CuO | Eu2O3 | PbO | SrCO3 <type>,850
+<target> BaCe0.5Zr0.2In0.3O3 <precursors> BaCO3 | CeO2 | In2O3 | ZrO2 <type>,1450
+<target> CeNbO4.25 <precursors> CeO2 | Nb2O5 <type>,1000
+<target> K0.2Nb0.2Fe0.8Bi0.8O3 <precursors> Bi2O3 | Fe2O3 | K2CO3 | Nb2O5 <type>,900
+<target> Sr0.46Ca0.54Gd0.04Eu0.01WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type>,900
+<target> LiMn1.9Zn0.1O4 <precursors> Li2CO3 | MnCO3 | ZnO <type>,750
+<target> Na0.4Li3.6Ti5O12 <precursors> Li2CO3 | Na2CO3 | TiO2 <type>,750
+<target> CaTi3Al8O18 <precursors> Al2O3 | CaCO3 | TiO2 <type>,1500
+<target> CaGd1.6W4O16 <precursors> CaCO3 | Gd2O3 | WO3 <type>,1000
+<target> Mn0.6Fe2Zn0.4O4 <precursors> Fe2O3 | MnO | ZnO <type>,900
+<target> Ca0.2Y0.8Cr0.8Co0.2O3 <precursors> CaCO3 | Co3O4 | Cr2O3 | Y2O3 <type>,1200
+<target> Mg0.5LaSn0.5O3 <precursors> La2O3 | MgO | SnO2 <type>,1200
+<target> Ba0.3Sr0.7Al2O4 <precursors> Al2O3 | BaCO3 | SrCO3 <type>,1300
+<target> BaY0.2Zr0.8O3 <precursors> BaCO3 | Y2O3 | ZrO2 <type>,1500
+<target> BaNd0.4Y1.6CuO5 <precursors> BaCO3 | CuO | Nd2O3 | Y2O3 <type>,850
+<target> LaCr0.25Mn0.75O3 <precursors> Cr2O3 | La2O3 | MnO2 <type>,1000
+<target> Fe2Ni0.5Zn0.5O4 <precursors> Fe2O3 | NiO | ZnO <type>,750
+<target> Ba0.4Mg0.533La0.6Nb0.467O3 <precursors> BaCO3 | La2O3 | MgO | Nb2O5 <type>,1200
+<target> Na3.6Y0.8Al0.1Si2.9O9 <precursors> Al2O3 | Na2CO3 | SiO2 | Y2O3 <type>,900
+<target> Zr0.51Ti0.49PbO3 <precursors> PbO | TiO2 | ZrO2 <type>,850
+<target> NaBa3.88Tb0.12B3O9 <precursors> B(HO)3 | BaCO3 | Na2CO3 | Tb4O7 <type>,950
+<target> Ba1.6Sr1.4Fe24Co2O41 <precursors> BaH6(CO)4 | Co(NO3)2 | Fe(NO3)3 | Sr(NO3)2 <type>,500
+<target> Li0.25Ba0.1La0.25Mo0.5Pb0.9O3 <precursors> BaCO3 | La2O3 | Li2CO3 | MoO3 | PbO <type>,650
+<target> Sr2ReFeO6 <precursors> Fe2O3 | ReO3 | SrCO3 <type>,1000
+<target> Sr2.7La0.3Fe2O7 <precursors> Fe2O3 | La2O3 | SrCO3 <type>,1100
+<target> Mn0.02Zn0.98O1.02 <precursors> MnO2 | ZnO <type>,400
+<target> Mn2BiO5 <precursors> Bi2O3 | MnCO3 <type>,800
+<target> Rb0.015Na0.485TiBi0.5O3 <precursors> Bi2O3 | Na2CO3 | Rb2CO3 | TiO2 <type>,850
+<target> Li0.2La0.8MnO3 <precursors> La2O3 | Li2CO3 | MnO2 <type>,1000
+<target> Cu0.06Zn0.94O <precursors> Cu2O | ZnO <type>,400
+<target> Ba4Cr0.1In3.9O10 <precursors> BaCO3 | Cr2O3 | In2O3 <type>,1100
+<target> LiTi0.05Ni0.95O2 <precursors> LiHO | Ni(HO)2 | TiO2 <type>,550
+<target> Ca0.3Ce0.05La0.65MnO3 <precursors> CaCO3 | CeO2 | La2O3 | MnO2 <type>,1150
+<target> Sr0.931La0.033MoO4 <precursors> La2O3 | MoO3 | SrCO3 <type>,750
+<target> BaCa0.33Nb0.67O3 <precursors> Ba(NO3)2 | CaCO3 | Nb2O5 <type>,1000
+<target> Ba3Nb2CoO9 <precursors> BaCO3 | CoCO3 | Nb2O5 <type>,1230
+<target> LiMn1.62Fe0.38O4 <precursors> Fe2O3 | LiHO | MnO2 <type>,400
+<target> La5Ti3.5Zn0.5O15 <precursors> La2O3 | TiO2 | ZnO <type>,1400
+<target> K0.106Na0.374Mg0.02Ti0.98Bi0.52O3 <precursors> Bi2O3 | K2CO3 | MgO | Na2CO3 | TiO2 <type>,800
+<target> BaMg0.333Ti0.017TaW0.017O3 <precursors> BaCO3 | Mg5H2(C2O7)2 | Ta2O5 | TiO2 | WO3 <type>,1200
+<target> Ba0.2Cr0.05Fe0.95Bi0.8O3 <precursors> BaCO3 | Bi2O3 | Cr2O3 | Fe2O3 <type>,840
+<target> Er0.1FeBi0.9O3 <precursors> Bi2O3 | Er2O3 | Fe2O3 <type>,650
+<target> Sr0.2Mg0.14La0.8Cr0.3Ga0.56O3 <precursors> Cr2O3 | Ga2O3 | La2O3 | MgO | SrCO3 <type>,1450
+<target> BaNd0.1Ce0.9O3 <precursors> BaCO3 | CeO2 | Nd2O3 <type>,1350
+<target> SrSc0.05Zr0.95O3 <precursors> Sc2O3 | SrCO3 | ZrO2 <type>,1350
+<target> Sr0.4La0.6Ti0.3Fe0.7O3 <precursors> Fe2O3 | La2O3 | SrCO3 | TiO2 <type>,1000
+<target> LiMn0.8Co0.2NiO2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Mg0.1LaGa0.45Al0.45O2.95 <precursors> Al2O3 | Ga2O3 | La2O3 | MgO <type>,1100
+<target> Nb1.5Cd0.2Zn0.8Bi1.5O7 <precursors> Bi2O3 | CdO | Nb2O5 | ZnO <type>,800
+<target> Sc4B4O12 <precursors> B2O3 | Sc2O3 <type>,1000
+<target> K0.036Na0.164La0.6TiBi0.2O3 <precursors> Bi2O3 | K2CO3 | La2O3 | Na2CO3 | TiO2 <type>,850
+<target> SrLaRhO4 <precursors> La2O3 | Rh2O3 | SrCO3 <type>,1200
+<target> NaTi3Cu3SbO12 <precursors> CuO | Na2CO3 | Sb2O3 | TiO2 <type>,950
+<target> Ca2.85Dy0.15Co2O6 <precursors> CaCO3 | Co3O4 | Dy2O3 <type>,950
+<target> Ca0.7Ti4Cu3Bi0.2O12 <precursors> Bi2O3 | CaCO3 | CuO | TiO2 <type>,950
+<target> SrTi4Bi4O <precursors> Bi2O3 | SrCO3 | TiO2 <type>,750
+<target> La0.08Zr0.634Ti0.341Pb0.9Sb0.02O3 <precursors> La2O3 | PbO | Sb2O3 | TiO2 | ZrO2 <type>,1000
+<target> Ca0.4Mg0.2La0.6Ti3Al7.8O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 | TiO2 <type>,1500
+<target> Sr0.08La0.92MnO3 <precursors> La2O3 | Mn3O4 | SrCO3 <type>,1050
+<target> SrCa0.8La1.2Mn2O7 <precursors> CaCO3 | La2O3 | MnO2 | SrCO3 <type>,1200
+<target> Ba3La3Ti4NbO18 <precursors> BaCO3 | La2O3 | Nb2O5 | TiO2 <type>,1400
+<target> Ba3V0.3Cr1.7O8 <precursors> BaCO3 | Cr2O3 | V2O5 <type>,1200
+<target> Mn1.6Fe0.4O3 <precursors> Fe2O3 | Mn2O3 <type>,1300
+<target> Li0.2Lu0.2Mo2Ag0.8O8 <precursors> AgNO3 | Li2CO3 | Lu2O3 | Mo2O3 <type>,750
+<target> Nd0.85Ti3Bi3.15O12 <precursors> Bi2O3 | Nd2O3 | TiO2 <type>,900
+<target> Gd0.05Pr0.3Ce0.65O2 <precursors> CeO2 | Gd2O3 | Pr6O11 <type>,1100
+<target> Sr0.99Eu0.03La0.98Zn0.99O3.495 <precursors> Eu2O3 | La2O3 | SrCO3 | ZnO <type>,1250
+<target> SrSm0.2Ta2Bi1.8O9 <precursors> Bi2O3 | Sm2O3 | SrCO3 | Ta2O5 <type>,800
+<target> Li6.75Ca0.25La2.75Zr1.75Nb0.25O12 <precursors> CaCO3 | La2O3 | LiHO | Nb2O5 | ZrO2 <type>,900
+<target> BaLa1.6Ti0.2Mn0.8O3 <precursors> BaCO3 | La2O3 | MnO | TiO2 <type>,1250
+<target> Na0.4Li0.1Hf0.02Ti0.98Bi0.5O3 <precursors> Bi2O3 | HfO2 | Li2CO3 | Na2CO3 | TiO2 <type>,850
+<target> Sr0.8Ti0.6Nb0.4O3 <precursors> Nb2O5 | SrCO3 | TiO2 <type>,950
+<target> ZnB2SiBi2O9 <precursors> B(HO)3 | Bi2O3 | SiO2 | ZnO <type>,1200
+<target> Mg0.1Gd0.22La0.78Ga0.8Al0.1O2.95 <precursors> Al2O3 | Ga2O3 | Gd2O3 | La2O3 | MgO <type>,1100
+<target> Li2ZnGeO4 <precursors> GeO2 | Li2CO3 | ZnO <type>,1100
+<target> SrLaCoO4 <precursors> CoO | La2O3 | SrCO3 <type>,1050
+<target> Sr0.6La0.4Ta0.2Co0.8O3 <precursors> Co3O4 | La2O3 | SrCO3 | Ta2O5 <type>,1000
+<target> Ca2Co2Bi2O <precursors> Bi2O3 | CaCO3 | Co2O3 <type>,820
+<target> MgLaAl10O18 <precursors> Al2O3 | La2O3 | MgCO3 <type>,1500
+<target> Ti0.94Nb0.04Cu0.02O2 <precursors> CuO | Nb2O5 | TiO2 <type>,850
+<target> NdTi0.5Zn0.5O3 <precursors> Nd2O3 | TiO2 | ZnO <type>,1100
+<target> K0.473Na0.473Li0.054NbO3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 <type>,850
+<target> BaNb0.2Fe0.8O3 <precursors> BaCO3 | Fe2O3 | Nb2O5 <type>,1200
+<target> Eu1.4La1.57Ga5GeBi0.03O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type>,1250
+<target> Sr4.4Ca1.45Sb0.55O3 <precursors> CaCO3 | Sb2O3 | SrCO3 <type>,1200
+<target> La0.9Mn0.81Al0.29O3 <precursors> Al2O3 | La2O3 | MnO2 <type>,1000
+<target> LiMn0.4CoNi0.8O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Ba0.55Sr0.45Nb2O6 <precursors> BaCO3 | Nb2O5 | SrCO3 <type>,1200
+<target> La0.4Ti0.2Ta0.4O2 <precursors> La2O3 | Ta2O5 | TiO2 <type>,500
+<target> LiCoPO4 <precursors> Co3O4 | LiHO | PH9(NO2)2 <type>,800
+<target> Sr2Gd1.4Ce0.6RuCu2O10 <precursors> CeO2 | CuO | Gd2O3 | RuO2 | SrCO3 <type>,1060
+<target> Na0.5La0.5Nb1.95W0.05Bi2O9 <precursors> Bi2O3 | La2O3 | Na2CO3 | Nb2O5 | WO3 <type>,900
+<target> Li0.8La0.2TiO3 <precursors> La2O3 | Li2CO3 | TiO2 <type>,1200
+<target> BaFe0.8In0.2O3 <precursors> BaCO3 | Fe2O3 | In2O3 <type>,1000
+<target> SrFe0.1Co0.85P0.05O3 <precursors> Co3O4 | Fe2O3 | PH6NO4 | SrCoO3 <type>,1000
+<target> BaCa5.64P4O17 <precursors> BaCO3 | CaCO3 | PH6NO4 <type>,1350
+<target> K0.492Na0.492Ba0.015Nb0.995Cu0.004O3 <precursors> BaCO3 | CuO | K2CO3 | Na2CO3 | Nb2O5 <type>,900
+<target> Ca0.1Mg0.1Mn0.3Fe2Zn0.5O4 <precursors> CaCO3 | Fe2O3 | MgO | MnCO3 | ZnO <type>,900
+<target> Sr0.91Al2Si2O8 <precursors> Al2O3 | SiO2 | SrCO3 <type>,1400
+<target> Na0.32Sr0.08Co2O4 <precursors> Co3O4 | Na2CO3 | SrCO3 <type>,880
+<target> Tm2W3O12 <precursors> Tm2O3 | WO3 <type>,900
+<target> Li6.9La3Zr1.9Ta0.1O12 <precursors> La2O3 | LiHO | Ta2O5 | ZrO2 <type>,900
+<target> Sr2HoFeCu2O7 <precursors> CuO | Fe2O3 | Ho2O3 | SrCO3 <type>,900
+<target> Y2Cu2O5 <precursors> Cu2O3 | Y2O3 <type>,1100
+<target> SrYb0.15Zr0.85O2.925 <precursors> SrCO3 | Yb2O3 | ZrO2 <type>,1250
+<target> Ho0.01Y1.99O3 <precursors> Ho2O3 | Y2O3 <type>,800
+<target> Ba0.995TiBi0.005O3 <precursors> BaCO3 | Bi2O3 | TiO2 <type>,1050
+<target> CaTi4Cu3O12 <precursors> CaH2(CO2)2 | Cu(NO3)2 | TiH36(C4O)4 <type>,1000
+<target> Ba1.2La0.8YCu3O <precursors> BaCO3 | CuO | La2O3 | Y2O3 <type>,920
+<target> LaNb0.97Ge0.03O4 <precursors> GeO2 | La2O3 | Nb2O5 <type>,700
+<target> EuVO4 <precursors> Eu2O3 | V2O5 <type>,1000
+<target> Ba2Nd4Cu2O10 <precursors> BaCO3 | CuO | Nd2O3 <type>,1010
+<target> Gd0.95Sm0.05Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | Gd2O3 | Sm2O3 <type>,1100
+<target> Ca2CoTeO6 <precursors> CaCO3 | CoCO3 | Te(HO)6 <type>,950
+<target> Sr0.3La0.7CrO3 <precursors> Cr2O3 | La2O3 | SrCO3 <type>,1000
+<target> BaTi0.05Nb0.5Fe0.45O3 <precursors> BaCO3 | Fe2O3 | Nb2O5 | TiO2 <type>,1200
+<target> LiW2FeO8 <precursors> Fe2O3 | Li2CO3 | WO3 <type>,700
+<target> Ti0.543Sn0.444O3 <precursors> SnO2 | TiO2 <type>,1000
+<target> BaMgO3 <precursors> BaCO3 | MgO <type>,950
+<target> RhCuO2 <precursors> Cu2O | Rh2O3 <type>,1200
+<target> Sr0.5Ca0.5Al2O4 <precursors> Al2O3 | CaCO3 | SrCO3 <type>,1200
+<target> Sr0.1Nd0.6TiO3 <precursors> Nd2O3 | SrCO3 | TiO2 <type>,1150
+<target> La0.03Zr0.536Ti0.439Pb0.9Bi0.07O3 <precursors> Bi2O3 | La2O3 | PbO | TiO2 | ZrO2 <type>,900
+<target> Li2MnP2O7 <precursors> Li2CO3 | Mn(CO2)2 | PH9(NO2)2 <type>,600
+<target> K0.882Na0.118NbO3 <precursors> K2CO3 | Na2CO3 | Nb2O5 <type>,850
+<target> K0.5Na0.5NbCu0.75O3 <precursors> CuO | K2CO3 | Na2CO3 | Nb2O5 <type>,850
+<target> Sr0.05La0.95Cr0.005Co0.995O3 <precursors> Co3O4 | Cr2O3 | La2O3 | SrCO3 <type>,1000
+<target> Zr0.135Ti0.315Nb0.367Ni0.183PbO3 <precursors> Nb2O5 | NiO | PbO | TiO2 | ZrO2 <type>,1050
+<target> Nd0.01Y0.99VO4 <precursors> Nd2O3 | V2O5 | Y2O3 <type>,650
+<target> Ba20Sr20Nb80P40O340 <precursors> BaCO3 | Nb2O5 | PH9(NO2)2 | SrCO3 <type>,1100
+<target> V0.06Zn0.97O1.12 <precursors> V2O5 | ZnO <type>,700
+<target> Sr0.3La0.7Ti0.1Mn0.9O3 <precursors> La2O3 | MnO2 | SrCO3 | TiO2 <type>,900
+<target> Li2Ba1.9Ce0.1Si2O7 <precursors> BaCO3 | CeO2 | Li2CO3 | SiO2 <type>,1100
+<target> EuLa1.97Ga5GeBi0.03O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type>,1250
+<target> BaY0.5Co3ZnIn0.5O7 <precursors> BaCO3 | Co3O4 | In2O3 | Y2O3 | ZnO <type>,1000
+<target> Ba0.4Sr0.6Ti0.8Mn0.2O3 <precursors> BaCO3 | MnCO3 | SrCO3 | TiO2 <type>,1200
+<target> Nd0.1V1.9Bi4O11 <precursors> Bi2O3 | Nd2O3 | V2O5 <type>,700
+<target> Ba2LaV3O11 <precursors> BaCO3 | La2O3 | VH4NO3 <type>,800
+<target> Ca0.993Yb0.6Y0.4AlO4 <precursors> Al2O3 | CaCO3 | Y2O3 | Yb2O3 <type>,1000
+<target> Gd2Ti0.8Mn0.2ZnO6 <precursors> Gd2O3 | MnCO3 | TiO2 | ZnO <type>,1275
+<target> Ba0.8CoO2 <precursors> Ba(NO3)2 | Co3O4 <type>,850
+<target> La0.2Mn1.6Bi0.8O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type>,1000
+<target> SrGa2O4 <precursors> Ga2O3 | Sr2CO3 <type>,1200
+<target> TiPb0.9Bi0.1O3 <precursors> Bi2O3 | PbO | TiO2 <type>,800
+<target> Sr0.1La0.9Ni0.2Ga0.8O3 <precursors> Ga2O3 | La2O3 | NiO | SrCO3 <type>,1000
+<target> Ba3.4P3O12Cl <precursors> BaCO3 | BaCl2 | PH9(NO2)2 <type>,1100
+<target> LiMn0.2Co0.8Ni0.2O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> SrNd0.05Ce0.95O3 <precursors> CeO2 | Nd2O3 | SrCO3 <type>,1300
+<target> Sr0.992Pr0.005ZrO3 <precursors> Pr6O11 | SrCO3 | ZrO2 <type>,1400
+<target> Ba2Fe12Co1.2Zn2O22 <precursors> BaCO3 | Co2O3 | Fe2O3 | ZnO <type>,1050
+<target> Ca3Ce0.12La2.88B5O15 <precursors> B(HO)3 | CaCO3 | CeO2 | La2O3 <type>,1100
+<target> Mg2Ti0.4Sn0.6O4 <precursors> MgCO3 | SnO2 | TiO2 <type>,1150
+<target> Ca0.1Zr0.8Nb2Zn0.9Sn0.2O8 <precursors> CaCO3 | Nb2O5 | SnO2 | ZnO | ZrO2 <type>,900
+<target> Na2Ba4Nb10O30 <precursors> BaCO3 | Na2CO3 | Nb2O5 <type>,1200
+<target> Na0.75Li0.23Mn0.77O2 <precursors> Li2CO3 | MnO2 | Na2CO3 <type>,800
+<target> Sr5SiO4Cl6 <precursors> SiO2 | SrCO3 | SrCl2 <type>,800
+<target> Li2MnSiO4 <precursors> LiHO | MnCO3 | SiO2 <type>,900
+<target> KTi0.6Mn0.4O2 <precursors> K2CO3 | Mn2O3 | TiO2 <type>,1000
+<target> Ba2PrCu3O7 <precursors> BaCO3 | CuO | Pr6O11 <type>,900
+<target> Ca0.24La0.02Ti0.97Mn0.02Pb0.75O3 <precursors> CaCO3 | La2O3 | MnO2 | PbO | TiO2 <type>,850
+<target> Sr0.3La0.7MnO3 <precursors> La2CO3 | MnCO3 | SrCO3 <type>,1200
+<target> LaMo0.05CoNiO3 <precursors> Co3O4 | La2O3 | MoO3 | NiO <type>,1100
+<target> Ba4.2Nd9.2Ti17.75Sn0.25O54 <precursors> BaCO3 | Nd2O3 | SnO2 | TiO2 <type>,1100
+<target> Ca0.4Eu0.2MnBi0.4O3 <precursors> Bi2O3 | CaCO3 | Eu2O3 | MnO2 <type>,900
+<target> Lu2.25In0.75Al5O12 <precursors> Al2O3 | In2O3 | Lu2O3 <type>,1500
+<target> Nb0.1V0.9Bi2O5.5 <precursors> Bi2O3 | Nb2O5 | V2O5 <type>,800
+<target> Sr3RuFeO7 <precursors> Fe2O3 | RuO2 | SrCO3 <type>,1000
+<target> Mn0.01Zn0.99O1.01 <precursors> MnO2 | ZnO <type>,400
+<target> BaLaTaNiO6 <precursors> BaCO3 | La2O3 | NiO | Ta2O5 <type>,1150
+<target> MgMnFeO4 <precursors> Fe2O3 | MgO | MnO2 <type>,900
+<target> Sr1.2Ca0.8Nb2O7 <precursors> CaCO3 | Nb2O5 | SrCO3 <type>,900
+<target> La0.12Ti0.873Mn0.097Pb0.88O3 <precursors> La2O3 | MnO2 | PbO | TiO2 <type>,400
+<target> BaTi0.4Nb0.3Co0.3O3 <precursors> BaCO3 | Co2O3 | Nb2O5 | TiO2 <type>,1000
+<target> BaNd1.4La0.6ZnO5 <precursors> BaCO3 | La2O3 | Nd2O3 | ZnO <type>,950
+<target> LiMnBO3 <precursors> B(HO)3 | LiH3(CO)2 | Mn(CO2)2 <type>,600
+<target> Ba0.6Sr0.4TiBi0.8O3 <precursors> BaCO3 | Bi2O3 | SrCO3 | TiO2 <type>,1100
+<target> SrTi0.5Mn0.5O3 <precursors> MnCO3 | SrCO3 | TiO2 <type>,1000
+<target> Sr0.7La0.3VO3 <precursors> La2O3 | SrCO3 | V2O5 <type>,1450
+<target> Nd0.4VBi0.6O4 <precursors> Bi2O3 | Nd2O3 | V2O5 <type>,800
+<target> Sr0.3La0.7Mn0.8Fe0.2O3 <precursors> Fe2O3 | La2O3 | MnCO3 | SrCO3 <type>,1200
+<target> K0.81Li0.27Ti1.73O4 <precursors> K2CO3 | Li2CO3 | TiO2 <type>,1100
+<target> Ba0.9Sm0.1Zr0.52Ti0.48O3 <precursors> BaCO3 | Sm2O3 | TiO2 | ZrO2 <type>,950
+<target> NbCu0.016BiO4 <precursors> Bi2O3 | CuO | Nb2O5 <type>,700
+<target> Gd0.1La0.4TiO3 <precursors> Gd2O3 | La2O3 | TiO2 <type>,1100
+<target> Ba1.4La0.6YCu3O <precursors> BaCO3 | CuO | La2O3 | Y2O3 <type>,920
+<target> Ba7Y2TiMn4O20 <precursors> BaCO3 | MnO2 | TiO2 | Y2O3 <type>,900
+<target> Sr1.995MgSi2O7 <precursors> MgO | SiO2 | SrCO3 <type>,1350
+<target> Sr0.7Ca0.3LaRhO4 <precursors> CaCO3 | La2O3 | Rh2O3 | SrCO3 <type>,1200
+<target> NaLi3Ti5O12 <precursors> Li2CO3 | Na2CO3 | TiO2 <type>,750
+<target> MgGd1.9TiO6 <precursors> Gd2O3 | MgO | TiO2 <type>,1400
+<target> Ba0.96Yb0.02Ti0.96Fe0.02Bi0.04O3 <precursors> BaCO3 | Bi2O3 | Fe2O3 | TiO2 | Yb2O3 <type>,900
+<target> Gd0.1Si3Bi3.9O12 <precursors> Bi2O3 | Gd2O3 | SiO2 <type>,850
+<target> Ba0.75Sr0.25Al2Si2O8 <precursors> Al2O3 | BaCO3 | SiO2 | SrCO3 <type>,950
+<target> Dy2Ce2O7 <precursors> CeO2 | Dy2O3 <type>,800
+<target> Sr2.4Y1.6Si6O18 <precursors> SiO2 | SrCO3 | Y2O3 <type>,1300
+<target> Ca1.05Nd0.95Ti0.05Al0.95O4 <precursors> Al2O3 | CaCO3 | Nd2O3 | TiO2 <type>,1300
+<target> NaSr2.99Y0.2P3O12F <precursors> Na2CO3 | PH9(NO2)2 | SrCO3 | SrF2 | Y2O3 <type>,1100
+<target> Lu0.6Nd2.4Al5O12 <precursors> Al2O3 | Lu2O3 | Nd2O3 <type>,800
+<target> Ca0.25Nd0.75CrO3 <precursors> CaCO3 | Cr2O3 | Nd2O3 <type>,1200
+<target> Ba2Fe12Cu1.6Zn1.2O22 <precursors> BaCO3 | CuO | Fe2O3 | ZnO <type>,1050
+<target> Sr0.4FeBi0.6O3 <precursors> Bi2O3 | Fe2O3 | SrO <type>,750
+<target> Sr0.46Ca0.54Gd0.04Eu0.06WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type>,900
+<target> BaMg0.067Nb0.667Ni0.266O3 <precursors> BaCO3 | MgO | Nb2O5 | NiO <type>,1200
+<target> La0.55MnAg0.45O3 <precursors> Ag2O | La2O3 | MnO3 <type>,900
+<target> Ba0.7Mg0.433La0.3Nb0.567O3 <precursors> BaCO3 | La2O3 | MgO | Nb2O5 <type>,1300
+<target> Nb0.2Fe0.8O3 <precursors> Fe2O3 | Nb2O5 <type>,800
+<target> Na3Zr1.6Nb0.32Si2PO12 <precursors> Na3PO4 | Nb2O5 | SiO2 | ZrO2 <type>,1100
+<target> Pr0.8WPb0.2O4 <precursors> H2WO4 | PbO | Pr6O11 <type>,800
+<target> Li4Ti5CO12 <precursors> Li2CO3 | TiCO2 <type>,500
+<target> LiNb0.03Mn2O4 <precursors> Li2CO3 | MnO2 | Nb2O5 <type>,850
+<target> Na3AlO3 <precursors> Al(NO3)3 | Na2CO3 <type>,900
+<target> CsPO3 <precursors> Cs2CO3 | PH6NO4 <type>,550
+<target> LiSr3.99Sm0.01B3O9 <precursors> B(HO)3 | LiNO3 | Sm2O3 | Sr(NO3)2 <type>,1000
+<target> TiBi2O5 <precursors> Bi2O3 | TiO2 <type>,900
+<target> CaNb0.667Zn0.333O3 <precursors> CaCO3 | Nb2O5 | ZnO <type>,1200
+<target> Zn1.9P2O7 <precursors> PH9(NO2)2 | ZnO <type>,850
+<target> W3In2O12 <precursors> In2O3 | WO3 <type>,1000
+<target> Ba3NbMoO8.5 <precursors> BaCO3 | MoO3 | Nb2O5 <type>,900
+<target> CaTm0.08B2Bi1.92O7 <precursors> B(HO)3 | Bi2O3 | CaCO3 | Tm2O3 <type>,400
+<target> Ca3Fe0.4Co1.6O6 <precursors> CaO | Co3O4 | Fe2O3 <type>,800
+<target> Sr1.76La1.24Mn1.92Ru0.08O7 <precursors> La2O3 | Mn2O3 | RuO2 | SrCO3 <type>,1100
+<target> Ca0.93Y0.07Ti3.93Cu3Al0.07O12 <precursors> Al2O3 | CaCO3 | CuO | TiO2 | Y2O3 <type>,1000
+<target> Ca0.2Gd0.8CrO3 <precursors> Ca(NO3)2 | Cr(NO3)3 | Gd2O3 <type>,650
+<target> Na0.67CoO2 <precursors> Co3O4 | Na2CO3 <type>,800
+<target> Ca0.7Eu0.2Zr0.1Mo0.9Si0.1O4 <precursors> CaCO3 | Eu2O3 | MoO3 | SiO2 | ZrO2 <type>,1200
+<target> Ca0.98Sm0.02Nb2O6 <precursors> CaCO3 | Nb2O5 | Sm2O3 <type>,1250
+<target> Sr2Ti0.6Ru0.4O4 <precursors> RuO2 | SrCO3 | TiO2 <type>,1000
+<target> K0.1Na0.4TiBi0.5O3 <precursors> Bi2O3 | K2CO3 | Na2CO3 | TiO2 <type>,850
+<target> Sr0.2Mg0.05La0.8Fe0.15Ga0.8O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | MgO | SrCO3 <type>,1000
+<target> Mg0.2Rh0.8Ag0.8Cu0.2O2 <precursors> Ag2O | CuO | MgO | Rh2O3 <type>,930
+<target> LaMn1.2Bi0.6O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type>,1000
+<target> Mg0.88ZrNb2Ni0.12O8 <precursors> MgO | Nb2O5 | NiO | ZrO2 <type>,1100
+<target> Eu1.3La1.65Ga5GeBi0.05O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type>,1250
+<target> Ba2Sr3GdTi3V7O30 <precursors> BaCO3 | Gd2O3 | SrCO3 | TiO2 | V2O5 <type>,950
+<target> Ba3Fe24Co2O41 <precursors> BaCO3 | CoO | Fe2O3 <type>,1270
+<target> Gd0.995Sm0.005Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | Gd2O3 | Sm2O3 <type>,1100
+<target> Sr0.2Pr0.8Fe0.8Co0.2O3 <precursors> Co3O4 | Fe2O3 | Pr6O11 | SrCO3 <type>,1000
+<target> Lu0.185La0.815Mn2O5 <precursors> La2O3 | Lu2O3 | MnO2 <type>,1000
+<target> Sr2MoFe0.6Ga0.4O6 <precursors> Fe2O3 | Ga2O3 | MoO3 | SrCO3 <type>,1200
+<target> Ba0.4Ca1.2La1.4Mn2O7 <precursors> Ba(NO3)2 | CaCO3 | La2O3 | MnO2 <type>,950
+<target> Sr0.05Ca0.3Tb0.025La0.7MnO3 <precursors> CaCO3 | La2O3 | MnO2 | SrCO3 | Tb2O3 <type>,950
+<target> MgTi0.2O1.4 <precursors> MgO | TiO2 <type>,1000
+<target> LiMn0.4Co0.8Ni0.4O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Pr0.005Ce0.005La0.99BSiO5 <precursors> B(HO)3 | CeO2 | La2O3 | Pr6O11 | SiO2 <type>,1175
+<target> La0.4Mn1.4Bi0.6O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type>,1000
+<target> SrPr0.15Ta1.6Nb0.4Bi1.85O9 <precursors> Bi2O3 | Nb2O5 | Pr6O11 | SrCO3 | Ta2O5 <type>,900
+<target> Sr0.46Ca0.54Gd0.01Eu0.06WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type>,900
+<target> Ba0.985Ho0.01Zr0.025Ti0.975O3 <precursors> BaCO3 | Ho2O3 | TiO2 | ZrO2 <type>,1150
+<target> SmLa4Ti3CrO15 <precursors> Cr2O3 | La2O3 | Sm2O3 | TiO2 <type>,1200
+<target> Ba0.6Sr0.4AlSi5N7O2 <precursors> AlN | BaCO3 | Si3N4 | SiO2 | SrCO3 <type>,1600
+<target> NbAgO3 <precursors> Ag2O | Nb2O5 <type>,850
+<target> Lu1.2Ce1.8Al5O12 <precursors> Al2O3 | CeO2 | Lu2O3 <type>,800
+<target> Li4Ti5.75O12 <precursors> Li2CO3 | TiO2 <type>,850
+<target> Li22Ti12Nb6O50 <precursors> Li2CO3 | Nb2O5 | TiO2 <type>,850
+<target> Ca2.9Dy0.1Si2O7 <precursors> CaCO3 | Dy2O3 | SiO2 <type>,1350
+<target> Ba0.5SrLa0.5CoO3 <precursors> BaCO3 | Co3O | La2O3 | SrCO3 <type>,950
+<target> NaCoPO4 <precursors> Co(CO2)2 | Na2CO3 | PH9(NO2)2 <type>,800
+<target> Na0.472Ba0.065Ho0.5Bi0.472Sb0.5O3 <precursors> BaCO3 | Bi2O3 | Ho2O3 | Na2CO3 | Sb2O5 <type>,850
+<target> Y6W0.6Mo0.4O12 <precursors> MoO3 | WO3 | Y2O3 <type>,1300
+<target> K0.475Na0.475Li0.05Ta0.05Nb0.95O3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 | Ta2O5 <type>,850
+<target> NaLi3Ti6O14 <precursors> LiH3(CO)2 | NaH3(CO)2 | TiO2 <type>,900
+<target> Na0.48Sm0.32Co2O4 <precursors> Co3O4 | Na2CO3 | Sm2(CO3)3 <type>,880
+<target> Ba0.95Yb0.1Ce0.7Y0.1Zr0.1O3 <precursors> BaCO3 | CeO2 | Y2O3 | Yb2O3 | ZrO2 <type>,1100
+<target> ScPb2SbO6 <precursors> PbO | Sb2O3 | Sc2O3 <type>,950
+<target> Sr0.08Nd0.614TiO3 <precursors> Nd2O3 | SrCO3 | TiO2 <type>,1150
+<target> YNbO4 <precursors> Nb2O5 | Y2O3 <type>,1300
+<target> Ce0.6VBi0.4O4 <precursors> Bi2O3 | CeO2 | V2O5 <type>,650
+<target> LiMn0.6Co0.8Ni0.8O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Zn0.15Ga0.85N0.85O0.15 <precursors> Ga2O3 | H3N | H3NO2 | ZnO <type>,1000
+<target> Ca0.4BO3Cl <precursors> B(HO)3 | CaCO3 | CaCl2 <type>,900
+<target> Sr0.675Y0.6Ti0.7O3 <precursors> SrCO3 | TiO2 | Y2O3 <type>,1250
+<target> Sr0.1Mg0.4La0.9Ga0.6O3 <precursors> Ga2O3 | La(NO3)3 | Mg(NO3)3 | Sr(NO3)2 <type>,800
+<target> Ta0.05V0.95BiO4 <precursors> Bi2O3 | Ta2O5 | V2O5 <type>,800
+<target> SrFe0.4Ga0.6O3 <precursors> Fe2O3 | Ga2O3 | SrCO3 <type>,1000
+<target> Na0.667Ti0.667Ni0.333O2 <precursors> Na2CO3 | NiO | TiO2 <type>,900
+<target> Na0.48Sm0.04Nb2Bi2.48O9 <precursors> Bi2O3 | Na2CO3 | Nb2O5 | Sm2O3 <type>,900
+<target> BaSmMn2O5 <precursors> BaCO3 | Mn2O3 | Sm2O3 <type>,800
+<target> Sr0.97Dy0.02TiO3 <precursors> Dy2O3 | SrCO3 | TiO2 <type>,1150
+<target> La0.4Mn1.8O3 <precursors> La2O3 | Mn2O3 <type>,1000
+<target> Sr2Nb0.03O0.105 <precursors> Nb2O5 | SrCO3 <type>,900
+<target> K0.1Sr0.9FeO3 <precursors> FeH6(CO)4 | KCO2 | SrH6(CO)4 <type>,1200
+<target> Ba3Ce3Ti5Nb5O30 <precursors> BaCO3 | CeO2 | Nb2O5 | TiO2 <type>,1300
+<target> Ba1.88Eu0.12B2O5 <precursors> B(HO)3 | BaCO3 | Eu2O3 <type>,800
+<target> BaZrSi3O9 <precursors> BaCO3 | SiO2 | ZrO2 <type>,1400
+<target> Sr0.2La0.8Fe0.7Ga0.3O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | SrCO3 <type>,1100
+<target> Na0.6CoO2 <precursors> Co3O4 | Na2O2 <type>,700
+<target> Lu3Cr0.005Al4.995O12 <precursors> Al2O3 | Cr2O3 | Lu2O3 <type>,600
+<target> Sc0.16Zr0.92O2.08 <precursors> Sc2O3 | ZrO2 <type>,800
+<target> Sr0.962Sm0.025TiO3 <precursors> Sm2O3 | SrCO3 | TiO2 <type>,1150
+<target> Ca0.8Mg0.4La0.2Ga0.6O3 <precursors> CaCO3 | Ga2O3 | La2O3 | MgO <type>,950
+<target> Ca3Ce0.03La2.97B5O15 <precursors> B(HO)3 | CaCO3 | CeO2 | La2O3 <type>,1100
+<target> BaTa0.2Bi0.8O3 <precursors> BaCO3 | Bi2O3 | Ta2O5 <type>,750
+<target> Li2SrTi6O14 <precursors> Li2CO3 | SrCO3 | TiO2 <type>,950
+<target> LiLu0.2Mo2O8 <precursors> Li2CO3 | Lu2O3 | Mo2O3 <type>,750
+<target> Ba2Ca0.002Er0.995Pr0.002Cu3O7 <precursors> BaCO3 | CaCO3 | CuO | Er2O3 | Pr6O11 <type>,930
+<target> YMn0.75In0.25O3 <precursors> In2O3 | MnO | Y2O3 <type>,1200
+<target> Pr0.5Y0.5AlO3 <precursors> Al(NO3)3 | Pr6O11 | Y2O3 <type>,1400
+<target> Sr0.46Ca0.54Gd0.2Eu0.2WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type>,900
+<target> Mg1.6Cu0.4SiO4 <precursors> CuO | MgO | SiO2 <type>,1200
+<target> Y2Ti1.6Sn0.4O7 <precursors> SnO2 | TiO2 | Y2O3 <type>,1500
+<target> LiMn0.4Co0.6Ni0.8O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type>,900
+<target> Na1.99Zn0.85Ga0.15GeO4 <precursors> Ga2O3 | GeO2 | Na2CO3 | ZnO <type>,900
+<target> Li0.5CrFe1.5O4 <precursors> Cr2O3 | Fe2O3 | Li2CO3 <type>,700
+<target> Ca0.04Ce2La1.96O7 <precursors> CaCO3 | CeO2 | La2O3 <type>,900
+<target> Na2Mg2PrV3O12 <precursors> MgO | Na2CO3 | Pr6O11 | VH4NO3 <type>,750
+<target> Ba3Fe24Co0.8Zn1.2O41 <precursors> BaCO3 | Co3O4 | Fe2O3 | ZnO <type>,1300
+<target> Sm0.2Ce0.8Cu2O3.9 <precursors> Ce(NO3)3 | Cu(NO3)2 | Sm2O3 <type>,600
+<target> Sr0.7La0.3Ti0.8Cr0.2O3 <precursors> Cr2O3 | La2O3 | SrCO3 | TiO2 <type>,1300
+<target> Ba0.9Nb0.1Fe0.2Co0.7O3 <precursors> BaCO3 | Co3O4 | Fe2O3 | Nb2O5 <type>,800
+<target> Na0.475Ba0.05TiBi0.475O3 <precursors> BaCO3 | Bi2O3 | Na2CO3 | TiO2 <type>,800
+<target> Li2V0.03Fe0.97SiO4 <precursors> Fe(CO2)2 | LiH3(CO)2 | SiH20(C2O)4 | V2O5 <type>,350
+<target> La0.8Mn1.6O3 <precursors> La2O3 | Mn2O3 <type>,1000
+<target> BaCeFeBiO6 <precursors> BaCO3 | Bi2O3 | CeO2 | Fe2O3 <type>,900
+<target> Ba9.985Bi0.015P6O24Cl2 <precursors> BaCO3 | Bi2O3 | H4NCl | PH9(NO2)2 <type>,1100
+<target> Li1.15Mg3AlSi3.45O10.975F2 <precursors> Al2O3 | Li2CO3 | MgF2 | MgO | SiO2 <type>,900
+<target> BaCe0.95Ti0.05O3 <precursors> BaCO3 | CeO2 | TiO2 <type>,1200
+<target> Li2SrGeO4 <precursors> GeO2 | Li2CO3 | SrCO3 <type>,900
+<target> Sr0.6La0.4Cr0.02Mn0.98O3 <precursors> Cr2O3 | La2O3 | MnO2 | SrCO3 <type>,1000
+<target> BaZr0.092Ti0.832Sn0.075O3 <precursors> BaCO3 | SnO2 | TiO2 | ZrO2 <type>,1147
+<target> Sc1.5W3Al0.5O12 <precursors> Al2O3 | Sc2O3 | WO3 <type>,1100
+<target> Na0.01Ba0.99Nb0.501Fe0.501O3 <precursors> BaCO3 | Na2CO3 | NbFeO4 <type>,1100
+<target> Tb0.05Gd0.92Ce0.03Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | CeO2 | Gd2O3 | Tb4O7 <type>,1100
+<target> Al4SiC4 <precursors> Al | C | Si <type>,1800
+<target> CaEu0.4La1.6B10O19 <precursors> B(HO)3 | CaCO3 | Eu2O3 | La2O3 <type>,1000
+<target> YMn0.25In0.75O3 <precursors> In2O3 | MnO | Y2O3 <type>,1200
+<target> Na0.752Ba0.06TiO3 <precursors> BaCO3 | Na2CO3 | TiO2 <type>,800
+<target> Ba0.5Sr0.5Nb0.667Co0.333O3 <precursors> BaCO3 | CoO | Nb2O5 | SrCO3 <type>,1100
+<target> Tb0.05Gd0.93Ce0.02Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | CeO2 | Gd2O3 | Tb4O7 <type>,1100
+<target> Ba2La0.025Ti8.95Ta0.025O20 <precursors> BaCO3 | La2O3 | Ta2O5 | TiO2 <type>,1100
+<target> CaEu0.25La0.75WSbO8 <precursors> CaCO3 | Eu2O3 | La2O3 | Sb2O5 | WO3 <type>,1200
+<target> Sr0.85Gd0.15Fe11.85Co0.15O19 <precursors> Co3O4 | Fe2O3 | Gd2O3 | SrCO3 <type>,900
+<target> Sr0.5Sm0.5Co0.8Cu0.2O3 <precursors> CoO | CuO | Sm2O3 | SrCO3 <type>,1100
+<target> SrTiO3 <precursors> Sr(NO3)2 | TiO2 <type>,1050
+<target> ZnInGaO4 <precursors> Ga2O3 | In2O3 | ZnO <type>,1150
+<target> K0.452Na0.523Li0.058NbO3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 <type>,750
+<target> Ca0.2La0.8CrO3 <precursors> CaCO3 | Cr(NO3)3 | La2O3 <type>,900
+<target> Sr0.46Ca0.54Gd0.01Eu0.2WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type>,900
+<target> BaMg0.333Ta0.667O3 <precursors> BaCO3 | Mg5H2(C2O7)2 | Ta2O5 <type>,1200
+<target> Na0.12Ba0.76Ca2Ce0.12B2O6 <precursors> B(HO)3 | BaCO3 | CaCO3 | CeO2 | Na2CO3 <type>,950
+<target> Mg0.2Rh0.8Ag0.6Cu0.4O2 <precursors> Ag2O | CuO | MgO | Rh2O3 <type>,930
+<target> Sm0.5Y0.5Ti1.5W0.5O6 <precursors> Sm2O3 | TiO2 | WO3 | Y2O3 <type>,1250
+<target> Ca0.85Sm0.1Ti4Cu3O12 <precursors> CaCO3 | CuO | Sm2O3 | TiO2 <type>,800
+<target> NaSr2.99Y0.6P3O12F <precursors> Na2CO3 | PH9(NO2)2 | SrCO3 | SrF2 | Y2O3 <type>,1100
+<target> Sr0.925Dy0.05Ta2Bi2O9 <precursors> Bi2O3 | Dy2O3 | SrCO3 | Ta2O5 <type>,1000
+<target> La0.003Zr0.55Ti0.45Pb0.996O3 <precursors> La2O3 | PbO | TiO2 | ZrO2 <type>,950
+<target> Ba0.2Ca0.3La0.5MnO3 <precursors> BaCO3 | CaCO3 | La2O3 | MnCO3 <type>,1000
+<target> Li2Al2SiO6 <precursors> Al2O3 | Li2CO3 | SiO2 <type>,740
+<target> Li0.2Sr0.8Ta0.6Al0.4O3 <precursors> Al2O3 | Li2CO3 | SrCO3 | Ta2O5 <type>,1350
+<target> Ba0.98Sc0.013Zr0.3Ti0.7O3 <precursors> BaCO3 | Sc2O3 | TiO2 | ZrO2 <type>,1400
+<target> Ba1.7La0.3YCu3O <precursors> BaCO3 | CuO | La2O3 | Y2O3 <type>,950

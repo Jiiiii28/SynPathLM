@@ -1,0 +1,4786 @@
+[
+  {
+    "id": 31741,
+    "text": "<target> Ba0.975Ho0.025TiO3 <precursors> BaCO3 | Ho2O3 | TiO2 <type> solid-state <operations> calcin:850:4 <end>"
+  },
+  {
+    "id": 12493,
+    "text": "<target> Zr0.5Ti0.5PbO3 <precursors> PbO | TiO2 | ZrO2 <type> solid-state <operations> calcin:850:4 <end>"
+  },
+  {
+    "id": 21629,
+    "text": "<target> CaGdZrTa0.6Nb0.4O7 <precursors> CaCO3 | Gd2O3 | Nb2O5 | Ta2O5 | ZrO2 <type> solid-state <operations> calcin:1400:10 <end>"
+  },
+  {
+    "id": 18698,
+    "text": "<target> Ba0.97Mg0.03Zr0.02Ti0.98O3 <precursors> BaCO3 | MgCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 8040,
+    "text": "<target> Ba1.01Gd0.15Ce0.85O3 <precursors> BaCO3 | CeO2 | Gd2O3 <type> solid-state <operations> calcin:1300:8 <end>"
+  },
+  {
+    "id": 12165,
+    "text": "<target> LiSc0.06Mn1.94O4 <precursors> LiHO | MnO2 | Sc2O3 <type> solid-state <operations> calcin:800:24 <end>"
+  },
+  {
+    "id": 19306,
+    "text": "<target> Y2W0.5Mo2.5O12 <precursors> MoO3 | WO3 | Y2O3 <type> solid-state <operations> calcin:700:12 <end>"
+  },
+  {
+    "id": 31136,
+    "text": "<target> Ba0.1FeBi0.9O3 <precursors> Ba(NO3)2 | Bi(NO3)3 | Fe(NO3)3 <type> solid-state <operations> calcin:885:2 <end>"
+  },
+  {
+    "id": 8067,
+    "text": "<target> SrY3SiP5O20 <precursors> PH6NO4 | SiO2 | SrCO3 | Y2O3 <type> solid-state <operations> calcin:1100:6 <end>"
+  },
+  {
+    "id": 22801,
+    "text": "<target> Ba0.1Y0.2Fe0.98Bi0.7O3 <precursors> BaCO3 | Bi2O3 | Fe2O3 | Y2O3 <type> solid-state <operations> calcin:700:2 <end>"
+  },
+  {
+    "id": 32410,
+    "text": "<target> LiMn0.2CoNi0.8O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 31869,
+    "text": "<target> LaFe0.6Ga0.4O3 <precursors> Fe2O3 | Ga2O3 | La2O3 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 9592,
+    "text": "<target> Ca0.488Nd0.208Ti0.48Al0.426O2.4 <precursors> Al2O3 | CaCO3 | Nd2O3 | TiO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 8716,
+    "text": "<target> Sr1.6La0.4CuO4 <precursors> CuO | La2O3 | SrCO3 <type> solid-state <operations> calcin:950:12 <end>"
+  },
+  {
+    "id": 15396,
+    "text": "<target> Gd0.333Nd0.667TiNbO6 <precursors> Gd2O3 | Nb2O5 | Nd2O3 | TiO2 <type> solid-state <operations> calcin:1250:null <end>"
+  },
+  {
+    "id": 31053,
+    "text": "<target> Eu0.003Y2.997Al5O12 <precursors> Al2O3 | Eu2O3 | Y2O3 <type> solid-state <operations> calcin:600:4 <end>"
+  },
+  {
+    "id": 15464,
+    "text": "<target> Ba2Fe12Co0.4Cu1.6Zn1.2O22 <precursors> BaCO3 | Co2O3 | CuO | Fe2O3 | ZnO <type> solid-state <operations> calcin:1050:null <end>"
+  },
+  {
+    "id": 12889,
+    "text": "<target> Sr0.1Pb4.9Ge2.7Si0.3O11 <precursors> GeO2 | PbO | SiO2 | SrCO3 <type> solid-state <operations> calcin:560:null <end>"
+  },
+  {
+    "id": 21107,
+    "text": "<target> La0.05Zr0.634Ti0.341Pb0.9Bi0.05O3 <precursors> Bi2O3 | La2O3 | PbO | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 21055,
+    "text": "<target> SrTi3.96W0.04Bi4O15 <precursors> Bi2O3 | SrCO3 | TiO2 | WO3 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 18984,
+    "text": "<target> Sr0.3Ca0.7TiO3 <precursors> CaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1200:2 <end>"
+  },
+  {
+    "id": 11660,
+    "text": "<target> Sr3NdFe3O10 <precursors> Fe2O3 | Nd2O3 | SrCO3 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 35559,
+    "text": "<target> Ba0.273Ca0.227Mg0.25Ti0.75Bi0.5O3 <precursors> BaCO3 | Bi2O3 | CaCO3 | MgO | TiO2 <type> solid-state <operations> calcin:950:4 <end>"
+  },
+  {
+    "id": 7096,
+    "text": "<target> BaLaMn2O6 <precursors> BaCO3 | La2O3 | MnO2 <type> solid-state <operations> calcin:1500:null <end>"
+  },
+  {
+    "id": 11054,
+    "text": "<target> K0.8Ti0.2Mn0.8O2 <precursors> K2CO3 | Mn2O3 | TiO2 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 34471,
+    "text": "<target> Sr0.9Y0.1Ti0.9Co0.1O3 <precursors> Co(CO2)3 | SrCO3 | TiO2 | Y(CO2)3 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 20955,
+    "text": "<target> Na0.4Sr0.6Co2O4 <precursors> Co3O4 | Na2CO3 | SrCO3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 16762,
+    "text": "<target> Gd0.06FeBi0.94O3 <precursors> Bi2O3 | Fe2O3 | Gd2O3 <type> solid-state <operations> calcin:700:2 <end>"
+  },
+  {
+    "id": 19174,
+    "text": "<target> Ca0.993Yb0.2Y0.81AlO4.004 <precursors> Al2O3 | CaCO3 | Y2O3 | Yb2O3 <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 9912,
+    "text": "<target> Ca0.2CuO2 <precursors> CaCO3 | CuO <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 8495,
+    "text": "<target> La3Ti5Al15O37 <precursors> Al2O3 | La2O3 | TiO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 35969,
+    "text": "<target> Sr0.2La0.8Fe0.4Ni0.6O3 <precursors> Fe2O3 | La2O3 | NiO | SrCO3 <type> solid-state <operations> calcin:1200:24 <end>"
+  },
+  {
+    "id": 34376,
+    "text": "<target> Na0.19Sr0.81RuO3 <precursors> Na2CO3 | RuO2 | SrCO3 <type> solid-state <operations> calcin:600:24 <end>"
+  },
+  {
+    "id": 22666,
+    "text": "<target> Ta0.05BiSb0.95O4 <precursors> Bi2O3 | Sb2O3 | Ta2O5 <type> solid-state <operations> calcin:800:4 <end>"
+  },
+  {
+    "id": 8451,
+    "text": "<target> Ca2.95Dy0.05Si2O7 <precursors> CaCO3 | Dy2O3 | SiO2 <type> solid-state <operations> calcin:1350:3 <end>"
+  },
+  {
+    "id": 14165,
+    "text": "<target> Ba0.96Ca0.04Ti0.94Sn0.06O3 <precursors> BaCO3 | CaCO3 | SnO2 | TiO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 34160,
+    "text": "<target> Gd6MoO12 <precursors> Gd2O3 | MoO3 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 10200,
+    "text": "<target> Sr1.01TiO3.01 <precursors> SrCO3 | TiO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 11045,
+    "text": "<target> Ca0.7Sm0.2Ti4Cu3O12 <precursors> CaCO3 | CuO | Sm2O3 | TiO2 <type> solid-state <operations> calcin:800:6 <end>"
+  },
+  {
+    "id": 14981,
+    "text": "<target> Cs0.7Ti1.65Zn0.35O4 <precursors> Cs2CO3 | TiO2 | ZnO <type> solid-state <operations> calcin:1000:20 <end>"
+  },
+  {
+    "id": 23627,
+    "text": "<target> Li3VO4 <precursors> Li2CO3 | V2O5 <type> solid-state <operations> calcin:750:8 <end>"
+  },
+  {
+    "id": 14960,
+    "text": "<target> Ba0.02Sr0.98TiO3 <precursors> BaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:950:null <end>"
+  },
+  {
+    "id": 34666,
+    "text": "<target> Ca2Nb2O7 <precursors> CaCO3 | Nb2O5 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 12950,
+    "text": "<target> Sr0.05Mg0.02Fe0.98Bi0.95O3 <precursors> Bi2O3 | Fe2O3 | MgO | SrO <type> solid-state <operations> calcin:820:null <end>"
+  },
+  {
+    "id": 34893,
+    "text": "<target> La0.7MnAg0.3O3 <precursors> AgNO3 | La(NO3)3 | MnH6(CO)4 <type> solid-state <operations> calcin:600:10 <end>"
+  },
+  {
+    "id": 21152,
+    "text": "<target> Zr0.6Ti0.4PbO3 <precursors> Pb2O3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 14536,
+    "text": "<target> Ba9Y1.52Si6O24 <precursors> BaCO3 | SiO2 | Y2O3 <type> solid-state <operations> calcin:1130:3 <end>"
+  },
+  {
+    "id": 20033,
+    "text": "<target> Sr0.4La1.6TaFeO6 <precursors> Fe2O3 | La2O3 | SrCO3 | Ta2O5 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 17215,
+    "text": "<target> Li0.95Ti2P4O12 <precursors> Li2CO3 | PH6NO4 | TiO2 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 9290,
+    "text": "<target> Rb2Ca0.994Eu0.006P2O7 <precursors> CaCO3 | Eu2O3 | PH9(NO2)2 | Rb2CO3 <type> solid-state <operations> calcin:800:4 <end>"
+  },
+  {
+    "id": 31902,
+    "text": "<target> LiMn0.6Co0.2Ni0.2O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 8208,
+    "text": "<target> Ca0.45La0.39Fe11.82O19 <precursors> CaCO3 | Fe2O3 | La2O3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 15557,
+    "text": "<target> Ba0.2Sr0.5Ca0.3TiO3 <precursors> BaCO3 | CaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1150:10 <end>"
+  },
+  {
+    "id": 31639,
+    "text": "<target> BaTi0.6Nb0.2Co0.2O3 <precursors> BaCO3 | Co2O3 | Nb2O5 | TiO2 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 34073,
+    "text": "<target> SrPr0.04Nb2Bi1.96O9 <precursors> Bi2O3 | Nb2O5 | Pr6O11 | SrCO3 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 32266,
+    "text": "<target> Ba0.8Sr0.2Ti0.95Nb0.033Zn0.017O3 <precursors> BaCO3 | Nb2O5 | SrCO3 | TiO2 | ZnO <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 18201,
+    "text": "<target> La10InSi5O27 <precursors> In2O3 | La2O3 | SiO2 <type> solid-state <operations> calcin:1300:6 <end>"
+  },
+  {
+    "id": 23035,
+    "text": "<target> CaMg0.01Ti4Cu2.99O12 <precursors> CaCO3 | CuO | MgO | TiO2 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 23968,
+    "text": "<target> Ba6MgMn4O15 <precursors> BaCO3 | MgO | MnO2 <type> solid-state <operations> calcin:1350:8 <end>"
+  },
+  {
+    "id": 31250,
+    "text": "<target> BaMg0.4Ga0.6O3 <precursors> BaCO3 | Ga2O3 | MgO <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 15477,
+    "text": "<target> K0.2Ti0.4Mn0.6O2 <precursors> K2CO3 | Mn2O3 | TiO2 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 15034,
+    "text": "<target> Sr0.97Ti0.9Fe0.1O3 <precursors> Fe2O3 | SrCO3 | Ti <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 23584,
+    "text": "<target> Ba2Ca0.008Eu0.985Pr0.008Cu3O7 <precursors> BaCO3 | CaCO3 | CuO | Eu2O3 | Pr6O11 <type> solid-state <operations> calcin:930:24 <end>"
+  },
+  {
+    "id": 17299,
+    "text": "<target> Ba2Ti0.5TaZn0.5O6 <precursors> BaCO3 | Ta2O5 | TiO2 | ZnO <type> solid-state <operations> calcin:800:10 <end>"
+  },
+  {
+    "id": 21185,
+    "text": "<target> Sr0.46Ca0.54Gd0.2Eu0.3WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 30879,
+    "text": "<target> Ca0.7La0.2TiO3 <precursors> CaCO3 | La2O3 | TiO2 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 21447,
+    "text": "<target> La0.2Mn1.6O3 <precursors> La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 13109,
+    "text": "<target> Sr0.46Ca0.54Gd0.2Eu0.1WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 15518,
+    "text": "<target> Ba2Co9O14 <precursors> BaCO3 | Co3O4 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 15793,
+    "text": "<target> Eu0.8La2.15Ga5GeBi0.05O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 13646,
+    "text": "<target> LiBa3MgV3O12 <precursors> BaCO3 | Li2CO3 | MgO | VH4NO3 <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 15825,
+    "text": "<target> Rb2CaP2O7 <precursors> CaCO3 | PH9(NO2)2 | Rb2CO3 <type> solid-state <operations> calcin:800:4 <end>"
+  },
+  {
+    "id": 34387,
+    "text": "<target> La10.5Al1.5Si4.5O27.005 <precursors> Al(HO)3 | La2O3 | SiO2 <type> solid-state <operations> calcin:1200:5 <end>"
+  },
+  {
+    "id": 15199,
+    "text": "<target> LiMn0.4NiO2 <precursors> Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 14266,
+    "text": "<target> CaMg2Lu2Ge0.6Si2.4O12 <precursors> CaO | GeO2 | Lu2O3 | MgO | SiO2 <type> solid-state <operations> calcin:1300:4 <end>"
+  },
+  {
+    "id": 35984,
+    "text": "<target> Sr0.3Ca0.7LaRhO4 <precursors> CaCO3 | La2O3 | Rh2O3 | SrCO3 <type> solid-state <operations> calcin:1200:null <end>"
+  },
+  {
+    "id": 21291,
+    "text": "<target> Y6W0.4Mo0.6O12 <precursors> MoO3 | WO3 | Y2O3 <type> solid-state <operations> calcin:1300:20 <end>"
+  },
+  {
+    "id": 14775,
+    "text": "<target> Ca0.9Pr0.05Nb1.8Mn0.2O9 <precursors> CaCO3 | MnO2 | Nb2O5 | Pr2O3 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 35619,
+    "text": "<target> Sr0.25La0.75Cr0.5Mn0.5O3 <precursors> Cr2O3 | La2O3 | Mn3O4 | SrCO3 <type> solid-state <operations> calcin:1450:60 <end>"
+  },
+  {
+    "id": 23141,
+    "text": "<target> Ti0.96Mn0.02Fe0.02PbO3 <precursors> Fe2O3 | MnO2 | PbO | TiO2 <type> solid-state <operations> calcin:1050:1 <end>"
+  },
+  {
+    "id": 17103,
+    "text": "<target> Ca2.7Dy0.3Co2O6 <precursors> CaCO3 | Co3O4 | Dy2O3 <type> solid-state <operations> calcin:950:24 <end>"
+  },
+  {
+    "id": 22737,
+    "text": "<target> Cr2CuO4 <precursors> Cr2O3 | Cu(NO3)2 <type> solid-state <operations> calcin:900:48 <end>"
+  },
+  {
+    "id": 20585,
+    "text": "<target> Ba0.06TiO3 <precursors> BaCO3 | TiO2 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 12100,
+    "text": "<target> TbGd2Ga5O12 <precursors> Ga2O3 | Gd2O3 | Tb2O3 <type> solid-state <operations> calcin:1275:96 <end>"
+  },
+  {
+    "id": 16270,
+    "text": "<target> Na0.6Y0.4Co2O4 <precursors> Co3O4 | Na2CO3 | Y2(CO3)3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 18109,
+    "text": "<target> Mg0.267Sc0.1Nb0.633PbO3 <precursors> MgO | Nb2O5 | PbO2 | Sc2O3 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 22504,
+    "text": "<target> Eu0.7La2.22Ga5GeBi0.08O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 21133,
+    "text": "<target> NdTi3FeBi4O15 <precursors> Bi2O3 | Fe2O3 | Nd2O3 | TiO2 <type> solid-state <operations> calcin:900:20 <end>"
+  },
+  {
+    "id": 34590,
+    "text": "<target> BaSm0.15Ce0.55Zr0.3O3 <precursors> BaCO3 | CeO2 | Sm2O3 | ZrO2 <type> solid-state <operations> calcin:1400:24 <end>"
+  },
+  {
+    "id": 35293,
+    "text": "<target> Ti0.55Sn0.45O3 <precursors> SnO2 | TiO2 <type> solid-state <operations> calcin:1000:5 <end>"
+  },
+  {
+    "id": 13110,
+    "text": "<target> Sr0.95Gd0.05Fe11.95Co0.05O19 <precursors> Co3O4 | Fe2O3 | Gd2O3 | SrCO3 <type> solid-state <operations> calcin:900:1 <end>"
+  },
+  {
+    "id": 22306,
+    "text": "<target> Mg0.35TiZn0.65O3 <precursors> MgCO3 | TiO2 | ZnO <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 11066,
+    "text": "<target> BaCe0.3Ti0.7O3 <precursors> BaCO3 | CeO2 | TiO2 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 34875,
+    "text": "<target> Ba0.6Sr0.4PbO3 <precursors> BaCO3 | PbO | SrCO3 <type> solid-state <operations> calcin:750:12 <end>"
+  },
+  {
+    "id": 20936,
+    "text": "<target> Na2Zn0.85Ga0.15GeO4 <precursors> Ga2O3 | GeO2 | Na2CO3 | ZnO <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 32296,
+    "text": "<target> Zr0.03Ti0.97PbO3 <precursors> PbO | TiO2 | ZrO2 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 19087,
+    "text": "<target> La0.4Mn1.2O3 <precursors> La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 13002,
+    "text": "<target> Sr0.9Dy0.067Ta2Bi2O9 <precursors> Bi2O3 | Dy2O3 | SrCO3 | Ta2O5 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 19158,
+    "text": "<target> K0.1La1.9Mo2O9 <precursors> K2CO3 | La2O3 | MoO3 <type> solid-state <operations> calcin:550:10 <end>"
+  },
+  {
+    "id": 11453,
+    "text": "<target> Sr0.9La1.1CoO4 <precursors> Co3O4 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 19334,
+    "text": "<target> BaZr0.6Ti0.4O3 <precursors> BaCO3 | BaTiO3 | ZrO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 35158,
+    "text": "<target> Ba0.97Sr0.03Zr0.02Ti0.98O3 <precursors> BaCO3 | SrCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 20001,
+    "text": "<target> Sr0.97Al2O4 <precursors> Al2O3 | SrCO3 <type> solid-state <operations> calcin:1300:5 <end>"
+  },
+  {
+    "id": 7512,
+    "text": "<target> Ta1.6ZnSb0.4O6 <precursors> Sb2O3 | Ta2O5 | ZnO <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 12614,
+    "text": "<target> Ba0.5Sr0.5TiO3 <precursors> BaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1220:2 <end>"
+  },
+  {
+    "id": 10222,
+    "text": "<target> Nd0.2Co2O4 <precursors> Co3O4 | Nd2(CO3)3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 23942,
+    "text": "<target> Ba0.9Eu0.1TiO3 <precursors> BaCO3 | Eu2O3 | Ti2O3 <type> solid-state <operations> calcin:1150:24 <end>"
+  },
+  {
+    "id": 7903,
+    "text": "<target> Sr2.7La0.3Fe1.4Co0.6O7 <precursors> Co3O4 | Fe2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1100:5 <end>"
+  },
+  {
+    "id": 14158,
+    "text": "<target> Li1.02Y0.04Mn1.96O4 <precursors> Li2CO3 | MnO2 | Y2O3 <type> solid-state <operations> calcin:800:8 <end>"
+  },
+  {
+    "id": 11349,
+    "text": "<target> Sr0.7Pr0.2TiO3 <precursors> Pr6O11 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 31727,
+    "text": "<target> Ba1.44Sr1.56Fe21.6Co2O37.4 <precursors> BaCO3 | Co3O4 | Fe2O3 | SrCO3 <type> solid-state <operations> calcin:1240:4 <end>"
+  },
+  {
+    "id": 22473,
+    "text": "<target> La0.2Mn1.8Bi0.6O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 12028,
+    "text": "<target> BaNb0.667Ni0.233Zn0.1O3 <precursors> BaCO3 | Nb2O5 | NiO | ZnO <type> solid-state <operations> calcin:1100:2 <end>"
+  },
+  {
+    "id": 21201,
+    "text": "<target> Ca0.75La0.25MnO3 <precursors> CaCO3 | La2O3 | MnO2 <type> solid-state <operations> calcin:1200:24 <end>"
+  },
+  {
+    "id": 35863,
+    "text": "<target> Ca0.25Nb1.5ZnBi1.25O7 <precursors> Bi2O3 | CaCO3 | Nb2O5 | ZnO <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 34416,
+    "text": "<target> Li0.4La0.6TiO3 <precursors> La2O3 | Li2CO3 | TiO2 <type> solid-state <operations> calcin:1200:12 <end>"
+  },
+  {
+    "id": 35202,
+    "text": "<target> Li6CaEu0.2La2Sb2O12 <precursors> CaCO3 | Eu2O3 | La2O3 | Li2CO3 | Sb2O5 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 24081,
+    "text": "<target> Li3V1.2Al0.8P3O12 <precursors> Al(HO)3 | Li2CO3 | PH9(NO2)2 | V2O5 <type> solid-state <operations> calcin:400:4 <end>"
+  },
+  {
+    "id": 24104,
+    "text": "<target> Ce0.8La0.2O2 <precursors> Ce(NO3)3 | La2O3 <type> solid-state <operations> calcin:850:3 <end>"
+  },
+  {
+    "id": 14806,
+    "text": "<target> Ca0.985Dy0.015SnSiO5 <precursors> CaCO3 | Dy2O3 | SiO2 | SnO2 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 21021,
+    "text": "<target> Cr0.1Fe2Ni0.5Zn0.4O4 <precursors> Cr2O3 | Fe2O3 | NiO | ZnO <type> solid-state <operations> calcin:950:5 <end>"
+  },
+  {
+    "id": 31426,
+    "text": "<target> Ba0.1Mn1.75Co0.4Ni0.7Cu0.05O4 <precursors> BaO | CoO | CuO | MnO2 | NiO <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 16094,
+    "text": "<target> Ba0.4La0.6GaO3 <precursors> BaCO3 | Ga2O3 | La2O3 <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 30300,
+    "text": "<target> Sr0.2Gd0.8Mn0.2Co0.8O3 <precursors> Co3O4 | Gd2O3 | Mn2O3 | SrCO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 19272,
+    "text": "<target> Na1.96Zn0.85Ga0.15GeO4 <precursors> Ga2O3 | GeO2 | Na2CO3 | ZnO <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 10210,
+    "text": "<target> Sr2.7La1.2RuO7 <precursors> La2O3 | RuO2 | SrCO3 <type> solid-state <operations> calcin:1250:36 <end>"
+  },
+  {
+    "id": 16793,
+    "text": "<target> K1.15Na1.15Ba1.54Sr2.31Nb10O30 <precursors> BaCO3 | K2CO3 | Na2CO3 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:1100:6 <end>"
+  },
+  {
+    "id": 17861,
+    "text": "<target> Li1.9Zr0.9Nb0.1O3 <precursors> Li2CO3 | Nb2O5 | ZrO2 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 7447,
+    "text": "<target> Na2Ca2.996Tb0.004Si2O8 <precursors> CaCO3 | Na2CO3 | SiO2 | Tb4O7 <type> solid-state <operations> calcin:1300:5 <end>"
+  },
+  {
+    "id": 21033,
+    "text": "<target> Sr2Ca2Cu3Pb0.5Bi1.5O <precursors> Bi2O3 | CaCO3 | CuO | PbO | SrO <type> solid-state <operations> calcin:820:48 <end>"
+  },
+  {
+    "id": 15871,
+    "text": "<target> LiFePO4 <precursors> FeH6(CO)4 | LiH3(CO)2 | PH6NO4 <type> solid-state <operations> calcin:600:null <end>"
+  },
+  {
+    "id": 23656,
+    "text": "<target> Lu0.6Mo2AgO8 <precursors> AgNO3 | Lu2O3 | Mo2O3 <type> solid-state <operations> calcin:750:12 <end>"
+  },
+  {
+    "id": 21473,
+    "text": "<target> Pr0.005Ce0.002La0.993BSiO5 <precursors> B(HO)3 | CeO2 | La2O3 | Pr6O11 | SiO2 <type> solid-state <operations> calcin:1175:null <end>"
+  },
+  {
+    "id": 22704,
+    "text": "<target> Ca0.1TiNb2Zn0.9O8 <precursors> CaCO3 | Nb2O5 | TiO2 | ZnO <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 22057,
+    "text": "<target> KMg4P3O12 <precursors> KP(HO2)2 | MgO | PH9(NO2)2 <type> solid-state <operations> calcin:1000:6 <end>"
+  },
+  {
+    "id": 21983,
+    "text": "<target> La0.03Zr0.634Ti0.341Pb0.9Bi0.07O3 <precursors> Bi2O3 | La2O3 | PbO | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 34596,
+    "text": "<target> Na0.4Yb0.6Co2O4 <precursors> Co3O4 | Na2CO3 | Yb2(CO3)3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 15850,
+    "text": "<target> Ba2Dy0.95Pr0.05Cu2.94Zn0.06O7 <precursors> BaCO3 | CuO | Dy2O3 | Pr6O11 | ZnO <type> solid-state <operations> calcin:930:12 <end>"
+  },
+  {
+    "id": 18587,
+    "text": "<target> Ba0.5La0.5Ti0.5Mn0.5O3 <precursors> BaCO3 | La2O3 | MnCO3 | TiO2 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 35240,
+    "text": "<target> Li0.2Mn0.333Co0.333Ni0.333O2 <precursors> Co3O4 | LiHO | MnO2 | NiO <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 16418,
+    "text": "<target> BaGd0.2Ce0.8O3 <precursors> BaCO3 | CeO2 | Gd2O3 <type> solid-state <operations> calcin:1250:15 <end>"
+  },
+  {
+    "id": 16700,
+    "text": "<target> Sr0.9TiPb0.1O3 <precursors> PbO | SrCO3 | TiO2 <type> solid-state <operations> calcin:1100:5 <end>"
+  },
+  {
+    "id": 32207,
+    "text": "<target> Ca0.9Pr0.05Nb1.4Mn0.6O9 <precursors> CaCO3 | MnO2 | Nb2O5 | Pr2O3 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 22229,
+    "text": "<target> Na3Cd3BP4O16 <precursors> B(HO)3 | CdO | Na2CO3 | PH6NO4 <type> solid-state <operations> calcin:680:72 <end>"
+  },
+  {
+    "id": 11389,
+    "text": "<target> Sr0.99Y0.01Ti0.99Co0.01O3 <precursors> Co(CO2)3 | SrCO3 | TiO2 | Y(CO2)3 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 20500,
+    "text": "<target> Ba2Ca0.66NbFe0.33O6 <precursors> BaNO3 | CaCO3 | Fe2O3 | Nb2O5 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 22321,
+    "text": "<target> Zr0.9Nb2ZnGe0.1O8 <precursors> GeO2 | Nb2O5 | ZnO | ZrO2 <type> solid-state <operations> calcin:950:3 <end>"
+  },
+  {
+    "id": 20999,
+    "text": "<target> MnCuO2 <precursors> CuO | Mn2O3 <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 34165,
+    "text": "<target> BaFeO3 <precursors> BaCO3 | Fe2O3 <type> solid-state <operations> calcin:1200:10 <end>"
+  },
+  {
+    "id": 11039,
+    "text": "<target> Na0.667Ti0.667Fe0.167Ni0.166O2 <precursors> Fe2O3 | Na2CO3 | NiO | TiO2 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 8123,
+    "text": "<target> Y3Fe4.6In0.4O12 <precursors> Fe2O3 | In2O3 | Y2O3 <type> solid-state <operations> calcin:1350:2 <end>"
+  },
+  {
+    "id": 32204,
+    "text": "<target> Ba0.5Sr1.5Fe12Zn2O22 <precursors> BaCO3 | Fe2O3 | SrCO3 | ZnO <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 34255,
+    "text": "<target> Sm0.04Fe1.96Co0.3Ni0.7O4 <precursors> Co2O3 | Fe2O3 | Ni2O3 | Sm2O3 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 21777,
+    "text": "<target> Pr0.1Ce0.9O2 <precursors> Ce(NO3)3 | Pr6O11 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 18826,
+    "text": "<target> CaEuLaB10O19 <precursors> B(HO)3 | CaCO3 | Eu2O3 | La2O3 <type> solid-state <operations> calcin:1000:48 <end>"
+  },
+  {
+    "id": 22035,
+    "text": "<target> Sm0.05FeBi0.95O3 <precursors> Bi2O3 | Fe2O3 | Sm2O3 <type> solid-state <operations> calcin:500:7 <end>"
+  },
+  {
+    "id": 12880,
+    "text": "<target> Ba1.4Sr0.6PrCu3O7 <precursors> BaCO3 | CuO | Pr6O11 | SrCO3 <type> solid-state <operations> calcin:930:null <end>"
+  },
+  {
+    "id": 11245,
+    "text": "<target> Ba2PrRu0.5Ir0.5O6 <precursors> BaCO3 | Ir | Pr6O11 | RuO2 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 17778,
+    "text": "<target> Ba2WO5 <precursors> BaCO3 | WO3 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 23498,
+    "text": "<target> Li6.5La3Zr1.5Ta0.5O12 <precursors> La2O3 | LiHO | Ta2O5 | ZrO2 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 17012,
+    "text": "<target> Fe1.6NiAl0.4O4 <precursors> Al2O3 | Fe2O3 | NiO <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 18002,
+    "text": "<target> NaEuW2O8 <precursors> Eu2O3 | Na2CO3 | WO3 <type> solid-state <operations> calcin:700:null <end>"
+  },
+  {
+    "id": 18612,
+    "text": "<target> Ti0.51Nb0.267Zn0.133Sn0.09O2 <precursors> Nb2O5 | SnO2 | TiO2 | ZnO <type> solid-state <operations> calcin:1150:3 <end>"
+  },
+  {
+    "id": 36011,
+    "text": "<target> Sr1.8La1.2Mn2O7 <precursors> La2O3 | MnO2 | SrCO3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 10786,
+    "text": "<target> Ba3Mg0.93Nb2Co0.07O9 <precursors> BaCO3 | CoCO3 | MgO | Nb2O5 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 10494,
+    "text": "<target> BaNb0.667Co0.293O3 <precursors> BaCO3 | CoO | Nb2O5 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 15212,
+    "text": "<target> La0.4Mn1.2Bi0.6O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 23257,
+    "text": "<target> Sr1.5La0.5Ti0.5Cu0.5O4 <precursors> CuO | La2O3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 20295,
+    "text": "<target> Ba4Sm2Ti4Ta6O30 <precursors> BaCO3 | Sm2O3 | Ta2O5 | TiO2 <type> solid-state <operations> calcin:1300:3 <end>"
+  },
+  {
+    "id": 21897,
+    "text": "<target> Ba0.82Sm0.2TiO3.007 <precursors> BaCO3 | Sm2O3 | TiO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 18398,
+    "text": "<target> Ca0.2Mg0.6La0.8Al10.4O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 <type> solid-state <operations> calcin:1500:10 <end>"
+  },
+  {
+    "id": 32011,
+    "text": "<target> Ba1.6Sr0.4CuO <precursors> BaCO3 | CuO | SrCO3 <type> solid-state <operations> calcin:650:10 <end>"
+  },
+  {
+    "id": 34297,
+    "text": "<target> Ce0.8La0.1Y0.1O1.9 <precursors> CeO2 | La2O3 | Y2O3 <type> solid-state <operations> calcin:1000:18 <end>"
+  },
+  {
+    "id": 35351,
+    "text": "<target> Ta0.7Nb0.3Bi3O7 <precursors> Bi2O3 | Nb2O5 | Ta2O5 <type> solid-state <operations> calcin:700:4 <end>"
+  },
+  {
+    "id": 17686,
+    "text": "<target> Na1.97Zn0.82Ga0.18GeO4 <precursors> Ga2O3 | GeO2 | Na2CO3 | ZnO <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 12731,
+    "text": "<target> Na0.08Y0.12Co2O4 <precursors> Co3O4 | Na2CO3 | Y2(CO3)3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 23618,
+    "text": "<target> Na0.05Sr0.9Ti4Bi4.05O15 <precursors> Bi2O3 | Na2CO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:850:null <end>"
+  },
+  {
+    "id": 23871,
+    "text": "<target> Ca0.5Pr0.5Fe0.1Co0.9O3 <precursors> CaCO3 | Co2O3 | Fe2O3 | Pr6O11 <type> solid-state <operations> calcin:1200:null <end>"
+  },
+  {
+    "id": 8464,
+    "text": "<target> MgIn2O4 <precursors> In2O3 | MgCO3 <type> solid-state <operations> calcin:1200:null <end>"
+  },
+  {
+    "id": 18805,
+    "text": "<target> Ba0.9Ca0.1TiFe0.01O3 <precursors> BaCO3 | CaCO3 | Fe2O3 | TiO2 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 8297,
+    "text": "<target> FeGaO3 <precursors> Fe2O3 | Ga2O3 <type> solid-state <operations> calcin:900:20 <end>"
+  },
+  {
+    "id": 17794,
+    "text": "<target> La1.4Mo2Bi0.6O9 <precursors> Bi2O3 | La2O3 | MoO3 <type> solid-state <operations> calcin:500:10 <end>"
+  },
+  {
+    "id": 18876,
+    "text": "<target> Eu1.3La1.64Ga5GeBi0.06O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 32269,
+    "text": "<target> BaZr0.025Ti0.975O3 <precursors> BaCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 35354,
+    "text": "<target> Nd0.93MnO2.96 <precursors> MnO2 | Nd2O3 <type> solid-state <operations> calcin:900:24 <end>"
+  },
+  {
+    "id": 10936,
+    "text": "<target> Mg4Ti0.2Ge0.8O5.5F <precursors> GeO2 | MgF2 | MgO | TiO2 <type> solid-state <operations> calcin:1250:7 <end>"
+  },
+  {
+    "id": 19717,
+    "text": "<target> Ba0.2V0.04Fe0.96Bi0.8O3 <precursors> BaCO3 | Bi2O3 | Fe2O3 | V2O5 <type> solid-state <operations> calcin:500:7 <end>"
+  },
+  {
+    "id": 10150,
+    "text": "<target> LaMn0.6Ru0.4O3 <precursors> La2O3 | MnH6(CO)4 | RuO2 <type> solid-state <operations> calcin:1050:72 <end>"
+  },
+  {
+    "id": 7171,
+    "text": "<target> BaPrFe1.5Co0.5O5 <precursors> BaCO3 | Co(HO)2 | Fe2O3 | Pr6O11 <type> solid-state <operations> calcin:1100:5 <end>"
+  },
+  {
+    "id": 22843,
+    "text": "<target> Mg0.8Zn1.2GeO4 <precursors> GeO2 | MgO | ZnO <type> solid-state <operations> calcin:1000:3 <end>"
+  },
+  {
+    "id": 34912,
+    "text": "<target> Sr0.1La0.9MnO3 <precursors> La2O3 | MnO2 | SrCO3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 20909,
+    "text": "<target> Sr0.5La1.5Ni0.9Ga0.1O4 <precursors> Ga2O3 | La2O3 | NiO | SrCO3 <type> solid-state <operations> calcin:1200:3 <end>"
+  },
+  {
+    "id": 21615,
+    "text": "<target> Na0.46La0.08TiBi0.46O3 <precursors> Bi2O3 | La2O3 | Na2CO3 | TiO2 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 15253,
+    "text": "<target> MgAl2O4 <precursors> Al2O3 | MgCO3 <type> solid-state <operations> calcin:800:2 <end>"
+  },
+  {
+    "id": 32121,
+    "text": "<target> Ca0.025Nb1.475ZnBi1.5O7 <precursors> Bi2O3 | CaCO3 | Nb2O5 | ZnO <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 8393,
+    "text": "<target> Ti0.21Mn0.42Zn0.79Al1.58O4 <precursors> Al2O3 | MnCO3 | TiO2 | ZnO <type> solid-state <operations> calcin:1150:3 <end>"
+  },
+  {
+    "id": 17427,
+    "text": "<target> Mn0.05Fe1.95Co0.02Ni0.93O4 <precursors> CoO | Fe2O3 | MnO | NiO <type> solid-state <operations> calcin:850:3 <end>"
+  },
+  {
+    "id": 30291,
+    "text": "<target> K0.5La0.5Ta2Bi2O9 <precursors> Bi2O3 | K2CO3 | La2O3 | Ta2O5 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 31826,
+    "text": "<target> Sr0.995Eu0.005ZnP2O7 <precursors> Eu2O3 | PH9(NO2)2 | SrCO3 | ZnO <type> solid-state <operations> calcin:900:24 <end>"
+  },
+  {
+    "id": 14115,
+    "text": "<target> Ce0.7Fe0.3O2 <precursors> CeO2 | Fe2O3 <type> solid-state <operations> calcin:800:6 <end>"
+  },
+  {
+    "id": 35423,
+    "text": "<target> Sr2Ca1.1Mo0.25Cu2.1Bi1.8O <precursors> Bi2O3 | CaCO3 | CuO | MoO3 | SrCO3 <type> solid-state <operations> calcin:820:24 <end>"
+  },
+  {
+    "id": 21932,
+    "text": "<target> W0.5Cd0.4PbO3 <precursors> CdO | PbO | WO3 <type> solid-state <operations> calcin:800:16 <end>"
+  },
+  {
+    "id": 18592,
+    "text": "<target> Fe0.02Zn0.98O <precursors> Fe2O3 | ZnO <type> solid-state <operations> calcin:1350:10 <end>"
+  },
+  {
+    "id": 9610,
+    "text": "<target> Sr2.4Y0.8Si6O18 <precursors> SiO2 | SrCO3 | Y2O3 <type> solid-state <operations> calcin:1300:8 <end>"
+  },
+  {
+    "id": 7620,
+    "text": "<target> Ba2Pr0.05Y0.95Mn0.06Cu2.94O7 <precursors> BaCO3 | CuO | MnO2 | Pr6O11 | Y2O3 <type> solid-state <operations> calcin:915:24 <end>"
+  },
+  {
+    "id": 21677,
+    "text": "<target> La10Al0.5Ge5.5O26.8 <precursors> Al2O3 | GeO2 | La2O3 <type> solid-state <operations> calcin:1250:20 <end>"
+  },
+  {
+    "id": 16121,
+    "text": "<target> BaGd1.45Mo4O16 <precursors> BaCO3 | Gd2O3 | MoO3 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 21722,
+    "text": "<target> SrNb0.2V0.8O3 <precursors> Nb2O5 | SrCO3 | V2O5 <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 20803,
+    "text": "<target> SrTi0.85Co0.15O3 <precursors> Co3O4 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1150:12 <end>"
+  },
+  {
+    "id": 22199,
+    "text": "<target> K0.11Na0.39Zr0.03Ti0.97Bi0.5O3 <precursors> Bi2O3 | K2CO3 | Na2CO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 21706,
+    "text": "<target> Li0.8Lu0.2Mo2Ag0.2O8 <precursors> AgNO3 | Li2CO3 | Lu2O3 | Mo2O3 <type> solid-state <operations> calcin:750:12 <end>"
+  },
+  {
+    "id": 11704,
+    "text": "<target> SrTi0.8Nb0.2O3 <precursors> Nb2O5 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1200:10 <end>"
+  },
+  {
+    "id": 12590,
+    "text": "<target> Sr0.2Mg0.15La0.8Ga0.85O3 <precursors> Ga(NO3)3 | La(NO3)3 | Mg(NO3)2 | Sr(NO3)2 <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 16237,
+    "text": "<target> BaMg0.9Ce1.8Fe8.4Zn0.9O19 <precursors> BaCO3 | CeO2 | Fe2O3 | MgO | ZnO <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 24082,
+    "text": "<target> Sr2HoRuCu2O8 <precursors> CuO | Ho2O3 | RuO2 | SrCO3 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 16688,
+    "text": "<target> BaCa5.76P4O17 <precursors> BaCO3 | CaCO3 | PH6NO4 <type> solid-state <operations> calcin:1350:10 <end>"
+  },
+  {
+    "id": 11711,
+    "text": "<target> Ca0.3La0.7Mn0.89Fe0.11O3 <precursors> CaCO3 | Fe2O3 | La2O3 | MnCO3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 14310,
+    "text": "<target> Ca2.795Dy0.205B2O6 <precursors> B(HO)3 | CaCO3 | Dy2O3 <type> solid-state <operations> calcin:1100:5 <end>"
+  },
+  {
+    "id": 19315,
+    "text": "<target> Sr0.85MnSi0.15O3 <precursors> Mn3O4 | SiO2 | SrCO3 <type> solid-state <operations> calcin:1100:10 <end>"
+  },
+  {
+    "id": 18333,
+    "text": "<target> Mg0.1Fe2Ni0.5Zn0.4O4 <precursors> Fe2O3 | MgO | NiO | ZnO <type> solid-state <operations> calcin:950:5 <end>"
+  },
+  {
+    "id": 15547,
+    "text": "<target> CaMoO4 <precursors> CaCO3 | MoO3 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 8449,
+    "text": "<target> Ba0.3Sr0.2Pr0.5MnO3 <precursors> BaCO3 | MnO2 | Pr6O11 | SrCO3 <type> solid-state <operations> calcin:950:null <end>"
+  },
+  {
+    "id": 9804,
+    "text": "<target> Na0.49Er0.02Nb2Bi2.49O9 <precursors> Bi2O3 | Er2O3 | Na2CO3 | Nb2O5 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 11159,
+    "text": "<target> Sr2GdRu0.8Cu2O8 <precursors> CuO | Gd2O3 | RuO2 | SrCO3 <type> solid-state <operations> calcin:800:10 <end>"
+  },
+  {
+    "id": 35681,
+    "text": "<target> Lu0.995Dy0.005NbO4 <precursors> Dy2O3 | Lu2O3 | Nb2O5 <type> solid-state <operations> calcin:1220:5 <end>"
+  },
+  {
+    "id": 20269,
+    "text": "<target> Ba0.8Ca0.2Ti0.9Sn0.1O3 <precursors> BaCO3 | CaCO3 | SnO2 | TiO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 14859,
+    "text": "<target> Ca2LaMn2O7 <precursors> CaCO3 | La2O3 | MnO2 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 10600,
+    "text": "<target> TaVBiO <precursors> Bi2O3 | Ta2O5 | V2O5 <type> solid-state <operations> calcin:850:48 <end>"
+  },
+  {
+    "id": 20792,
+    "text": "<target> Ce2W3O12 <precursors> CeO2 | WO3 <type> solid-state <operations> calcin:925:8 <end>"
+  },
+  {
+    "id": 14142,
+    "text": "<target> Nd0.4Ce1.6CuO4 <precursors> Ce(NO3)3 | CuO | Nd2O3 <type> solid-state <operations> calcin:950:12 <end>"
+  },
+  {
+    "id": 16436,
+    "text": "<target> CaSm0.075Nd0.225TiAl0.3O3.9 <precursors> Al2O3 | CaCO3 | Nd2O3 | Sm2O3 | TiO2 <type> solid-state <operations> calcin:1220:3 <end>"
+  },
+  {
+    "id": 10109,
+    "text": "<target> Na0.5Mg0.002Ti0.998Bi0.501O3 <precursors> Bi2O3 | MgO | Na2CO3 | TiO2 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 30960,
+    "text": "<target> Li2Ba0.95Ti6Pb0.05O14 <precursors> BaCO3 | Li2CO3 | Pb(NO3)2 | TiO2 <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 22207,
+    "text": "<target> Sr0.92Y0.08Ti0.93O3 <precursors> SrCO3 | TiO2 | Y2O3 <type> solid-state <operations> calcin:1300:10 <end>"
+  },
+  {
+    "id": 32160,
+    "text": "<target> Y1.7Fe0.3O3 <precursors> Fe2O3 | Y2O3 <type> solid-state <operations> calcin:850:24 <end>"
+  },
+  {
+    "id": 10842,
+    "text": "<target> ZrNb2PbO8 <precursors> Nb2O5 | Pb3O4 | ZrO2 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 31958,
+    "text": "<target> Ca5V6.05Mn4O24 <precursors> CaCO3 | MnCO3 | V2O5 <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 17188,
+    "text": "<target> Ca2Eu0.002La1.998TaO6 <precursors> CaCO3 | Eu2O3 | La2O3 | Ta2O5 <type> solid-state <operations> calcin:1450:8 <end>"
+  },
+  {
+    "id": 16439,
+    "text": "<target> Li1.02Mn2O4 <precursors> Li2CO3 | MnO2 <type> solid-state <operations> calcin:800:8 <end>"
+  },
+  {
+    "id": 16235,
+    "text": "<target> Ba0.9Mo0.1Fe0.2Co0.7O3 <precursors> BaCO3 | Co2O3 | Fe2O3 | MoO3 <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 11228,
+    "text": "<target> Sr0.775Ho0.15Nb2Bi2O9 <precursors> Bi2O3 | Ho2O3 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:800:2 <end>"
+  },
+  {
+    "id": 35798,
+    "text": "<target> Ca1.25Ce0.5Ti1.25TaO7 <precursors> CaCO3 | CeO2 | Ta2O5 | TiO2 <type> solid-state <operations> calcin:1300:3 <end>"
+  },
+  {
+    "id": 13010,
+    "text": "<target> Ba6Nb4SnO18 <precursors> BaCO3 | Nb2O5 | SnO2 <type> solid-state <operations> calcin:1400:24 <end>"
+  },
+  {
+    "id": 20728,
+    "text": "<target> Ba0.5Sr0.49Ce0.01Nb1.99Cr0.01O6 <precursors> BaCO3 | CeO2 | Cr2O3 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:1250:4 <end>"
+  },
+  {
+    "id": 34483,
+    "text": "<target> CaTi3.95Ta0.05Cu3O12 <precursors> CaH6(CO)4 | CuH6(CO)4 | Ta2O5 | TiH36(C4O)4 <type> solid-state <operations> calcin:800:6 <end>"
+  },
+  {
+    "id": 19250,
+    "text": "<target> FeZn5InO8 <precursors> Fe2O3 | In2O3 | ZnO <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 19968,
+    "text": "<target> YTi0.4Mn0.6O3 <precursors> Mn3O4 | TiO2 | Y2O3 <type> solid-state <operations> calcin:1100:10 <end>"
+  },
+  {
+    "id": 11662,
+    "text": "<target> K2MgV2O7 <precursors> K2CO3 | MgO | V2O5 <type> solid-state <operations> calcin:500:5 <end>"
+  },
+  {
+    "id": 8737,
+    "text": "<target> CaMg2Lu2Ge3O12 <precursors> CaO | GeO2 | Lu2O3 | MgO <type> solid-state <operations> calcin:1300:4 <end>"
+  },
+  {
+    "id": 9123,
+    "text": "<target> BaCe0.7Y0.2Ta0.1O3 <precursors> BaCO3 | CeO2 | Ta2O5 | Y2O3 <type> solid-state <operations> calcin:1400:5 <end>"
+  },
+  {
+    "id": 31959,
+    "text": "<target> CaGd0.2W4O16 <precursors> CaCO3 | Gd2O3 | WO3 <type> solid-state <operations> calcin:1000:6 <end>"
+  },
+  {
+    "id": 15787,
+    "text": "<target> CaGd2W4O16 <precursors> CaCO3 | Gd2O3 | WO3 <type> solid-state <operations> calcin:1000:6 <end>"
+  },
+  {
+    "id": 35073,
+    "text": "<target> Ce2CuO4 <precursors> Ce(NO3)3 | CuO <type> solid-state <operations> calcin:950:12 <end>"
+  },
+  {
+    "id": 36085,
+    "text": "<target> Sr0.4La0.6Fe0.4Ga0.6O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 21260,
+    "text": "<target> Yb2.18Ti1.82O7 <precursors> TiO2 | Yb2O3 <type> solid-state <operations> calcin:650:null <end>"
+  },
+  {
+    "id": 35055,
+    "text": "<target> Gd0.992Sm0.008Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | Gd2O3 | Sm2O3 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 15533,
+    "text": "<target> Sr3NdTi0.06Nb2.94O12 <precursors> Nb2O5 | Nd2O3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 35283,
+    "text": "<target> Ba2Gd0.85Pr0.15Cu3O7 <precursors> BaCO3 | CuO | Gd2O3 | Pr6O11 <type> solid-state <operations> calcin:840:24 <end>"
+  },
+  {
+    "id": 21701,
+    "text": "<target> SrCuSi4O10 <precursors> CuO | SiO2 | SrCO3 <type> solid-state <operations> calcin:950:18 <end>"
+  },
+  {
+    "id": 7857,
+    "text": "<target> Ba0.2Ho0.8TiO3 <precursors> BaCO3 | Ho2O3 | TiO2 <type> solid-state <operations> calcin:1150:3 <end>"
+  },
+  {
+    "id": 31212,
+    "text": "<target> Mg1.9TiNi0.1O4 <precursors> MgCO3 | NiO | TiO2 <type> solid-state <operations> calcin:1400:null <end>"
+  },
+  {
+    "id": 23931,
+    "text": "<target> SrTi0.6Nb0.2Fe0.2O3 <precursors> Fe2O3 | Nb2O5 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1250:3 <end>"
+  },
+  {
+    "id": 13210,
+    "text": "<target> La0.032Ti0.35Fe0.65Pb0.35Bi0.618O3 <precursors> Bi2O3 | Fe2O3 | La2O3 | PbO2 | TiO2 <type> solid-state <operations> calcin:750:4 <end>"
+  },
+  {
+    "id": 14788,
+    "text": "<target> Ta0.2Nb0.8BiO4 <precursors> Bi2O3 | Nb2O5 | Ta2O5 <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 24055,
+    "text": "<target> Sr0.4La0.6Fe0.2Ni0.8O3 <precursors> Fe2O3 | La2O3 | NiO | SrCO3 <type> solid-state <operations> calcin:1200:24 <end>"
+  },
+  {
+    "id": 31757,
+    "text": "<target> Sr0.98Nb0.1Fe0.2Co0.7O3 <precursors> Co3O4 | Fe3O4 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:1200:10 <end>"
+  },
+  {
+    "id": 34345,
+    "text": "<target> Na0.5Nd0.5CeO3 <precursors> CeO2 | Na2CO3 | Nd2O3 <type> solid-state <operations> calcin:1050:2 <end>"
+  },
+  {
+    "id": 7802,
+    "text": "<target> Nd0.05FeBi0.95O3 <precursors> Bi(NO3)3 | Fe(NO3)3 | Nd2O3 <type> solid-state <operations> calcin:700:6 <end>"
+  },
+  {
+    "id": 8178,
+    "text": "<target> Li1.2Cr0.06Mn0.57Ni0.17O2 <precursors> Cr(NO3)3 | LiH3(CO)2 | MnH6(CO)4 | NiH6(CO)4 <type> solid-state <operations> calcin:800:20 <end>"
+  },
+  {
+    "id": 23677,
+    "text": "<target> MgMoO4 <precursors> MgO | MoO3 <type> solid-state <operations> calcin:950:5 <end>"
+  },
+  {
+    "id": 16980,
+    "text": "<target> Sr0.4Pr0.6Fe0.8Ni0.2O3 <precursors> Fe(NO3)3 | Ni(NO3)2 | Pr(NO3)3 | Sr(NO3)2 <type> solid-state <operations> calcin:1100:5 <end>"
+  },
+  {
+    "id": 12045,
+    "text": "<target> Y2MnNiO6 <precursors> MnCO3 | NiO | Y2O3 <type> solid-state <operations> calcin:870:4 <end>"
+  },
+  {
+    "id": 11532,
+    "text": "<target> BaSc0.3Fe11.7O19 <precursors> BaCO3 | Fe2O3 | Sc2O3 <type> solid-state <operations> calcin:1250:15 <end>"
+  },
+  {
+    "id": 24161,
+    "text": "<target> Li2TeO4 <precursors> Li2CO3 | TeO2 <type> solid-state <operations> calcin:650:6 <end>"
+  },
+  {
+    "id": 30552,
+    "text": "<target> Ba0.95Eu0.05TiO3 <precursors> BaCO3 | Eu2O3 | Ti2O3 <type> solid-state <operations> calcin:1150:24 <end>"
+  },
+  {
+    "id": 11969,
+    "text": "<target> Ca3Y3Ti7Nb2O26.5 <precursors> CaCO3 | Nb2O5 | TiO2 | Y2O3 <type> solid-state <operations> calcin:1300:3 <end>"
+  },
+  {
+    "id": 21843,
+    "text": "<target> Sr0.7La0.3Fe11.7Co0.3O19 <precursors> Co2O3 | Fe2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1250:2 <end>"
+  },
+  {
+    "id": 35028,
+    "text": "<target> BaLu1.94Ce0.06Si3N0.8O10 <precursors> BaCO3 | CeO2 | Lu2O3 | Si3N4 | SiO2 <type> solid-state <operations> calcin:1375:5 <end>"
+  },
+  {
+    "id": 22744,
+    "text": "<target> Ba0.92TiNi0.08O3 <precursors> BaCO3 | NiO | TiO2 <type> solid-state <operations> calcin:1200:null <end>"
+  },
+  {
+    "id": 31597,
+    "text": "<target> Tb0.1Gd1.8La0.1W2O9 <precursors> Gd2O3 | La2O3 | Tb(NO3)3 | WO3 <type> solid-state <operations> calcin:800:15 <end>"
+  },
+  {
+    "id": 10680,
+    "text": "<target> Ce0.005La0.995BSiO5 <precursors> B(HO)3 | CeO2 | La2O3 | SiO2 <type> solid-state <operations> calcin:1175:null <end>"
+  },
+  {
+    "id": 15063,
+    "text": "<target> Ca0.6Nb0.5Fe0.5Pb0.4O3 <precursors> CaCO3 | Fe2O3 | Nb2O5 | PbO <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 34155,
+    "text": "<target> Na2Ca2.98Tb0.02Si2O8 <precursors> CaCO3 | Na2CO3 | SiO2 | Tb4O7 <type> solid-state <operations> calcin:1300:5 <end>"
+  },
+  {
+    "id": 12787,
+    "text": "<target> Sr3Fe24Co2O41 <precursors> Co3O4 | Fe2O3 | SrCO3 <type> solid-state <operations> calcin:1000:16 <end>"
+  },
+  {
+    "id": 14373,
+    "text": "<target> Ba0.45Sr0.4Ca0.15TiO3 <precursors> BaCO3 | CaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 9287,
+    "text": "<target> BaRu0.9Rh0.1O3 <precursors> BaCO3 | Rh2O3 | RuO2 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 15348,
+    "text": "<target> Zn2Sn0.93Si0.07O4 <precursors> SiO2 | SnO2 | ZnO <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 22310,
+    "text": "<target> Na0.8Nd0.2Co2O4 <precursors> Co3O4 | Na2CO3 | Nd2(CO3)3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 17203,
+    "text": "<target> BaHf0.1Zr0.04Ti0.86O3 <precursors> BaCO3 | HfO2 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 13659,
+    "text": "<target> BaTa0.25Bi0.75O3 <precursors> BaCO3 | Bi2O3 | Ta2O5 <type> solid-state <operations> calcin:750:null <end>"
+  },
+  {
+    "id": 16544,
+    "text": "<target> Li2Ba5Ti2Nb8TeO32 <precursors> Ba5Li2Ti2Nb8O30 | TeO2 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 11783,
+    "text": "<target> Sr2NdFeCu2O7 <precursors> CuO | Fe2O3 | Nd2O3 | SrCO3 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 35530,
+    "text": "<target> BaNd2CuO5 <precursors> BaCO3 | CuO | Nd2O3 <type> solid-state <operations> calcin:850:15 <end>"
+  },
+  {
+    "id": 34292,
+    "text": "<target> Ba0.05Ca3Co4O9 <precursors> Ba(NO3)2 | Ca(NO3)2 | Co(NO3)2 <type> solid-state <operations> calcin:700:4 <end>"
+  },
+  {
+    "id": 11496,
+    "text": "<target> Li4La0.05Ti4.95O12 <precursors> La(NO3)3 | Li2CO3 | TiO2 <type> solid-state <operations> calcin:850:24 <end>"
+  },
+  {
+    "id": 22290,
+    "text": "<target> Ba0.35Sr0.65Nb0.667Zn0.333O3 <precursors> BaCO3 | Nb2O5 | SrCO3 | ZnO <type> solid-state <operations> calcin:1100:2 <end>"
+  },
+  {
+    "id": 10648,
+    "text": "<target> Ca0.76Cr0.01Mn0.99Bi0.24O3 <precursors> Bi2O3 | CaCO3 | Cr2O3 | MnO2 <type> solid-state <operations> calcin:800:24 <end>"
+  },
+  {
+    "id": 8569,
+    "text": "<target> Ba0.4Sr0.6Ti0.2Mn0.8O3 <precursors> BaCO3 | MnCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 35482,
+    "text": "<target> Ba2MoFeO6 <precursors> BaCO3 | Fe2O3 | MoO3 <type> solid-state <operations> calcin:1100:5 <end>"
+  },
+  {
+    "id": 19764,
+    "text": "<target> Ba2Ce3LaTi5Nb5O30 <precursors> BaCO3 | CeO2 | La2O3 | Nb2O5 | TiO2 <type> solid-state <operations> calcin:1300:3 <end>"
+  },
+  {
+    "id": 10796,
+    "text": "<target> La0.2Mn1.2BiO3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 12345,
+    "text": "<target> Ba0.5Sr0.4Ca0.1TiO3 <precursors> BaCO3 | CaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 30428,
+    "text": "<target> BaZrO3 <precursors> BaCO3 | ZrO2 <type> solid-state <operations> calcin:1300:10 <end>"
+  },
+  {
+    "id": 23303,
+    "text": "<target> Sr0.46Ca0.54Gd0.16Eu0.1WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 10774,
+    "text": "<target> BaCaB2SiBi2O10 <precursors> B2O3 | BaCO3 | Bi2O3 | CaCO3 | SiO2 <type> solid-state <operations> calcin:1200:3 <end>"
+  },
+  {
+    "id": 17159,
+    "text": "<target> Ba0.925Ho0.05Zr0.025Ti0.975O3 <precursors> BaCO3 | Ho2O3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 22269,
+    "text": "<target> LiMn0.6Co0.6NiO2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 20774,
+    "text": "<target> NbPb2BiO6 <precursors> Bi2O3 | Nb2O5 | PbO <type> solid-state <operations> calcin:910:null <end>"
+  },
+  {
+    "id": 20283,
+    "text": "<target> BaSr0.3Nd0.7InO3.85 <precursors> BaCO3 | In2O3 | Nd2O3 | SrCO3 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 31585,
+    "text": "<target> Sr0.4Gd0.6Mn0.2Co0.8O3 <precursors> Co2O3 | Gd2O3 | MnO2 | SrCO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 16375,
+    "text": "<target> Ti0.99Nb0.01PbO3 <precursors> Nb2O5 | PbO | TiO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 10693,
+    "text": "<target> Fe1.98Ni0.2Cu0.2Zn0.6O4 <precursors> CuO | Fe2O3 | NiO | ZnO <type> solid-state <operations> calcin:750:2 <end>"
+  },
+  {
+    "id": 9145,
+    "text": "<target> BaSm0.4Ti4Bi4O15 <precursors> BaCO3 | Bi2O3 | Sm2O3 | TiO2 <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 24008,
+    "text": "<target> La0.8Mn0.3Fe0.7Bi0.2O3 <precursors> Bi2O3 | Fe2O3 | La2O3 | MnO <type> solid-state <operations> calcin:800:12 <end>"
+  },
+  {
+    "id": 19052,
+    "text": "<target> Ca0.02Mg0.35Ti1.02Zn0.65O3.06 <precursors> CaO | MgO | TiO2 | ZnO <type> solid-state <operations> calcin:950:3 <end>"
+  },
+  {
+    "id": 31908,
+    "text": "<target> Ta0.1Fe0.9O3 <precursors> Fe2O3 | Ta2O5 <type> solid-state <operations> calcin:800:4 <end>"
+  },
+  {
+    "id": 22512,
+    "text": "<target> Ba2YCu3O40 <precursors> BaCO3 | CuO | Y2O3 <type> solid-state <operations> calcin:850:24 <end>"
+  },
+  {
+    "id": 21139,
+    "text": "<target> Li0.04La0.32NbO3 <precursors> La2O3 | Li2CO3 | Nb2O5 <type> solid-state <operations> calcin:700:2 <end>"
+  },
+  {
+    "id": 32142,
+    "text": "<target> Li7Tb2.4La0.6Hf2O12 <precursors> HfO2 | La2O3 | Li2CO3 | Tb4O7 <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 35098,
+    "text": "<target> Ca2.97Dy0.03Co2O6 <precursors> CaCO3 | Co3O4 | Dy2O3 <type> solid-state <operations> calcin:950:24 <end>"
+  },
+  {
+    "id": 8897,
+    "text": "<target> LaV0.7Mn0.3O4 <precursors> La2O3 | MnO2 | V2O5 <type> solid-state <operations> calcin:600:20 <end>"
+  },
+  {
+    "id": 9503,
+    "text": "<target> NdNb0.6Sb0.4O4 <precursors> Nb2O5 | Nd2O3 | Sb2O5 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 10816,
+    "text": "<target> Sr2Gd7.6Ce0.4Si6O26 <precursors> CeO2 | Gd2O3 | SiO2 | SrCO3 <type> solid-state <operations> calcin:1400:6 <end>"
+  },
+  {
+    "id": 35298,
+    "text": "<target> Na2.32Co1.84S3O12 <precursors> CoSO4 | Na2SO4 <type> solid-state <operations> calcin:170:2 <end>"
+  },
+  {
+    "id": 35335,
+    "text": "<target> Sr0.35Sm0.475La0.175CoO3 <precursors> Co2O3 | La2O3 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:1200:null <end>"
+  },
+  {
+    "id": 17874,
+    "text": "<target> Mn1.15Ni0.6Cu0.5Zn0.75O4 <precursors> CuO | MnH6(CO)4 | NiO | ZnO <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 23936,
+    "text": "<target> Nb2ZnO6 <precursors> NbO3 | ZnO <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 23403,
+    "text": "<target> Sr0.997TiO2.997 <precursors> SrCO3 | TiO2 <type> solid-state <operations> calcin:1050:6 <end>"
+  },
+  {
+    "id": 34465,
+    "text": "<target> Na0.64Nd0.16Co2O4 <precursors> Co3O4 | Na2CO3 | Nd2(CO3)3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 31859,
+    "text": "<target> Sr4Si3O8Cl4 <precursors> SiO2 | SrCO3 | SrCl2 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 21596,
+    "text": "<target> Ba0.05Sr0.45Nd0.5MnO3 <precursors> Ba(NO3)2 | Mn(NO3)2 | Nd(NO3)3 | Sr(NO3)2 <type> solid-state <operations> calcin:750:5 <end>"
+  },
+  {
+    "id": 35947,
+    "text": "<target> Ba0.2Zn0.8Al2O4 <precursors> Al2O3 | BaCO3 | ZnO <type> solid-state <operations> calcin:1150:4 <end>"
+  },
+  {
+    "id": 11099,
+    "text": "<target> Li2Mg0.95TiNi0.05O4 <precursors> Li2CO3 | MgO | NiO | TiO2 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 12926,
+    "text": "<target> Ba0.4Sr0.6Al2O4 <precursors> Al2O3 | BaCO3 | SrCO3 <type> solid-state <operations> calcin:1300:12 <end>"
+  },
+  {
+    "id": 34968,
+    "text": "<target> Sr0.46Ca0.54Gd0.12Eu0.02WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 34761,
+    "text": "<target> Cr0.15Fe1.85Ni0.6Zn0.4O4 <precursors> Cr2O3 | Fe2O3 | NiO | ZnO <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 22020,
+    "text": "<target> Ba4.8Nd8.8Ti18O54 <precursors> BaCO3 | Nd2O3 | TiO2 <type> solid-state <operations> calcin:1150:4 <end>"
+  },
+  {
+    "id": 17658,
+    "text": "<target> SrNd0.9La0.1AlO4 <precursors> Al2O3 | La2O3 | Nd2O3 | SrCO3 <type> solid-state <operations> calcin:1300:3 <end>"
+  },
+  {
+    "id": 12127,
+    "text": "<target> Eu0.1Y0.9TiNbO6 <precursors> Eu2O3 | Nb2O5 | TiO2 | Y2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 11648,
+    "text": "<target> Sr0.4La0.6MnO3 <precursors> La2O3 | Mn2O3 | SrCO3 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 15875,
+    "text": "<target> Ba1.8La1.2Mn1.9Ru0.1O7 <precursors> BaCO3 | La2O3 | MnO2 | RuO2 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 15552,
+    "text": "<target> LaNb0.97Si0.03O4 <precursors> La2O3 | Nb2O5 | SiO2 <type> solid-state <operations> calcin:700:1 <end>"
+  },
+  {
+    "id": 23006,
+    "text": "<target> Sr4Nd2Ti4Nb6O30 <precursors> Nb2O5 | Nd2O3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1200:3 <end>"
+  },
+  {
+    "id": 23260,
+    "text": "<target> Sr0.25La0.75Cr0.5Mn0.5O3 <precursors> Cr2O3 | La2O3 | Mn2O3 | SrCO3 <type> solid-state <operations> calcin:1400:24 <end>"
+  },
+  {
+    "id": 8875,
+    "text": "<target> CaGd0.8W4O16 <precursors> CaCO3 | Gd2O3 | WO3 <type> solid-state <operations> calcin:1000:6 <end>"
+  },
+  {
+    "id": 17250,
+    "text": "<target> Ba1.2Nd0.8InO3.9 <precursors> BaCO3 | In2O3 | Nd2O3 <type> solid-state <operations> calcin:800:8 <end>"
+  },
+  {
+    "id": 16450,
+    "text": "<target> Ba2GdTa3NbFeO15 <precursors> BaCO3 | Fe2O3 | Gd2O3 | Nb2O5 | Ta2O5 <type> solid-state <operations> calcin:1300:8 <end>"
+  },
+  {
+    "id": 9545,
+    "text": "<target> Sr2Gd0.85Ce0.15RuCu2O8 <precursors> CeO2 | CuO | Gd2O3 | RuO2 | SrCO3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 20132,
+    "text": "<target> Sr0.25Mg0.1La0.75Mn0.9O3 <precursors> La2O3 | MgO | MnO2 | SrCO3 <type> solid-state <operations> calcin:1100:24 <end>"
+  },
+  {
+    "id": 12078,
+    "text": "<target> Sr0.6La0.4MnO3 <precursors> La2O3 | MnCO3 | SrCO3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 20355,
+    "text": "<target> Sr0.33La0.37MnBi0.3O3 <precursors> Bi2O3 | La2O3 | MnO2 | SrCO3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 34403,
+    "text": "<target> LiFeP0.95O4 <precursors> Fe(CO2)2 | Li2CO3 | PH6NO4 <type> solid-state <operations> calcin:650:6 <end>"
+  },
+  {
+    "id": 34798,
+    "text": "<target> Mg1.82Ni0.18SnO4 <precursors> MgO | NiO | SnO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 10604,
+    "text": "<target> Sr0.8FeBi0.2O3 <precursors> Bi2O3 | Fe2O3 | SrO <type> solid-state <operations> calcin:1100:5 <end>"
+  },
+  {
+    "id": 12907,
+    "text": "<target> BaTa0.275Bi0.725O3 <precursors> BaCO3 | Bi2O3 | Ta2O5 <type> solid-state <operations> calcin:750:null <end>"
+  },
+  {
+    "id": 21515,
+    "text": "<target> MnFe2O4 <precursors> FeH5C6O7 | MnCO3 <type> solid-state <operations> calcin:800:5 <end>"
+  },
+  {
+    "id": 15404,
+    "text": "<target> Ba0.25Sr0.75TiO3 <precursors> BaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 13331,
+    "text": "<target> Sr0.97Eu0.03Al2O4 <precursors> Al2O3 | Eu2O3 | SrCO3 <type> solid-state <operations> calcin:800:1 <end>"
+  },
+  {
+    "id": 20177,
+    "text": "<target> Mg0.3Mn0.9Ni0.6Al1.2O4 <precursors> Al2O3 | MgO | MnO2 | NiO <type> solid-state <operations> calcin:1300:2 <end>"
+  },
+  {
+    "id": 14652,
+    "text": "<target> Fe1.9Ni0.25Cu0.2Zn0.55Al0.1O4 <precursors> Al2O3 | CuO | Fe2O3 | NiO | ZnO <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 14702,
+    "text": "<target> Li1.2Mn0.6Ni0.2O2 <precursors> LiH3(CO)2 | MnH6(CO)4 | NiH6(CO)4 <type> solid-state <operations> calcin:800:20 <end>"
+  },
+  {
+    "id": 10456,
+    "text": "<target> BaY0.25Zr0.75O3 <precursors> BaCO3 | Y2O3 | ZrO2 <type> solid-state <operations> calcin:1500:null <end>"
+  },
+  {
+    "id": 31915,
+    "text": "<target> La9.95Zr0.05Al0.5Ge5.5O26.825 <precursors> Al2O3 | GeO2 | La2O3 | ZrO2 <type> solid-state <operations> calcin:1250:20 <end>"
+  },
+  {
+    "id": 18411,
+    "text": "<target> Sr0.994Pr0.004ZrO3 <precursors> Pr6O11 | SrCO3 | ZrO2 <type> solid-state <operations> calcin:1400:2 <end>"
+  },
+  {
+    "id": 22283,
+    "text": "<target> CaCeNbMn1.2Sn0.6O7 <precursors> CaCO3 | CeO2 | MnO2 | Nb2O5 | SnO2 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 21733,
+    "text": "<target> Li6.4La3Zr1.4Ta0.4Nb0.2O12 <precursors> La2O3 | LiHO | Nb2O5 | Ta2O5 | ZrO2 <type> solid-state <operations> calcin:750:6 <end>"
+  },
+  {
+    "id": 12486,
+    "text": "<target> SrGd0.5Nb0.5O3 <precursors> Gd2O3 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:1400:6 <end>"
+  },
+  {
+    "id": 7712,
+    "text": "<target> Sr0.5La0.5Fe0.7Ga0.3O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 34141,
+    "text": "<target> K0.425Na0.425Sr0.15Zr0.15Nb0.85O3 <precursors> K2CO3 | Na2CO3 | Nb2O5 | Sr2CO3 | ZrO2 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 14348,
+    "text": "<target> KSrPO4 <precursors> KP(HO2)2 | SrCO3 <type> solid-state <operations> calcin:600:3 <end>"
+  },
+  {
+    "id": 15189,
+    "text": "<target> Ca0.9Mg0.1Ti4Cu3O12 <precursors> CaCO3 | CuO | MgCO3 | TiO2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 16282,
+    "text": "<target> Mn1.25CoNi0.75O4 <precursors> Co2O3 | Mn2O3 | Ni2O3 <type> solid-state <operations> calcin:750:2 <end>"
+  },
+  {
+    "id": 18720,
+    "text": "<target> Fe2Co0.2Zn0.8O4 <precursors> CoO | Fe2O3 | ZnO <type> solid-state <operations> calcin:1100:24 <end>"
+  },
+  {
+    "id": 17818,
+    "text": "<target> LaCr0.5Fe0.5O3 <precursors> Cr(NO3)3 | Fe(NO3)3 | La(NO3)3 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 22622,
+    "text": "<target> Ba0.7Pr1.3Co2O5 <precursors> Ba(NO3)2 | Co(NO3)2 | Pr6O11 <type> solid-state <operations> calcin:400:8 <end>"
+  },
+  {
+    "id": 11059,
+    "text": "<target> LiMn0.8CoO2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 23986,
+    "text": "<target> Ba2Fe12Zn1.2O22 <precursors> BaCO3 | Fe2O3 | ZnO <type> solid-state <operations> calcin:1050:null <end>"
+  },
+  {
+    "id": 9226,
+    "text": "<target> Ca0.15TiNb2Zn0.85O8 <precursors> CaCO3 | Nb2O5 | TiO2 | ZnO <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 20097,
+    "text": "<target> Ba0.98Ti0.94Mn0.06Zn0.02O3 <precursors> BaCO3 | MnO2 | TiO2 | ZnO <type> solid-state <operations> calcin:950:24 <end>"
+  },
+  {
+    "id": 17970,
+    "text": "<target> YMn0.6Cu0.4O3 <precursors> CuO | MnO | Y2O3 <type> solid-state <operations> calcin:1000:1 <end>"
+  },
+  {
+    "id": 17938,
+    "text": "<target> Li3V1.4Mn0.6P3O12 <precursors> Li2CO3 | Mn3O4 | PH9(NO2)2 | V2O5 <type> solid-state <operations> calcin:400:4 <end>"
+  },
+  {
+    "id": 20281,
+    "text": "<target> Mg0.8Rh0.2CuO2 <precursors> CuO | MgO | Rh2O3 <type> solid-state <operations> calcin:930:36 <end>"
+  },
+  {
+    "id": 11506,
+    "text": "<target> Ni0.1Zn0.9O <precursors> NiO | ZnO <type> solid-state <operations> calcin:550:5 <end>"
+  },
+  {
+    "id": 30932,
+    "text": "<target> NaMgDy0.02La0.98WO6 <precursors> Dy2O3 | La2O3 | MgO | Na2CO3 | WO3 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 7926,
+    "text": "<target> Ca0.8Mg0.4La0.2Al10.6O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 <type> solid-state <operations> calcin:1500:10 <end>"
+  },
+  {
+    "id": 23795,
+    "text": "<target> Ba0.99Ca1.2Eu0.01Mn0.8Si3O9 <precursors> BaCO3 | CaCO3 | Eu2O3 | Mn(CO2)2 | SiO2 <type> solid-state <operations> calcin:1200:12 <end>"
+  },
+  {
+    "id": 18295,
+    "text": "<target> Sr0.975Dy0.038Ta2Bi2O9 <precursors> Bi2O3 | Dy2O3 | SrCO3 | Ta2O5 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 17678,
+    "text": "<target> LiMnCo0.8Ni0.8O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 17801,
+    "text": "<target> Sc0.37Ti0.63Pb0.63Bi0.37O3 <precursors> Bi2O3 | PbO | Sc2O3 | TiO2 <type> solid-state <operations> calcin:750:3 <end>"
+  },
+  {
+    "id": 13971,
+    "text": "<target> BaTa0.175Bi0.825O3 <precursors> BaCO3 | Bi2O3 | Ta2O5 <type> solid-state <operations> calcin:750:null <end>"
+  },
+  {
+    "id": 8947,
+    "text": "<target> Ca0.25Nd0.75Cr0.94O3 <precursors> CaCO3 | Cr2O3 | Nd2O3 <type> solid-state <operations> calcin:1200:10 <end>"
+  },
+  {
+    "id": 34037,
+    "text": "<target> BaSrCa0.04Gd0.96Cu3O7 <precursors> BaCO3 | CaCO3 | CuO | Gd2O3 | SrCO3 <type> solid-state <operations> calcin:950:48 <end>"
+  },
+  {
+    "id": 8001,
+    "text": "<target> Sr0.2La0.8Cr0.02Mn0.98O3 <precursors> Cr2O3 | La2O3 | MnO2 | SrCO3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 35389,
+    "text": "<target> BaZr0.08Ti0.72Sn0.2O3 <precursors> BaCO3 | SnO2 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1147:12 <end>"
+  },
+  {
+    "id": 30994,
+    "text": "<target> Mn0.8Fe2Zn0.2O4 <precursors> Fe2O3 | MnO | ZnO <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 11206,
+    "text": "<target> Na0.5Nb2WBi4.5O15 <precursors> Bi2O3 | Na2CO3 | Nb2O5 | WO3 <type> solid-state <operations> calcin:700:5 <end>"
+  },
+  {
+    "id": 32030,
+    "text": "<target> K0.461Na0.508Li0.05Ta0.2Nb0.8O3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 | Ta2O5 <type> solid-state <operations> calcin:800:5 <end>"
+  },
+  {
+    "id": 35841,
+    "text": "<target> Sr0.15La1.85CuO4 <precursors> CuO | La2O3 | SrCO3 <type> solid-state <operations> calcin:950:20 <end>"
+  },
+  {
+    "id": 22152,
+    "text": "<target> Li6.75La3Zr0.75Ta0.25O12 <precursors> La(HO)3 | Li2CO3 | Ta2O5 | ZrO2 <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 17702,
+    "text": "<target> BaTiO3 <precursors> BaTiO3 | TiO2 <type> solid-state <operations> calcin:1000:1 <end>"
+  },
+  {
+    "id": 18965,
+    "text": "<target> CaZn94Bi10O110 <precursors> Bi(NO3)3 | Ca(NO3)2 | Zn(NO3)2 <type> solid-state <operations> calcin:750:1 <end>"
+  },
+  {
+    "id": 35426,
+    "text": "<target> TiNb2Ni0.1Zn0.9O8 <precursors> Nb2O5 | Ni2O3 | TiO2 | ZnO <type> solid-state <operations> calcin:1050:4 <end>"
+  },
+  {
+    "id": 8653,
+    "text": "<target> Ca0.88Dy0.08Ti4Cu3O12 <precursors> CaCO3 | CuO | Dy2O3 | TiO2 <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 15066,
+    "text": "<target> CaTi4Cu3O12 <precursors> CaCO3 | CuO | TiO2 <type> solid-state <operations> calcin:950:12 <end>"
+  },
+  {
+    "id": 19825,
+    "text": "<target> BaTiO3 <precursors> BaCO3 | BaTiO3 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 17411,
+    "text": "<target> BaZr0.15Ti0.85O3 <precursors> BaCO3 | BaTiO3 | ZrO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 31714,
+    "text": "<target> Sr2.45Co1.15Bi0.4O5 <precursors> Bi2O3 | Co2O3 | SrCO3 <type> solid-state <operations> calcin:900:24 <end>"
+  },
+  {
+    "id": 20199,
+    "text": "<target> Ca1.2Nd0.8Ti0.2Al0.8O4 <precursors> Al2O3 | CaCO3 | Nd2O3 | TiO2 <type> solid-state <operations> calcin:1300:3 <end>"
+  },
+  {
+    "id": 17378,
+    "text": "<target> La0.2Mn1.6BiO3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 20095,
+    "text": "<target> Sr0.2La0.8Ti0.2Al0.8O3 <precursors> Al2O3 | La2O3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1400:4 <end>"
+  },
+  {
+    "id": 11916,
+    "text": "<target> Sr3.1Y0.9Rh0.6Co3.4O10.5 <precursors> Co3O4 | Rh2O3 | SrCO3 | Y2O3 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 19572,
+    "text": "<target> Na0.2Ca0.6Sm0.2TiO3 <precursors> CaCO3 | Na2CO3 | Sm2O3 | TiO2 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 30871,
+    "text": "<target> La3Ti3FeBi2O15 <precursors> Bi2O3 | Fe2O3 | La2O3 | TiO2 <type> solid-state <operations> calcin:1080:16 <end>"
+  },
+  {
+    "id": 34946,
+    "text": "<target> Na2Zr0.05Ru0.95O3 <precursors> Na2CO3 | RuO2 | ZrO2 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 16059,
+    "text": "<target> Ca0.99Y0.01Ti3.99Cu3Al0.01O12 <precursors> Al2O3 | CaCO3 | CuO | TiO2 | Y2O3 <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 15724,
+    "text": "<target> La0.1Zr0.5Fe0.4Pb0.5Bi0.5O3 <precursors> Bi2O3 | Fe2O3 | La2O3 | PbO | ZrO2 <type> solid-state <operations> calcin:800:5 <end>"
+  },
+  {
+    "id": 16699,
+    "text": "<target> La5Ti3AlO15 <precursors> Al2O3 | La2O3 | TiO2 <type> solid-state <operations> calcin:1400:12 <end>"
+  },
+  {
+    "id": 9316,
+    "text": "<target> Ca0.55Nb0.405Fe0.405Pb0.45Sn0.09O3 <precursors> CaCO3 | Fe2O3 | Nb2O5 | PbO | SnO2 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 31337,
+    "text": "<target> Ba0.33Sr0.22Mg0.45Ti0.55O2.1 <precursors> BaCO3 | MgO | SrCO3 | TiO2 <type> solid-state <operations> calcin:1175:4 <end>"
+  },
+  {
+    "id": 16504,
+    "text": "<target> Na0.46Ti0.92Al0.08Bi0.54O3 <precursors> Al2O3 | Bi2O3 | Na2CO3 | TiO2 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 15662,
+    "text": "<target> K0.118Na0.352Ti0.94Al0.06Bi0.53O3 <precursors> Al2O3 | Bi2O3 | K2CO3 | Na2CO3 | TiO2 <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 23115,
+    "text": "<target> La0.1FePb0.175Bi0.725O3 <precursors> Bi2O3 | Fe2O3 | La2O3 | PbO <type> solid-state <operations> calcin:830:null <end>"
+  },
+  {
+    "id": 12299,
+    "text": "<target> CaTi3.6Nb0.4Cu3O12.2 <precursors> CaCO3 | CuO | NbH25(C2O)5 | TiO2 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 30863,
+    "text": "<target> Y2MnInO6 <precursors> In2O3 | Mn3O4 | Y2O3 <type> solid-state <operations> calcin:1150:null <end>"
+  },
+  {
+    "id": 31731,
+    "text": "<target> Ba0.4Zn0.6Al2O4 <precursors> Al2O3 | BaCO3 | ZnO <type> solid-state <operations> calcin:1150:4 <end>"
+  },
+  {
+    "id": 32421,
+    "text": "<target> CaTi4Co0.05Cu2.95O12 <precursors> CaCO3 | CoO | CuO | TiO2 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 19526,
+    "text": "<target> K0.8Ti1.4Fe0.4Co0.2O4 <precursors> CoO | Fe2O3 | K2CO3 | TiO2 <type> solid-state <operations> calcin:1000:20 <end>"
+  },
+  {
+    "id": 9390,
+    "text": "<target> Ba0.9Ca0.1Dy0.16Ti0.9Sn0.1O3.24 <precursors> BaCO3 | CaCO3 | Dy2O3 | SnO2 | TiO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 14835,
+    "text": "<target> Li4CrMn2O7 <precursors> Cr(NO3)3 | LiHO | Mn(NO3)2 <type> solid-state <operations> calcin:950:null <end>"
+  },
+  {
+    "id": 22318,
+    "text": "<target> KEu0.1La0.9Mo2O8 <precursors> Eu2O3 | K2O3 | La2O3 | MoO3 <type> solid-state <operations> calcin:800:2 <end>"
+  },
+  {
+    "id": 32151,
+    "text": "<target> Ca0.8Mg0.2La0.2Ga0.8O3 <precursors> CaCO3 | Ga2O3 | La2O3 | MgO <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 21680,
+    "text": "<target> SrTi0.99V0.005In0.005O3 <precursors> In2O3 | SrCO3 | TiO2 | V2O5 <type> solid-state <operations> calcin:1100:6 <end>"
+  },
+  {
+    "id": 21648,
+    "text": "<target> Nd2Y0.667Zr0.667Nb0.667O7 <precursors> Nb2O5 | Nd2O3 | Y2O3 | ZrO2 <type> solid-state <operations> calcin:1500:12 <end>"
+  },
+  {
+    "id": 12506,
+    "text": "<target> Ba0.875Sr0.125Al2Si2O8 <precursors> Al2O3 | BaCO3 | SiO2 | SrCO3 <type> solid-state <operations> calcin:950:4 <end>"
+  },
+  {
+    "id": 17011,
+    "text": "<target> Nd3Ti7Nb2Pb3O26.5 <precursors> Nb2O5 | Nd2O3 | PbO | TiO2 <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 18405,
+    "text": "<target> Li0.06Mg1.88SiBi0.06O4 <precursors> Bi2O3 | Li2CO3 | MgO | SiO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 19970,
+    "text": "<target> Ba8Mg0.4Nb6Zn0.6O24 <precursors> BaCO3 | MgO | Nb2O5 | ZnO <type> solid-state <operations> calcin:1250:6 <end>"
+  },
+  {
+    "id": 18777,
+    "text": "<target> Zr0.4Ti0.6PbO3 <precursors> PbO2 | TiO2 | ZrO2 <type> solid-state <operations> calcin:800:2 <end>"
+  },
+  {
+    "id": 19894,
+    "text": "<target> Ca0.6La0.4Cr0.2Mn0.8O3 <precursors> CaCO3 | Cr2O3 | La2O3 | MnCO3 <type> solid-state <operations> calcin:1400:24 <end>"
+  },
+  {
+    "id": 17848,
+    "text": "<target> Ca0.2Nb1.5ZnBi1.3O7 <precursors> Bi2O3 | CaCO3 | Nb2O5 | ZnO <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 10657,
+    "text": "<target> Sr2TiMo0.3Fe0.7O6 <precursors> Fe2O3 | MoO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 15026,
+    "text": "<target> BaZr0.045Ti0.955O3 <precursors> BaCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1100:2 <end>"
+  },
+  {
+    "id": 16814,
+    "text": "<target> Sr2Zr0.08Ti0.12In0.8O4 <precursors> In2O3 | SrCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1200:10 <end>"
+  },
+  {
+    "id": 8370,
+    "text": "<target> La2Ti3FeBi3O15 <precursors> Bi2O3 | Fe2O3 | La2O3 | TiO2 <type> solid-state <operations> calcin:1080:24 <end>"
+  },
+  {
+    "id": 17534,
+    "text": "<target> La0.1Zr0.02Fe0.98Bi0.9O3 <precursors> Bi2O3 | Fe2O3 | La2O3 | ZrO2 <type> solid-state <operations> calcin:800:2 <end>"
+  },
+  {
+    "id": 15423,
+    "text": "<target> Ba7Y2Ti2Mn3O20 <precursors> BaCO3 | MnO2 | TiO2 | Y2O3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 12626,
+    "text": "<target> Mg0.266Ti0.2Ta0.267Nb0.267Zn0.089O2 <precursors> MgO | Nb2O5 | Ta2O5 | TiO2 | ZnO <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 8044,
+    "text": "<target> Ti0.97NiZnSn0.03O4 <precursors> NiO | SnO2 | TiO2 | ZnO <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 14452,
+    "text": "<target> LiMnO2 <precursors> LiHO | Mn2O3 <type> solid-state <operations> calcin:800:12 <end>"
+  },
+  {
+    "id": 20992,
+    "text": "<target> Mg4Ti0.1Ge0.9O5.5F <precursors> GeO2 | MgF2 | MgO | TiO2 <type> solid-state <operations> calcin:1250:7 <end>"
+  },
+  {
+    "id": 23032,
+    "text": "<target> Mg0.3Ti0.675Zn0.025Pb0.35Bi0.65O3 <precursors> Bi2O3 | MgO | PbCO3 | TiO2 | ZnO <type> solid-state <operations> calcin:870:4 <end>"
+  },
+  {
+    "id": 18723,
+    "text": "<target> BaB2SiO6 <precursors> BH27(C4O)3 | BaH6(CO)4 | SiH20(C2O)4 <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 22222,
+    "text": "<target> Nd0.5Ti4NbBi6.5O21 <precursors> Bi2O3 | Nb2O5 | Nd2O3 | TiO2 <type> solid-state <operations> calcin:900:7 <end>"
+  },
+  {
+    "id": 16163,
+    "text": "<target> BaNd0.8Y1.2CuO5 <precursors> BaCO3 | CuO | Nd2O3 | Y2O3 <type> solid-state <operations> calcin:850:15 <end>"
+  },
+  {
+    "id": 16322,
+    "text": "<target> Gd0.92Sm0.08Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | Gd2O3 | Sm2O3 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 8201,
+    "text": "<target> BaTi4.35Zn0.55O10.25 <precursors> BaCO3 | TiO2 | ZnO <type> solid-state <operations> calcin:1100:2 <end>"
+  },
+  {
+    "id": 12893,
+    "text": "<target> Ba0.985Y0.015TiO3 <precursors> BaCO3 | TiO2 | Y2O3 <type> solid-state <operations> calcin:1150:6 <end>"
+  },
+  {
+    "id": 8248,
+    "text": "<target> Dy0.1Ti0.9O2 <precursors> Dy2O3 | TiO2 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 12942,
+    "text": "<target> Na0.5Dy0.005TiBi0.5O3 <precursors> Bi2O3 | Dy2O3 | Na2CO3 | TiO2 <type> solid-state <operations> calcin:800:2 <end>"
+  },
+  {
+    "id": 15653,
+    "text": "<target> BaMg0.345Ta0.67O3 <precursors> BaCO3 | MgCO3 | Ta2O5 <type> solid-state <operations> calcin:1300:10 <end>"
+  },
+  {
+    "id": 8058,
+    "text": "<target> BaCaCo <precursors> BaCO3 | CaCO3 | Co3O4 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 20520,
+    "text": "<target> K2Ti2O5 <precursors> K2CO3 | TiO2 <type> solid-state <operations> calcin:1080:10 <end>"
+  },
+  {
+    "id": 8827,
+    "text": "<target> Y0.8Si6O18 <precursors> SiO2 | Y2O3 <type> solid-state <operations> calcin:1300:8 <end>"
+  },
+  {
+    "id": 10961,
+    "text": "<target> Ca0.85Nd0.1Ti4Cu3O12 <precursors> CaCO3 | CuO | Nd2O3 | TiO2 <type> solid-state <operations> calcin:950:3 <end>"
+  },
+  {
+    "id": 12357,
+    "text": "<target> La0.12Ti0.97Pb0.88O3 <precursors> La2O3 | PbO | TiO2 <type> solid-state <operations> calcin:400:6 <end>"
+  },
+  {
+    "id": 21137,
+    "text": "<target> Nb1.24Zn0.62O3.336 <precursors> Nb2O5 | ZnO <type> solid-state <operations> calcin:1110:2 <end>"
+  },
+  {
+    "id": 34961,
+    "text": "<target> Eu0.4La2.55Ga5GeBi0.05O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 33939,
+    "text": "<target> Ti0.98Co0.7Zn0.3Sn0.02O3 <precursors> Co2O3 | SnO2 | TiO2 | ZnO <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 34013,
+    "text": "<target> Na0.027Ba0.873Sr0.1TiO3 <precursors> BaTiO3 | NaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:950:4 <end>"
+  },
+  {
+    "id": 23133,
+    "text": "<target> GdSmZr2O7 <precursors> Gd2O3 | Sm2O3 | ZrO2 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 32336,
+    "text": "<target> NbVBiO <precursors> Bi2O3 | Nb2O5 | V2O5 <type> solid-state <operations> calcin:850:48 <end>"
+  },
+  {
+    "id": 8268,
+    "text": "<target> Ca0.6Mg0.6La0.4Ga0.4O3 <precursors> CaCO3 | Ga2O3 | La2O3 | MgO <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 10920,
+    "text": "<target> BaCe0.5Sc0.1Zr0.35Zn0.05O3 <precursors> BaCO3 | CeO2 | Sc2O3 | ZnO | ZrO2 <type> solid-state <operations> calcin:1250:null <end>"
+  },
+  {
+    "id": 16827,
+    "text": "<target> Lu2Gd2Mo3O12 <precursors> Gd2O3 | Lu2O3 | Mo7H24(NO4)6 <type> solid-state <operations> calcin:1102:6 <end>"
+  },
+  {
+    "id": 24198,
+    "text": "<target> Ba2La0.05Ti8.9Ta0.05O20 <precursors> BaCO3 | La2O3 | Ta2O5 | TiO2 <type> solid-state <operations> calcin:1100:null <end>"
+  },
+  {
+    "id": 10034,
+    "text": "<target> SrSc2O4 <precursors> Sc2O3 | SrCO3 <type> solid-state <operations> calcin:1400:12 <end>"
+  },
+  {
+    "id": 14126,
+    "text": "<target> LiMn0.8CoNiO2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 17167,
+    "text": "<target> Dy0.33Ti0.34Fe0.66Pb0.34Bi0.33O3 <precursors> Bi2O3 | Dy2O3 | Fe2O3 | PbO | TiO2 <type> solid-state <operations> calcin:850:6 <end>"
+  },
+  {
+    "id": 8953,
+    "text": "<target> Ca0.45La0.39Fe11.92O19 <precursors> CaCO3 | Fe2O3 | La2O3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 17538,
+    "text": "<target> FeBi1.05O3 <precursors> Bi2O3 | Fe2O3 <type> solid-state <operations> calcin:600:2 <end>"
+  },
+  {
+    "id": 7434,
+    "text": "<target> Sr0.4La0.6Fe0.8Co0.15Cu0.05O3 <precursors> Co(NO3)2 | Cu(NO3)2 | Fe(NO3)3 | La(NO3)3 | Sr(NO3)2 <type> solid-state <operations> calcin:950:6 <end>"
+  },
+  {
+    "id": 14463,
+    "text": "<target> K0.2Ti0.6Mn0.4O2 <precursors> K2CO3 | Mn2O3 | TiO2 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 18005,
+    "text": "<target> BaNd2ZnO5 <precursors> BaCO3 | Nd2O3 | ZnO <type> solid-state <operations> calcin:950:20 <end>"
+  },
+  {
+    "id": 18409,
+    "text": "<target> SrNb0.05Fe0.95O3 <precursors> Fe2O3 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:1250:20 <end>"
+  },
+  {
+    "id": 8243,
+    "text": "<target> Sr0.995B6Bi0.005O10 <precursors> B(HO)3 | Bi2O3 | SrCO3 <type> solid-state <operations> calcin:500:5 <end>"
+  },
+  {
+    "id": 20900,
+    "text": "<target> Sr0.5Sm0.5Cr0.4Co0.6O3 <precursors> Co2O3 | Cr2O3 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 18509,
+    "text": "<target> Sr2PrO4 <precursors> Pr6O11 | SrCO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 34748,
+    "text": "<target> NaGd0.85Eu0.15MoSnO7 <precursors> Eu2O3 | Gd2O3 | MoO3 | Na2CO3 | SnO2 <type> solid-state <operations> calcin:1300:6 <end>"
+  },
+  {
+    "id": 23405,
+    "text": "<target> Ca0.2La0.8CoO3 <precursors> Ca(NO3)2 | Co(NO3)2 | La(NO3)3 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 21990,
+    "text": "<target> Sr2Pr0.5Ce0.5O4 <precursors> CeO2 | Pr6O11 | SrCO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 32324,
+    "text": "<target> Ti0.8Mn0.2O2 <precursors> Mn2O3 | TiO2 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 23069,
+    "text": "<target> LuFeO3 <precursors> Fe2O3 | Lu2O3 <type> solid-state <operations> calcin:1200:2 <end>"
+  },
+  {
+    "id": 22523,
+    "text": "<target> K0.5Na0.5NbCu0.5O3 <precursors> CuO | K2CO3 | Na2CO3 | Nb2O5 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 8955,
+    "text": "<target> LiMn2S0.2O3.8 <precursors> H8SN2 | LiH3(CO)2 | MnH6(CO)4 <type> solid-state <operations> calcin:800:24 <end>"
+  },
+  {
+    "id": 17639,
+    "text": "<target> Ba0.93Ca0.07Zr0.05Ti0.95O3 <precursors> BaCO3 | CaCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 22451,
+    "text": "<target> LiMn0.4Ni0.2O2 <precursors> Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 34575,
+    "text": "<target> Sr0.96La0.013MoO4 <precursors> La2O3 | MoO3 | SrCO3 <type> solid-state <operations> calcin:750:6 <end>"
+  },
+  {
+    "id": 12520,
+    "text": "<target> Sr0.25La0.75Cr0.2Mn0.5Ni0.3O3 <precursors> Cr2O3 | La2O3 | Mn3O4 | NiO | SrCO3 <type> solid-state <operations> calcin:1450:60 <end>"
+  },
+  {
+    "id": 19274,
+    "text": "<target> Ba0.8Ca0.2Yb0.013Ti0.975Nb0.013O3 <precursors> BaCO3 | CaCO3 | Nb2O5 | TiO2 | Yb2O3 <type> solid-state <operations> calcin:1150:12 <end>"
+  },
+  {
+    "id": 23884,
+    "text": "<target> Ca0.98Y0.02Ti4Mn0.5Cu2.5O12 <precursors> CaCO3 | CuO | MnO2 | TiO2 | Y2O3 <type> solid-state <operations> calcin:950:2 <end>"
+  },
+  {
+    "id": 14111,
+    "text": "<target> Sr0.875Ca0.125TiO3 <precursors> CaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1350:10 <end>"
+  },
+  {
+    "id": 17426,
+    "text": "<target> Ba0.988La0.012Ti0.988Ga0.012O3 <precursors> BaCO3 | Ga2O3 | La2O3 | TiO2 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 6989,
+    "text": "<target> Cs1.33Ba1.04Ti4.59Ga3.41O16 <precursors> BaCO3 | Cs2CO3 | Ga2O3 | TiO2 <type> solid-state <operations> calcin:1150:30 <end>"
+  },
+  {
+    "id": 19671,
+    "text": "<target> BaNb0.667Co0.2Zn0.127O3 <precursors> BaCO3 | Co2O3 | Nb2O5 | ZnO <type> solid-state <operations> calcin:1150:3 <end>"
+  },
+  {
+    "id": 15579,
+    "text": "<target> Sr0.8Ca1.2SiO4 <precursors> CaCO3 | SiO2 | SrCO3 <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 11225,
+    "text": "<target> NaBa3.75B3O9 <precursors> B(HO)3 | BaCO3 | Na2CO3 <type> solid-state <operations> calcin:950:8 <end>"
+  },
+  {
+    "id": 14148,
+    "text": "<target> SrTi0.985Nb0.015O3 <precursors> Nb2O5 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 24011,
+    "text": "<target> Mg2Nb2Zn2O9 <precursors> MgO | Nb2O5 | ZnO <type> solid-state <operations> calcin:1000:20 <end>"
+  },
+  {
+    "id": 22218,
+    "text": "<target> Sr2.3Ca0.8Y0.9Co4O10.5 <precursors> CaCO3 | Co3O4 | SrCO3 | Y2O3 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 7440,
+    "text": "<target> Ce0.6La0.4O1.8 <precursors> CeO2 | La2O3 <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 22826,
+    "text": "<target> SrTi0.6Fe0.4O3 <precursors> Fe2O3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1200:15 <end>"
+  },
+  {
+    "id": 30701,
+    "text": "<target> CaW0.05Mn0.95O3 <precursors> CaCO3 | MnO2 | WO3 <type> solid-state <operations> calcin:1150:10 <end>"
+  },
+  {
+    "id": 21768,
+    "text": "<target> Li0.024Ba1.852La0.024Ti8.55B0.1O19.15 <precursors> B2O3 | BaCO3 | La2O3 | Li2CO3 | TiO2 <type> solid-state <operations> calcin:1100:null <end>"
+  },
+  {
+    "id": 31766,
+    "text": "<target> Sr0.5Sm0.5Cr0.03Co0.97O3 <precursors> Co2O3 | Cr2O3 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 8820,
+    "text": "<target> Ti0.05Fe0.95GaO3 <precursors> Fe2O3 | Ga2O3 | TiO2 <type> solid-state <operations> calcin:1050:20 <end>"
+  },
+  {
+    "id": 20503,
+    "text": "<target> Sr0.33La0.27MnBi0.4O3 <precursors> Bi2O3 | La2O3 | MnO2 | SrCO3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 31822,
+    "text": "<target> Li7La3Zr2O12 <precursors> La(HO)3 | Li2CO3 | ZrO2 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 14039,
+    "text": "<target> Na2.3Zr0.7Al0.3O3 <precursors> Al(NO3)3 | Na2CO3 | ZrO2 <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 8367,
+    "text": "<target> Lu0.8Gd2Mo3O12 <precursors> Gd2O3 | Lu2O3 | Mo7H24(NO4)6 <type> solid-state <operations> calcin:1102:6 <end>"
+  },
+  {
+    "id": 10582,
+    "text": "<target> Sr1.4La0.6MnO4 <precursors> La2O3 | Mn3O4 | SrCO3 <type> solid-state <operations> calcin:1400:12 <end>"
+  },
+  {
+    "id": 15911,
+    "text": "<target> Sr0.5Eu0.5CoO3 <precursors> Co3O4 | Eu2O3 | SrCO3 <type> solid-state <operations> calcin:900:48 <end>"
+  },
+  {
+    "id": 14016,
+    "text": "<target> LaNb0.2Co0.8O3 <precursors> Co3O4 | La2O3 | Nb2O5 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 34326,
+    "text": "<target> K2ZrSi2O7 <precursors> K2CO3 | SiO2 | Zr(NO3)4 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 10271,
+    "text": "<target> Ba0.7Sr0.2Ca0.1Zr0.2Ti0.8O3 <precursors> BaCO3 | CaCO3 | SrCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:850:12 <end>"
+  },
+  {
+    "id": 19485,
+    "text": "<target> Sr0.978Sm0.015TiO3 <precursors> Sm2O3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1150:3 <end>"
+  },
+  {
+    "id": 22577,
+    "text": "<target> Na2ZnGeO4 <precursors> GeO2 | Na2CO3 | ZnO <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 34162,
+    "text": "<target> Sr0.562Y0.8Ti0.562O3 <precursors> SrCO3 | TiO2 | Y2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 23227,
+    "text": "<target> Ba0.14Ca0.36La0.5MnO3 <precursors> BaCO3 | CaCO3 | La2O3 | MnCO3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 11405,
+    "text": "<target> Eu0.5Y0.5AlO3 <precursors> Al(NO3)3 | Eu2O3 | Y2O3 <type> solid-state <operations> calcin:1400:null <end>"
+  },
+  {
+    "id": 13365,
+    "text": "<target> Ba0.97TiNi0.03O3 <precursors> BaCO3 | NiO | TiO2 <type> solid-state <operations> calcin:1200:null <end>"
+  },
+  {
+    "id": 31637,
+    "text": "<target> Nb1.3Zn0.7Sn0.2Bi1.8O7.05 <precursors> Bi2O3 | Nb2O5 | SnO2 | ZnO <type> solid-state <operations> calcin:750:4 <end>"
+  },
+  {
+    "id": 7514,
+    "text": "<target> Li3V1.6Al0.4P3O12 <precursors> Al(HO)3 | Li2CO3 | PH9(NO2)2 | V2O5 <type> solid-state <operations> calcin:400:4 <end>"
+  },
+  {
+    "id": 9297,
+    "text": "<target> Sr0.5Nd0.5Mn0.95Cu0.05O3 <precursors> CuO | MnO2 | Nd2O3 | SrCO3 <type> solid-state <operations> calcin:1300:24 <end>"
+  },
+  {
+    "id": 7098,
+    "text": "<target> BaGd0.9Eu0.2Y0.9O4 <precursors> BaCO3 | Eu2O3 | Gd2O3 | Y2O3 <type> solid-state <operations> calcin:1300:10 <end>"
+  },
+  {
+    "id": 31238,
+    "text": "<target> Pr0.95MnAg0.05O3 <precursors> Ag2O | MnO2 | Pr6O11 <type> solid-state <operations> calcin:900:20 <end>"
+  },
+  {
+    "id": 20239,
+    "text": "<target> Ba0.496Ti0.372Nb1.24Zn0.62O4.576 <precursors> BaCO3 | Nb2O5 | TiO2 | ZnO <type> solid-state <operations> calcin:1110:2 <end>"
+  },
+  {
+    "id": 20867,
+    "text": "<target> K0.096Na0.384Sr0.01TiBi0.5O3 <precursors> Bi2O3 | K2CO3 | Na2CO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:850:4 <end>"
+  },
+  {
+    "id": 11096,
+    "text": "<target> Na0.07Ba0.8SrTiNbO3 <precursors> BaCO3 | Na2CO3 | Nb2O5 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1150:15 <end>"
+  },
+  {
+    "id": 20962,
+    "text": "<target> Cr0.94Co0.06CuO2 <precursors> CoO | Cr2O3 | Cu2O <type> solid-state <operations> calcin:1100:100 <end>"
+  },
+  {
+    "id": 35065,
+    "text": "<target> Ca0.94Dy0.04Ti4Cu3O12 <precursors> CaCO3 | CuO | Dy2O3 | TiO2 <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 8100,
+    "text": "<target> Ba0.96Ca0.04Zr0.15Ti0.85O3 <precursors> BaCO3 | CaCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1150:6 <end>"
+  },
+  {
+    "id": 11058,
+    "text": "<target> Ba3LaTa3O12 <precursors> BaCO3 | La2O3 | Ta2O5 <type> solid-state <operations> calcin:1380:12 <end>"
+  },
+  {
+    "id": 11300,
+    "text": "<target> Ca2Mg3TiNb1.75Sb0.25O12 <precursors> CaCO3 | MgO | Nb2O5 | Sb2O5 | TiO2 <type> solid-state <operations> calcin:1180:4 <end>"
+  },
+  {
+    "id": 16917,
+    "text": "<target> LiYW1.6Te0.4O8 <precursors> Li2CO3 | TeO2 | WO3 | Y2O3 <type> solid-state <operations> calcin:750:2 <end>"
+  },
+  {
+    "id": 9872,
+    "text": "<target> SrTi0.8Nb0.1Fe0.1O3 <precursors> Fe2O3 | Nb2O5 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1250:3 <end>"
+  },
+  {
+    "id": 16425,
+    "text": "<target> Sr3.6La0.4Ti0.4Fe5.6O13.4 <precursors> Fe2O3 | La2O3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:5:null <end>"
+  },
+  {
+    "id": 7797,
+    "text": "<target> K0.464Na0.517Li0.058Ta0.1Nb0.9O3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 | Ta2O5 <type> solid-state <operations> calcin:750:4 <end>"
+  },
+  {
+    "id": 13633,
+    "text": "<target> YMn0.6Co0.4O3 <precursors> CoO | MnO | Y2O3 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 18062,
+    "text": "<target> Sr3Co2O <precursors> Co3O4 | SrCO3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 9366,
+    "text": "<target> Ca3Ce3Al2O6 <precursors> Al(HO)3 | CaCO3 | CeO2 <type> solid-state <operations> calcin:1350:4 <end>"
+  },
+  {
+    "id": 18393,
+    "text": "<target> LiMnCoNi0.4O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 13965,
+    "text": "<target> Li6Mg7Zr3O16 <precursors> Li2CO3 | MgO | ZrO2 <type> solid-state <operations> calcin:1050:2 <end>"
+  },
+  {
+    "id": 35758,
+    "text": "<target> Ba0.99Mg0.1Nd0.007Nb0.667Co0.233O3 <precursors> BaCO3 | CoO | MgO | Nb2O5 | Nd2O3 <type> solid-state <operations> calcin:1100:2 <end>"
+  },
+  {
+    "id": 21825,
+    "text": "<target> Mn2ZnO4 <precursors> MnHO2 | Zn(HO)2 <type> solid-state <operations> calcin:700:2 <end>"
+  },
+  {
+    "id": 18680,
+    "text": "<target> Ba0.975La0.025Zr0.596Ti0.398O3 <precursors> BaCO3 | La2O3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1350:6 <end>"
+  },
+  {
+    "id": 8516,
+    "text": "<target> Sr0.25La0.75Cr0.5Mn0.3Ni0.2O3 <precursors> Cr2O3 | La2O3 | Mn3O4 | NiO | SrCO3 <type> solid-state <operations> calcin:1450:60 <end>"
+  },
+  {
+    "id": 32174,
+    "text": "<target> Sr2YMo0.25Cu2.75O7 <precursors> CuO | MoO3 | SrCO3 | Y2O3 <type> solid-state <operations> calcin:950:null <end>"
+  },
+  {
+    "id": 7736,
+    "text": "<target> Li3V0.1Mn0.9O4 <precursors> LiHO | LiMnO4 | VH4NO3 <type> solid-state <operations> calcin:170:2 <end>"
+  },
+  {
+    "id": 17325,
+    "text": "<target> Ba4CuO <precursors> BaCO3 | CuO <type> solid-state <operations> calcin:940:12 <end>"
+  },
+  {
+    "id": 20329,
+    "text": "<target> Li1.8Mn1.2O4 <precursors> Li2CO3 | Mn2O3 <type> solid-state <operations> calcin:750:null <end>"
+  },
+  {
+    "id": 13564,
+    "text": "<target> Rb0.01Na0.49TiBi0.5O3 <precursors> Bi2O3 | Na2CO3 | Rb2CO3 | TiO2 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 9657,
+    "text": "<target> K0.1Nb0.1Fe0.9Bi0.9O3 <precursors> Bi2O3 | Fe2O3 | K2CO3 | Nb2O5 <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 19907,
+    "text": "<target> Li4Mg0.1Ti5O12 <precursors> Li2CO3 | MgO | TiO2 <type> solid-state <operations> calcin:800:4 <end>"
+  },
+  {
+    "id": 35018,
+    "text": "<target> Ce0.82Sc0.18O2 <precursors> CeO2 | Sc2O3 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 22159,
+    "text": "<target> Sr3SmFe3O10 <precursors> Fe2O3 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 20260,
+    "text": "<target> Fe2.4Zn0.6O4 <precursors> Fe2O3 | ZnO <type> solid-state <operations> calcin:1100:null <end>"
+  },
+  {
+    "id": 15014,
+    "text": "<target> Fe2CuO4 <precursors> CuH6(CO)4 | Fe(CO2)2 <type> solid-state <operations> calcin:800:6 <end>"
+  },
+  {
+    "id": 11729,
+    "text": "<target> Nd2Sn2O7 <precursors> Nd2O3 | SnO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 9432,
+    "text": "<target> Ca1.4Nd0.6MnO4 <precursors> CaCO3 | MnO2 | Nd2O3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 15386,
+    "text": "<target> LaFe0.2Co0.8O3 <precursors> Co3O4 | Fe2O3 | La2O3 <type> solid-state <operations> calcin:600:24 <end>"
+  },
+  {
+    "id": 10669,
+    "text": "<target> Ca10P6H2O26 <precursors> CaO | PH3O4 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 22238,
+    "text": "<target> Fe2Co0.7Zn0.3O4 <precursors> CoCO3 | Fe2O3 | ZnO <type> solid-state <operations> calcin:1100:72 <end>"
+  },
+  {
+    "id": 34435,
+    "text": "<target> Mg0.6TiO2.6 <precursors> MgO | TiO2 <type> solid-state <operations> calcin:1000:1 <end>"
+  },
+  {
+    "id": 23420,
+    "text": "<target> Ba3P3O12Cl <precursors> BaCO3 | BaCl2 | PH9(NO2)2 <type> solid-state <operations> calcin:1100:null <end>"
+  },
+  {
+    "id": 17944,
+    "text": "<target> Ba0.94Sc0.04Zr0.3Ti0.7O3 <precursors> BaCO3 | Sc2O3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1400:6 <end>"
+  },
+  {
+    "id": 21203,
+    "text": "<target> Ti0.97Mn0.02Fe0.01PbO3 <precursors> Fe2O3 | MnO2 | PbO | TiO2 <type> solid-state <operations> calcin:1050:1 <end>"
+  },
+  {
+    "id": 8488,
+    "text": "<target> K0.5Na0.5Ta0.3Nb0.7O3 <precursors> K2CO3 | Na2CO3 | Nb2O5 | Ta2O5 <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 14361,
+    "text": "<target> MgGd1.98Eu0.02TiO6 <precursors> Eu2O3 | Gd2O3 | MgO | TiO2 <type> solid-state <operations> calcin:1500:4 <end>"
+  },
+  {
+    "id": 34900,
+    "text": "<target> Ba2YNi0.03Cu2.97O7 <precursors> BaCO3 | CuO | Ni2O3 | Y2O3 <type> solid-state <operations> calcin:930:null <end>"
+  },
+  {
+    "id": 30920,
+    "text": "<target> K0.99La0.01NbO3 <precursors> K2CO3 | La(NO3)3 | Nb2O5 <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 12897,
+    "text": "<target> Yb0.1Si3Bi3.9O12 <precursors> Bi2O3 | SiO2 | Yb2O3 <type> solid-state <operations> calcin:850:4 <end>"
+  },
+  {
+    "id": 11787,
+    "text": "<target> BaLu1.94Ce0.06Si3N0.2O10 <precursors> BaCO3 | CeO2 | Lu2O3 | Si3N4 | SiO2 <type> solid-state <operations> calcin:1375:5 <end>"
+  },
+  {
+    "id": 19331,
+    "text": "<target> Ba0.8Sr0.2Fe0.2Co0.8O3 <precursors> BaCO3 | Co3O4 | Fe2O3 | SrCO3 <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 22569,
+    "text": "<target> BaCe0.8Y0.1Ru0.1O3 <precursors> BaCO3 | CeO2 | RuO2 | Y2O3 <type> solid-state <operations> calcin:1250:null <end>"
+  },
+  {
+    "id": 21853,
+    "text": "<target> La3Ta0.4Ga5.6O14 <precursors> Ga2O3 | La2O3 | Ta2O5 <type> solid-state <operations> calcin:1420:10 <end>"
+  },
+  {
+    "id": 18263,
+    "text": "<target> Sr0.2Mg0.22La0.8Ga0.83O3 <precursors> Ga2O3 | La2O3 | MgO | SrCO3 <type> solid-state <operations> calcin:1000:5 <end>"
+  },
+  {
+    "id": 35343,
+    "text": "<target> NaW2In0.99Bi0.01O8 <precursors> Bi2O3 | In2O3 | Na2CO3 | WO3 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 34797,
+    "text": "<target> Sm0.2Ce0.8O1.9 <precursors> CeO2 | Sm2O3 <type> solid-state <operations> calcin:1050:3 <end>"
+  },
+  {
+    "id": 19991,
+    "text": "<target> Mn1.2Bi0.8O3 <precursors> Bi2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 23873,
+    "text": "<target> Sr0.2La0.8FeO3 <precursors> Fe2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 17843,
+    "text": "<target> Ti0.97NbW0.03Bi3O9 <precursors> Bi2O3 | Nb2O5 | TiO2 | WO3 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 12713,
+    "text": "<target> Mn2TeO6 <precursors> Mn(CO2)2 | Mn(CO2)7 | Te(HO)6 <type> solid-state <operations> calcin:550:12 <end>"
+  },
+  {
+    "id": 20866,
+    "text": "<target> Dy0.3Tb0.7MnO3 <precursors> Dy2O3 | MnCO3 | Tb4O7 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 16150,
+    "text": "<target> SrSm0.03Nb2Bi1.97O9 <precursors> Bi2O3 | Nb2O5 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 14058,
+    "text": "<target> Ca0.2Mg0.8La0.8Ga0.2O3 <precursors> CaCO3 | Ga2O3 | La2O3 | MgO <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 22757,
+    "text": "<target> Mn0.1Zn0.9O <precursors> Mn3O4 | ZnO <type> solid-state <operations> calcin:450:7 <end>"
+  },
+  {
+    "id": 13915,
+    "text": "<target> Na0.5BaTi2Bi0.5O6 <precursors> BaCO3 | Bi2O3 | Na2CO3 | TiO2 <type> solid-state <operations> calcin:800:4 <end>"
+  },
+  {
+    "id": 20253,
+    "text": "<target> Sr0.25La1.75CuO4 <precursors> Cu(NO3)2 | La(NO3)3 | Sr(NO3)2 <type> solid-state <operations> calcin:1000:6 <end>"
+  },
+  {
+    "id": 15382,
+    "text": "<target> Ba5YZr3Nb7O30 <precursors> BaCO3 | Nb2O5 | Y2O3 | ZrO2 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 31084,
+    "text": "<target> Li3RuFeO5 <precursors> Fe2O3 | Li2CO3 | RuO2 <type> solid-state <operations> calcin:925:12 <end>"
+  },
+  {
+    "id": 20101,
+    "text": "<target> Sr0.8Gd0.1Ce0.1MnO3 <precursors> CeO2 | Gd2O3 | MnO2 | SrCO3 <type> solid-state <operations> calcin:1350:10 <end>"
+  },
+  {
+    "id": 14013,
+    "text": "<target> Li0.5ZrBi0.5O3 <precursors> Bi2O3 | Li2CO3 | ZrO2 <type> solid-state <operations> calcin:850:6 <end>"
+  },
+  {
+    "id": 17733,
+    "text": "<target> Sr0.5Pr0.5MnO3 <precursors> MnO2 | Pr6O11 | SrCO3 <type> solid-state <operations> calcin:950:null <end>"
+  },
+  {
+    "id": 19102,
+    "text": "<target> La0.2Mn2Bi0.8O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 34052,
+    "text": "<target> CsYP2O7 <precursors> Cs2CO3 | PH9(NO2)2 | Y2O3 <type> solid-state <operations> calcin:750:24 <end>"
+  },
+  {
+    "id": 19912,
+    "text": "<target> Na1.2Zr2Si0.2P2.8O12 <precursors> Na2CO3 | PH5NO4 | SiO2 | ZrO2 <type> solid-state <operations> calcin:1125:11 <end>"
+  },
+  {
+    "id": 11882,
+    "text": "<target> CaNb2O6 <precursors> CaCO3 | Nb2O5 <type> solid-state <operations> calcin:1250:2 <end>"
+  },
+  {
+    "id": 12310,
+    "text": "<target> SrCoO2.5 <precursors> Co3O4 | SrCO3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 11790,
+    "text": "<target> Sr0.5Sm0.5CoO3 <precursors> Co2O3 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 11533,
+    "text": "<target> Ba0.5Sr0.5SmCoCuO5 <precursors> Ba(NO3)2 | Co(NO3)2 | Cu(NO3)2 | Sm2O3 | Sr(NO3)2 <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 18107,
+    "text": "<target> Ba2Fe12Co2Cu0.4Zn2O22 <precursors> BaCO3 | Co2O3 | CuO | Fe2O3 | ZnO <type> solid-state <operations> calcin:1050:3 <end>"
+  },
+  {
+    "id": 30718,
+    "text": "<target> Ba3MgNb2O9 <precursors> BaCO3 | MgO | Nb2O5 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 10851,
+    "text": "<target> Ca0.3La0.7Mo0.025Mn0.975O3 <precursors> CaCO3 | La2O3 | MnCO3 | MoO3 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 31315,
+    "text": "<target> Mg0.5La9.667Si5.5O26 <precursors> La(NO3)3 | MgO | SiO2 <type> solid-state <operations> calcin:1400:10 <end>"
+  },
+  {
+    "id": 16956,
+    "text": "<target> Sr2Ca0.45Y0.55Cu2Bi2O8 <precursors> Bi2O3 | CaCO3 | CuO | SrO | Y2O3 <type> solid-state <operations> calcin:830:12 <end>"
+  },
+  {
+    "id": 8078,
+    "text": "<target> Sr0.6La0.4Fe0.8Ga0.2O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 22547,
+    "text": "<target> KNb0.994Ni0.006O3 <precursors> K2CO3 | Nb2O5 | NiO <type> solid-state <operations> calcin:850:6 <end>"
+  },
+  {
+    "id": 22936,
+    "text": "<target> Li5.92La3Zr2Al0.36O12 <precursors> Al2O3 | La2O3 | LiHO | ZrO2 <type> solid-state <operations> calcin:1000:20 <end>"
+  },
+  {
+    "id": 35767,
+    "text": "<target> CaTa2Cu3Ga2O12 <precursors> CaCO3 | CuO | Ga2O3 | Ta2O5 <type> solid-state <operations> calcin:900:8 <end>"
+  },
+  {
+    "id": 9959,
+    "text": "<target> Ba1.01CeO3 <precursors> BaCO3 | CeO2 <type> solid-state <operations> calcin:1300:8 <end>"
+  },
+  {
+    "id": 15729,
+    "text": "<target> Ba0.28CoO2 <precursors> Ba(NO3)2 | Co3O4 <type> solid-state <operations> calcin:850:20 <end>"
+  },
+  {
+    "id": 9237,
+    "text": "<target> Ca0.3Gd0.7CrO3 <precursors> Ca(NO3)2 | Cr(NO3)3 | Gd2O3 <type> solid-state <operations> calcin:650:2 <end>"
+  },
+  {
+    "id": 11563,
+    "text": "<target> BaZnAl2Si3O8 <precursors> Al2O3 | BaCO3 | SiO2 | ZnO <type> solid-state <operations> calcin:950:3 <end>"
+  },
+  {
+    "id": 11055,
+    "text": "<target> LiMnBO3 <precursors> B(HO)3 | Li2CO3 | MnCO3 <type> solid-state <operations> calcin:600:10 <end>"
+  },
+  {
+    "id": 13690,
+    "text": "<target> Li2CoP2O7 <precursors> Co(CO2)2 | Li2CO3 | PH9(NO2)2 <type> solid-state <operations> calcin:800:6 <end>"
+  },
+  {
+    "id": 12649,
+    "text": "<target> LiBa2Ta5O15 <precursors> BaCO3 | Li2CO3 | Ta2O5 <type> solid-state <operations> calcin:950:12 <end>"
+  },
+  {
+    "id": 21359,
+    "text": "<target> Mn2Bi0.8O3 <precursors> Bi2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 17085,
+    "text": "<target> SrNb0.1Fe0.2Co0.7O3 <precursors> Co3O4 | Fe2O3 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 13321,
+    "text": "<target> LiBa4Sb3O3 <precursors> BaCO3 | Li2CO3 | Sb2O3 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 12295,
+    "text": "<target> Sr1.95La0.05WCoO6 <precursors> CoCO3 | La2O3 | SrCO3 | WO3 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 16130,
+    "text": "<target> Zr0.07Zn2Sn0.93O4 <precursors> SnO2 | ZnO | ZrO2 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 17687,
+    "text": "<target> Li2Cu5Si4O14 <precursors> CuO | Li2CO3 | SiO2 <type> solid-state <operations> calcin:700:48 <end>"
+  },
+  {
+    "id": 7492,
+    "text": "<target> Sr0.1MgLa0.9O3 <precursors> La(NO3)3 | Mg(NO3)3 | Sr(NO3)2 <type> solid-state <operations> calcin:800:4 <end>"
+  },
+  {
+    "id": 31690,
+    "text": "<target> K0.1La0.9MnO3 <precursors> K2CO3 | La2O3 | MnO2 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 22012,
+    "text": "<target> Tb0.995Eu0.005B7PbO13 <precursors> B(HO)3 | Eu2O3 | PbO | Tb4O7 <type> solid-state <operations> calcin:780:20 <end>"
+  },
+  {
+    "id": 19490,
+    "text": "<target> Sr0.92La0.08TiO3 <precursors> La2O3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1000:6 <end>"
+  },
+  {
+    "id": 9709,
+    "text": "<target> SrNb0.1Co0.9O3 <precursors> Co3O4 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 22537,
+    "text": "<target> Gd2.85Eu0.15TaO7 <precursors> Eu2O3 | Gd2O3 | Ta2O5 <type> solid-state <operations> calcin:1400:6 <end>"
+  },
+  {
+    "id": 10756,
+    "text": "<target> Ba9.99Bi0.01P6O24Cl2 <precursors> BaCO3 | Bi2O3 | H4NCl | PH9(NO2)2 <type> solid-state <operations> calcin:1100:2 <end>"
+  },
+  {
+    "id": 16712,
+    "text": "<target> Na2Li2Ti6O14 <precursors> LiH3(CO)2 | NaH3(CO)2 | TiO2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 18105,
+    "text": "<target> Mn0.4ZnAl1.6O4 <precursors> Al2O3 | MnO2 | ZnO <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 34956,
+    "text": "<target> Sr0.1Mg0.2La0.9Ga0.8O2.85 <precursors> Ga2O3 | La2O3 | MgO | SrO <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 16153,
+    "text": "<target> LiMn1.75Ru0.25O4 <precursors> LiHO | Mn2O3 | RuO2 <type> solid-state <operations> calcin:800:12 <end>"
+  },
+  {
+    "id": 9459,
+    "text": "<target> LiMn1.5Ni0.5O4 <precursors> Li2CO3 | MnO2 | Ni(NO3)2 <type> solid-state <operations> calcin:750:null <end>"
+  },
+  {
+    "id": 35435,
+    "text": "<target> Ca5V6Co4O24 <precursors> CaCO3 | Co2O3 | V2O5 <type> solid-state <operations> calcin:775:3 <end>"
+  },
+  {
+    "id": 10791,
+    "text": "<target> Dy0.2Ti0.8O2 <precursors> Dy2O3 | TiO2 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 18556,
+    "text": "<target> Eu0.03Y2.97Al5O12 <precursors> Al2O3 | Eu2O3 | Y2O3 <type> solid-state <operations> calcin:600:4 <end>"
+  },
+  {
+    "id": 16166,
+    "text": "<target> La10W0.4Si5.6O27 <precursors> La2O3 | SiO2 | WO3 <type> solid-state <operations> calcin:1350:10 <end>"
+  },
+  {
+    "id": 17333,
+    "text": "<target> CaEu0.1La0.9WSbO8 <precursors> CaCO3 | Eu2O3 | La2O3 | Sb2O5 | WO3 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 11168,
+    "text": "<target> K0.5Na0.5Zr0.005Nb0.995O3 <precursors> K2CO3 | Na2CO3 | Nb2O5 | ZrO2 <type> solid-state <operations> calcin:700:2 <end>"
+  },
+  {
+    "id": 30278,
+    "text": "<target> Sr0.05La0.95Mn0.5Ni0.5O3 <precursors> La(NO3)3 | Mn(NO3)2 | Ni(NO3)2 | Sr(NO3)2 <type> solid-state <operations> calcin:700:2 <end>"
+  },
+  {
+    "id": 9363,
+    "text": "<target> La1.5Fe5Bi1.5O12 <precursors> Bi2O3 | Fe2O3 | La2O3 <type> solid-state <operations> calcin:920:null <end>"
+  },
+  {
+    "id": 16848,
+    "text": "<target> Ba0.99TiBi0.01O3 <precursors> BaCO3 | Bi2O3 | TiO2 <type> solid-state <operations> calcin:1050:4 <end>"
+  },
+  {
+    "id": 11431,
+    "text": "<target> Ca0.1CuAl0.9O2 <precursors> Al2O3 | CaO | CuO <type> solid-state <operations> calcin:800:2 <end>"
+  },
+  {
+    "id": 30872,
+    "text": "<target> SrSm0.1Nb2Bi1.9O9 <precursors> Bi2O3 | Nb2O5 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 14413,
+    "text": "<target> NaTaO3 <precursors> Na2CO3 | Ta2O5 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 15357,
+    "text": "<target> Sr0.8La0.2Fe0.6Ga0.4O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 18403,
+    "text": "<target> Ca0.1La0.7MnAg0.2O3 <precursors> AgNO3 | CaCO3 | La2O3 | MnCO3 <type> solid-state <operations> calcin:600:null <end>"
+  },
+  {
+    "id": 23502,
+    "text": "<target> Fe1.7NiAl0.3O4 <precursors> Al2O3 | Fe2O3 | NiO <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 9736,
+    "text": "<target> Li0.1Ba0.9TiNi0.05O3 <precursors> BaCO3 | Li2CO3 | NiO | TiO2 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 16748,
+    "text": "<target> Yb2Er2O6 <precursors> Er2O3 | Yb2O3 <type> solid-state <operations> calcin:1250:6 <end>"
+  },
+  {
+    "id": 8899,
+    "text": "<target> Ba0.3Ti0.3Fe0.7Zn0.28Bi0.42O3 <precursors> BaCO3 | Bi2O3 | Fe2O3 | TiO2 | ZnO <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 16891,
+    "text": "<target> Ba0.986Ca0.01Eu0.004Zr0.02Ti0.98O3 <precursors> BaCO3 | CaCO3 | Eu2O3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1250:4 <end>"
+  },
+  {
+    "id": 8491,
+    "text": "<target> Na0.5Li2Ba0.75Ti6O14 <precursors> Ba(NO3)2 | LiH3(CO)2 | NaH3(CO)2 | TiO2 <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 30735,
+    "text": "<target> K2MoO4 <precursors> K2CO3 | MoO3 <type> solid-state <operations> calcin:400:4 <end>"
+  },
+  {
+    "id": 16998,
+    "text": "<target> TiSiO4 <precursors> SiO2 | TiO2 <type> solid-state <operations> calcin:550:4 <end>"
+  },
+  {
+    "id": 19033,
+    "text": "<target> Y2W2.5Mo0.5O12 <precursors> MoO3 | WO3 | Y2O3 <type> solid-state <operations> calcin:700:12 <end>"
+  },
+  {
+    "id": 18425,
+    "text": "<target> Li0.1La0.9MnO3 <precursors> La2O3 | Li2CO3 | MnO2 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 34097,
+    "text": "<target> Na0.4Li0.1La0.5TiO3 <precursors> La2O3 | Li2CO3 | Na2CO3 | TiO2 <type> solid-state <operations> calcin:1050:4 <end>"
+  },
+  {
+    "id": 17991,
+    "text": "<target> Li2V0.05Fe0.95SiO4 <precursors> Fe(CO2)2 | LiH3(CO)2 | SiH20(C2O)4 | V2O5 <type> solid-state <operations> calcin:350:5 <end>"
+  },
+  {
+    "id": 17723,
+    "text": "<target> Sm0.2Ce0.8Cu0.5O2.4 <precursors> Ce(NO3)3 | Cu(NO3)2 | Sm2O3 <type> solid-state <operations> calcin:600:2 <end>"
+  },
+  {
+    "id": 11682,
+    "text": "<target> Ho0.3La1.7W0.3Mo1.7O9 <precursors> Ho2O3 | La2O3 | MoO3 | WO3 <type> solid-state <operations> calcin:800:12 <end>"
+  },
+  {
+    "id": 31061,
+    "text": "<target> Sr2Pr0.8Ce0.2O4 <precursors> CeO2 | Pr6O11 | SrCO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 22430,
+    "text": "<target> Ca0.2Mg0.8La0.8Al10.2O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 <type> solid-state <operations> calcin:1500:10 <end>"
+  },
+  {
+    "id": 22469,
+    "text": "<target> Sr0.6Ca0.4MoO4 <precursors> CaCO3 | MoO3 | SrCO3 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 19963,
+    "text": "<target> Sr0.7La0.3FeO3 <precursors> Fe2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:600:10 <end>"
+  },
+  {
+    "id": 35646,
+    "text": "<target> CaAl4Si80O167 <precursors> Al(NO3)3 | Ca(NO3)2 | SiO2 <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 14300,
+    "text": "<target> Sr0.95Gd0.05Fe10.5O16.75 <precursors> Fe2O3 | Gd2O3 | SrCO3 <type> solid-state <operations> calcin:900:1 <end>"
+  },
+  {
+    "id": 8128,
+    "text": "<target> Mg0.12CuAl0.88O2 <precursors> Al2O3 | CuO | MgO <type> solid-state <operations> calcin:1000:5 <end>"
+  },
+  {
+    "id": 12077,
+    "text": "<target> Gd0.15FeBi0.85O3 <precursors> Bi2O3 | Fe2O3 | Gd2O3 <type> solid-state <operations> calcin:700:2 <end>"
+  },
+  {
+    "id": 21907,
+    "text": "<target> Sm0.3VBi0.7O4 <precursors> Bi2O3 | Sm2O3 | VH4NO3 <type> solid-state <operations> calcin:850:12 <end>"
+  },
+  {
+    "id": 9445,
+    "text": "<target> Ta11Cu5O30 <precursors> Cu2O | Ta2O5 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 17134,
+    "text": "<target> Sr0.3La0.7MnO3 <precursors> La(NO3)2 | Mn(NO3)2 | Sr(NO3)2 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 10031,
+    "text": "<target> Sr0.92Y0.08Ti0.9Fe0.1O3 <precursors> Fe2O3 | SrCO3 | TiO2 | Y2O3 <type> solid-state <operations> calcin:1400:5 <end>"
+  },
+  {
+    "id": 34334,
+    "text": "<target> Sr0.9Nd0.05Ce0.05CoO3 <precursors> CeO2 | Co2O3 | Nd2O3 | SrCO3 <type> solid-state <operations> calcin:1350:10 <end>"
+  },
+  {
+    "id": 8790,
+    "text": "<target> Ba0.75Sr0.25Ti0.985O3 <precursors> BaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1080:2 <end>"
+  },
+  {
+    "id": 34899,
+    "text": "<target> Eu0.9La2.07Ga5GeBi0.03O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 21806,
+    "text": "<target> Sr0.9Ti0.75Nb0.2Ga0.05O3 <precursors> Ga2O3 | Nb2O5 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1200:5 <end>"
+  },
+  {
+    "id": 21054,
+    "text": "<target> Ba0.8Er0.133Zr0.35Ti0.65O3 <precursors> BaCO3 | Er2O3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 30929,
+    "text": "<target> Li0.3Mn0.05Fe2.25Zn0.4O4 <precursors> Fe2O3 | Li2CO3 | MnCO3 | ZnO <type> solid-state <operations> calcin:800:4 <end>"
+  },
+  {
+    "id": 16509,
+    "text": "<target> Sr0.5La0.5Ti0.05Fe14.75Zn0.2O19 <precursors> Fe2O3 | La2O3 | SrCO3 | TiO2 | ZnO <type> solid-state <operations> calcin:1250:null <end>"
+  },
+  {
+    "id": 12548,
+    "text": "<target> Na1.98Zn0.9Ga0.1GeO4 <precursors> Ga2O3 | GeO2 | Na2CO3 | ZnO <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 23920,
+    "text": "<target> Ba3ScIr2O9 <precursors> BaCO3 | Ir | Sc2O3 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 20276,
+    "text": "<target> Ba0.8Ca0.2Fe12O19 <precursors> BaCO3 | CaCO3 | Fe2O3 <type> solid-state <operations> calcin:900:24 <end>"
+  },
+  {
+    "id": 34671,
+    "text": "<target> Lu0.98Nd0.02TaO4 <precursors> Lu2O3 | Nd2O3 | Ta2O5 <type> solid-state <operations> calcin:1500:24 <end>"
+  },
+  {
+    "id": 23413,
+    "text": "<target> Na0.6Nd0.4Co2O4 <precursors> Co3O4 | Na2CO3 | Nd2(CO3)3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 24154,
+    "text": "<target> Eu0.4La2.54Ga5GeBi0.06O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 20682,
+    "text": "<target> Li0.18La0.607TiO3 <precursors> La2O3 | Li2CO3 | TiO2 <type> solid-state <operations> calcin:800:12 <end>"
+  },
+  {
+    "id": 18343,
+    "text": "<target> Ca0.75Eu0.2Zr0.05Mo0.95Si0.05O4 <precursors> CaCO3 | Eu2O3 | MoO3 | SiO2 | ZrO2 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 21978,
+    "text": "<target> Na1.96Zn0.88Ga0.12GeO4 <precursors> Ga2O3 | GeO2 | Na2CO3 | ZnO <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 30616,
+    "text": "<target> Sr0.3La0.7Mn0.95Fe0.05O3 <precursors> Fe2O3 | La2O3 | Mn2O3 | SrCO3 <type> solid-state <operations> calcin:900:20 <end>"
+  },
+  {
+    "id": 31231,
+    "text": "<target> Nd0.1Si3Bi3.9O12 <precursors> Bi2O3 | Nd2O3 | SiO2 <type> solid-state <operations> calcin:850:4 <end>"
+  },
+  {
+    "id": 32268,
+    "text": "<target> Ba0.5Sr0.5Ta1.6Nb0.4Bi2O9 <precursors> BaO | Bi2O3 | Nb2O5 | SrCO3 | Ta2O5 <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 9224,
+    "text": "<target> Sr0.2Mg0.2La0.8Fe0.2Ga0.6O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | MgO | SrCO3 <type> solid-state <operations> calcin:1200:20 <end>"
+  },
+  {
+    "id": 15451,
+    "text": "<target> CaMg2Lu2Ge1.8Si1.2O12 <precursors> CaO | GeO2 | Lu2O3 | MgO | SiO2 <type> solid-state <operations> calcin:1300:4 <end>"
+  },
+  {
+    "id": 17869,
+    "text": "<target> Ca0.2Mn0.3Fe2Zn0.5O4 <precursors> CaCO3 | Fe2O3 | MnCO3 | ZnO <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 8635,
+    "text": "<target> NaSr2.99Y0.4P3O12F <precursors> Na2CO3 | PH9(NO2)2 | SrCO3 | SrF2 | Y2O3 <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 8074,
+    "text": "<target> Na0.02Li0.08La0.9MnO3 <precursors> La2O3 | Li2CO3 | MnO2 | Na2CO3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 20353,
+    "text": "<target> Ba0.275Sr0.275Mg0.45Ti0.55O2.1 <precursors> BaCO3 | MgO | SrCO3 | TiO2 <type> solid-state <operations> calcin:1175:4 <end>"
+  },
+  {
+    "id": 20652,
+    "text": "<target> Ti2Nb10.2Cr0.2O29 <precursors> Cr2O3 | Nb2O5 | TiO2 <type> solid-state <operations> calcin:1200:48 <end>"
+  },
+  {
+    "id": 35023,
+    "text": "<target> Eu0.14Y1.86Bi0.02O3 <precursors> Bi2O3 | Eu2O3 | Y2O3 <type> solid-state <operations> calcin:1300:4 <end>"
+  },
+  {
+    "id": 9156,
+    "text": "<target> TiW0.5Ni0.5Pb2O6 <precursors> NiO | PbO | TiO5 | WO3 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 21984,
+    "text": "<target> Cs2TiNb6O18 <precursors> Cs2CO3 | Nb2O5 | TiO2 <type> solid-state <operations> calcin:1200:13 <end>"
+  },
+  {
+    "id": 17392,
+    "text": "<target> Pr0.1WPb0.9O4.05 <precursors> H2WO4 | PbO | Pr6O11 <type> solid-state <operations> calcin:700:10 <end>"
+  },
+  {
+    "id": 8608,
+    "text": "<target> Sr0.46Ca0.54Gd0.08Eu0.3WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 30538,
+    "text": "<target> Ba1.05Ce0.5Y0.1Zr0.4O3 <precursors> BaCO3 | CeO2 | Y2O3 | ZrO2 <type> solid-state <operations> calcin:1500:10 <end>"
+  },
+  {
+    "id": 15070,
+    "text": "<target> La0.02Zr0.2Ti0.8Pb0.97O3 <precursors> La2O3 | PbO | TiO2 | ZrO2 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 15954,
+    "text": "<target> Sr2TaInO6 <precursors> In2O3 | SrCO3 | Ta2O5 <type> solid-state <operations> calcin:1375:4 <end>"
+  },
+  {
+    "id": 34243,
+    "text": "<target> Mg0.8Rh0.2Ag0.8Cu0.2O2 <precursors> Ag2O | CuO | MgO | Rh2O3 <type> solid-state <operations> calcin:930:36 <end>"
+  },
+  {
+    "id": 20863,
+    "text": "<target> LiMo0.04Mn0.06Co0.1Ni0.8O2 <precursors> Co3O4 | LiHO | MnO2 | MoO3 | NiO <type> solid-state <operations> calcin:850:10 <end>"
+  },
+  {
+    "id": 8979,
+    "text": "<target> Ca1.88Eu0.12Ge7O16 <precursors> CaCO3 | Eu2O3 | GeO2 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 19971,
+    "text": "<target> Ba2Fe12Co1.2Cu0.8Zn2O22 <precursors> BaCO3 | Co2O3 | CuO | Fe2O3 | ZnO <type> solid-state <operations> calcin:1050:3 <end>"
+  },
+  {
+    "id": 11442,
+    "text": "<target> Ti5WBi6O22 <precursors> Bi2O3 | TiO2 | WO3 <type> solid-state <operations> calcin:400:null <end>"
+  },
+  {
+    "id": 16342,
+    "text": "<target> BaTa0.125Bi0.875O3 <precursors> BaCO3 | Bi2O3 | Ta2O5 <type> solid-state <operations> calcin:750:null <end>"
+  },
+  {
+    "id": 34687,
+    "text": "<target> K0.495Na0.495Sm0.01NbO3 <precursors> K2CO3 | Na2CO3 | Nb2O5 | Sm2O3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 16561,
+    "text": "<target> LiMn0.8Co0.4Ni0.4O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 31512,
+    "text": "<target> Pr2Fe0.1Ni0.7Cu0.2O4 <precursors> Cu(NO3)2 | Fe(NO3)3 | NiH6(CO)4 | Pr(NO3)3 <type> solid-state <operations> calcin:800:6 <end>"
+  },
+  {
+    "id": 23700,
+    "text": "<target> Ba0.98La0.02Ti0.98Ga0.02O3 <precursors> BaCO3 | Ga2O3 | La2O3 | TiO2 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 20251,
+    "text": "<target> La2ZrO5 <precursors> La2O3 | LaH21(C5O2)3 | ZrH36(C4O)4 <type> solid-state <operations> calcin:600:6 <end>"
+  },
+  {
+    "id": 24131,
+    "text": "<target> Pr0.1Si3Bi3.9O12 <precursors> Bi2O3 | Pr6O11 | SiO2 <type> solid-state <operations> calcin:850:4 <end>"
+  },
+  {
+    "id": 23681,
+    "text": "<target> BaYCuO <precursors> BaCO3 | CuO | Y2O3 <type> solid-state <operations> calcin:950:20 <end>"
+  },
+  {
+    "id": 20717,
+    "text": "<target> La10Fe0.2Si5.8O27 <precursors> Fe2O3 | La2O3 | SiO2 <type> solid-state <operations> calcin:1400:10 <end>"
+  },
+  {
+    "id": 21597,
+    "text": "<target> BaCe0.8Zr0.1Nb0.1O3 <precursors> Ba(NO3)2 | CeO2 | Nb2O5 | ZrO2 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 31600,
+    "text": "<target> MgSiO3 <precursors> Mg(NO3)2 | SiO2 <type> solid-state <operations> calcin:500:4 <end>"
+  },
+  {
+    "id": 12205,
+    "text": "<target> Li110P110O299.75 <precursors> Li2CO3 | PH9(NO2)2 <type> solid-state <operations> calcin:400:24 <end>"
+  },
+  {
+    "id": 9187,
+    "text": "<target> Sr0.6Gd0.4Mn0.6Co0.4O3 <precursors> Co3O4 | Gd2O3 | Mn2O3 | SrCO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 35760,
+    "text": "<target> LiSrPO4 <precursors> Li2CO3 | PH9(NO2)2 | SrCO3 <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 30862,
+    "text": "<target> Na3Ti2P2O8F3 <precursors> NaF | PH9(NO2)2 | Ti2O3 <type> solid-state <operations> calcin:600:2 <end>"
+  },
+  {
+    "id": 12111,
+    "text": "<target> Ba2.99Eu0.01Si6N2O12 <precursors> BaCO3 | Eu2O3 | Si3N4 | SiO2 <type> solid-state <operations> calcin:1500:3 <end>"
+  },
+  {
+    "id": 12820,
+    "text": "<target> CaZr0.9In0.1O3 <precursors> CaCO3 | In2O3 | ZrO2 <type> solid-state <operations> calcin:1300:8 <end>"
+  },
+  {
+    "id": 14520,
+    "text": "<target> Sr0.6Y1.2Si6O18 <precursors> SiO2 | SrCO3 | Y2O3 <type> solid-state <operations> calcin:1300:8 <end>"
+  },
+  {
+    "id": 11313,
+    "text": "<target> CaUO4 <precursors> CaCO3 | U3O8 <type> solid-state <operations> calcin:900:60 <end>"
+  },
+  {
+    "id": 35248,
+    "text": "<target> Ge3Bi2O9 <precursors> Bi2O3 | GeO2 <type> solid-state <operations> calcin:700:5 <end>"
+  },
+  {
+    "id": 13979,
+    "text": "<target> Sr0.15V0.03Fe0.97Bi0.85O3 <precursors> Bi2O3 | Fe2O3 | SrCO3 | V2O5 <type> solid-state <operations> calcin:680:2 <end>"
+  },
+  {
+    "id": 11346,
+    "text": "<target> LiMn0.8Co0.6Ni0.8O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 17366,
+    "text": "<target> Na0.1Ba0.9Nb0.512Fe0.512O3 <precursors> BaCO3 | Na2CO3 | NbFeO4 <type> solid-state <operations> calcin:1100:6 <end>"
+  },
+  {
+    "id": 17320,
+    "text": "<target> Sr4.995Eu0.005P3O12Cl <precursors> Eu2O3 | H4NCl | PH6NO4 | SrCO3 <type> solid-state <operations> calcin:400:1 <end>"
+  },
+  {
+    "id": 12707,
+    "text": "<target> Na3Ca0.1Zr1.9Si2PO11.9 <precursors> CaO | Na3PO4 | SiO2 | ZrO2 <type> solid-state <operations> calcin:1100:6 <end>"
+  },
+  {
+    "id": 22064,
+    "text": "<target> Mg0.8Mn1.25Co0.2Ni0.75O4 <precursors> Co2O3 | MgO | Mn2O3 | Ni2O3 <type> solid-state <operations> calcin:750:2 <end>"
+  },
+  {
+    "id": 22654,
+    "text": "<target> La10In0.1Si5.9O27 <precursors> In2O3 | La2O3 | SiO2 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 10353,
+    "text": "<target> BaMg0.3Fe10.8Zn0.3Sn0.6O19 <precursors> BaCO3 | Fe2O3 | MgO | SnO2 | ZnO <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 22080,
+    "text": "<target> Mg0.1Sm0.1Ce0.8O2 <precursors> CeO2 | MgO | Sm2O3 <type> solid-state <operations> calcin:1200:2 <end>"
+  },
+  {
+    "id": 9216,
+    "text": "<target> Ca0.8Y2.2Zr0.4V0.2Fe4.4O12 <precursors> CaCO3 | Fe2O3 | V2O5 | Y2O3 | ZrO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 11961,
+    "text": "<target> La0.6Mn1.6Bi0.4O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 16842,
+    "text": "<target> Sr0.25Pr0.75MnO3 <precursors> MnO2 | Pr6O11 | SrCO3 <type> solid-state <operations> calcin:950:6 <end>"
+  },
+  {
+    "id": 34539,
+    "text": "<target> Ba4Nd2Zr4Nb6O30 <precursors> BaCO3 | Nb2O5 | Nd2O3 | ZrO2 <type> solid-state <operations> calcin:1375:3 <end>"
+  },
+  {
+    "id": 17024,
+    "text": "<target> Sr0.6Y0.4CoO3 <precursors> Co3O4 | SrCO3 | Y2O3 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 16167,
+    "text": "<target> Ba3CeTi5Nb5Bi2O30 <precursors> BaCO3 | Bi2O3 | CeO2 | Nb2O5 | TiO2 <type> solid-state <operations> calcin:1200:3 <end>"
+  },
+  {
+    "id": 32358,
+    "text": "<target> LaMn1.2O3 <precursors> La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 9276,
+    "text": "<target> Ce0.925Mn0.075P2O7 <precursors> CeO2 | MnO | PH3O4 <type> solid-state <operations> calcin:300:8 <end>"
+  },
+  {
+    "id": 22466,
+    "text": "<target> Sr0.98B6Bi0.02O10 <precursors> B(HO)3 | Bi2O3 | SrCO3 <type> solid-state <operations> calcin:500:5 <end>"
+  },
+  {
+    "id": 18798,
+    "text": "<target> Li3.933Ti4.867Al0.2O12 <precursors> Al2O3 | Li2CO3 | TiO2 <type> solid-state <operations> calcin:950:36 <end>"
+  },
+  {
+    "id": 30461,
+    "text": "<target> Ba0.5Sr0.5Nb0.1Fe0.18Co0.72O3 <precursors> BaCO3 | Co3O4 | Fe2O3 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 19840,
+    "text": "<target> La0.2Mn1.4Bi0.2O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 34537,
+    "text": "<target> Sr0.4Pr0.42La0.18MnO3 <precursors> La2O3 | MnO2 | Pr2O3 | SrCO3 <type> solid-state <operations> calcin:900:72 <end>"
+  },
+  {
+    "id": 10099,
+    "text": "<target> Ba2Ca0.01Er0.98Pr0.01Cu3O7 <precursors> BaCO3 | CaCO3 | CuO | Er2O3 | Pr6O11 <type> solid-state <operations> calcin:930:24 <end>"
+  },
+  {
+    "id": 19881,
+    "text": "<target> K1.88Ga1.88Sn6.12O16 <precursors> Ga2O3 | K2CO3 | SnO2 <type> solid-state <operations> calcin:950:1 <end>"
+  },
+  {
+    "id": 9553,
+    "text": "<target> Sr0.5Sm0.5Fe0.9Co0.1O3 <precursors> Co3O4 | Fe2O3 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 17669,
+    "text": "<target> Sr4Mn2ZnO9 <precursors> Mn2O3 | SrCO3 | ZnO <type> solid-state <operations> calcin:1000:48 <end>"
+  },
+  {
+    "id": 20606,
+    "text": "<target> Li6.5La3Zr0.5Ta0.5O12 <precursors> La(HO)3 | Li2CO3 | Ta2O5 | ZrO2 <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 31318,
+    "text": "<target> BaPrFeCuO5 <precursors> BaCO3 | CuO | Fe2O3 | Pr6O11 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 12061,
+    "text": "<target> Ba0.3Sr0.7TiO3 <precursors> BaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1200:3 <end>"
+  },
+  {
+    "id": 16608,
+    "text": "<target> Fe2.5Zn0.5O4 <precursors> Fe3O4 | ZnO <type> solid-state <operations> calcin:750:5 <end>"
+  },
+  {
+    "id": 7560,
+    "text": "<target> Sr2MgWO6 <precursors> MgO | SrCO3 | W <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 18934,
+    "text": "<target> Sr0.95Eu0.05ZnP2O7 <precursors> Eu2O3 | PH9(NO2)2 | SrCO3 | ZnO <type> solid-state <operations> calcin:900:24 <end>"
+  },
+  {
+    "id": 10383,
+    "text": "<target> Ba0.95Ca0.05Ti0.92Sn0.08O3 <precursors> BaCO3 | CaCO3 | SnO2 | TiO2 <type> solid-state <operations> calcin:1300:3 <end>"
+  },
+  {
+    "id": 15531,
+    "text": "<target> Sr0.5La0.5Ti0.2Fe0.8O3 <precursors> Fe2O3 | La(HO)3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1250:4 <end>"
+  },
+  {
+    "id": 19301,
+    "text": "<target> Ba0.3Sr0.7Zr0.095Ti0.855Mn0.05O3 <precursors> BaCO3 | MnO2 | SrCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1300:4 <end>"
+  },
+  {
+    "id": 18915,
+    "text": "<target> Ca0.4Mg0.4La0.6Ti3Al7.6O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 | TiO2 <type> solid-state <operations> calcin:1500:10 <end>"
+  },
+  {
+    "id": 23967,
+    "text": "<target> LiMnCo0.2Ni0.4O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 19672,
+    "text": "<target> Fe2.02Ni0.29Cu0.08Zn0.62O4.02 <precursors> CuO | Fe2O3 | NiO | ZnO <type> solid-state <operations> calcin:980:2 <end>"
+  },
+  {
+    "id": 34696,
+    "text": "<target> Sr0.4La0.6Fe0.7Co0.2Cu0.1O3 <precursors> Co3O4 | CuO | Fe2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:950:4 <end>"
+  },
+  {
+    "id": 16254,
+    "text": "<target> Ca3Mo0.4Co3.6O9 <precursors> CaCO3 | CoO | MoO <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 9252,
+    "text": "<target> Sr0.5Sm0.5CoO3 <precursors> Co(NO3)3 | Sm2O3 | Sr(NO3)2 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 34639,
+    "text": "<target> Ba0.25Eu0.75TiO3 <precursors> BaCO3 | Eu2O3 | Ti2O3 <type> solid-state <operations> calcin:1150:24 <end>"
+  },
+  {
+    "id": 7509,
+    "text": "<target> Sr2Nb0.8Mo0.2FeO6 <precursors> Fe2O3 | MoO3 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:1200:5 <end>"
+  },
+  {
+    "id": 19854,
+    "text": "<target> Er1.4Dy0.6Mo4O15 <precursors> Dy2O3 | Er2O3 | MoO3 <type> solid-state <operations> calcin:600:24 <end>"
+  },
+  {
+    "id": 8216,
+    "text": "<target> Na0.752Ba0.06TiBi0.376O3 <precursors> BaCO3 | Bi2O3 | Na2CO3 | TiO2 <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 18700,
+    "text": "<target> LiMn0.333Co0.25Ni0.333Al0.083O2 <precursors> Al(NO3)3 | CoH3(CO)2 | LiH3(CO)2 | MnH3(CO)2 | NiH3(CO)2 <type> solid-state <operations> calcin:900:20 <end>"
+  },
+  {
+    "id": 9095,
+    "text": "<target> Ba3Nb1.992Mo0.008ZnO9.004 <precursors> BaCO3 | MoO3 | Nb2O5 | ZnO <type> solid-state <operations> calcin:1200:8 <end>"
+  },
+  {
+    "id": 17459,
+    "text": "<target> BaFe12O19 <precursors> BaH6(CO)4 | Fe2O3 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 23530,
+    "text": "<target> BaSm0.3Ti4Bi4O15 <precursors> BaCO3 | Bi2O3 | Sm2O3 | TiO2 <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 21782,
+    "text": "<target> Ca0.8Gd0.2CoO3 <precursors> CaCO3 | Co3O4 | Gd2O3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 32338,
+    "text": "<target> Sr0.5Sm0.5Fe0.7Co0.3O3 <precursors> Co3O4 | Fe2O3 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 22718,
+    "text": "<target> SrFeGa0.25O3 <precursors> Fe2O3 | Ga2O3 | SrCO3 <type> solid-state <operations> calcin:1250:2 <end>"
+  },
+  {
+    "id": 18222,
+    "text": "<target> Sm0.06Zn0.94O <precursors> Sm2O3 | ZnO <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 10799,
+    "text": "<target> SrFeCo0.5O <precursors> CoO | Fe2O3 | SrCO3 <type> solid-state <operations> calcin:1100:null <end>"
+  },
+  {
+    "id": 12163,
+    "text": "<target> CaEu0.2Ti7Bi7.8O27 <precursors> Bi2O3 | CaCO3 | Eu2O3 | TiO2 <type> solid-state <operations> calcin:850:3 <end>"
+  },
+  {
+    "id": 19708,
+    "text": "<target> MgTa2O6 <precursors> MgO | Ta2O5 <type> solid-state <operations> calcin:1250:2 <end>"
+  },
+  {
+    "id": 21678,
+    "text": "<target> La0.4Mn1.8BiO3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 7160,
+    "text": "<target> Sr0.7La0.3Zr0.5Fe12Ni0.5O19 <precursors> Fe2O3 | La2O3 | NiO | SrCO3 | ZrO2 <type> solid-state <operations> calcin:1260:2 <end>"
+  },
+  {
+    "id": 10533,
+    "text": "<target> Sr0.99Eu0.071La0.939Zn0.99O3.495 <precursors> Eu2O3 | La2O3 | SrCO3 | ZnO <type> solid-state <operations> calcin:1250:24 <end>"
+  },
+  {
+    "id": 16704,
+    "text": "<target> Na0.16Sr0.04Co2O4 <precursors> Co3O4 | Na2CO3 | SrCO3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 15529,
+    "text": "<target> Sr0.9Ti0.65Nb0.2Ga0.15O3 <precursors> Ga2O3 | Nb2O5 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1200:5 <end>"
+  },
+  {
+    "id": 14508,
+    "text": "<target> CaMoO4 <precursors> CaO | MoO3 <type> solid-state <operations> calcin:800:6 <end>"
+  },
+  {
+    "id": 11043,
+    "text": "<target> LiMn2O4 <precursors> LiHO | MnO <type> solid-state <operations> calcin:850:null <end>"
+  },
+  {
+    "id": 13222,
+    "text": "<target> LiMn0.333Fe0.3PO4 <precursors> Fe(CO2)2 | LiH3(CO)2 | MnH6(CO)4 | PH6NO4 <type> solid-state <operations> calcin:600:6 <end>"
+  },
+  {
+    "id": 15917,
+    "text": "<target> Ba0.99Ca2Eu0.01Si3O9 <precursors> BaCO3 | CaCO3 | Eu2O3 | SiO2 <type> solid-state <operations> calcin:1200:12 <end>"
+  },
+  {
+    "id": 13027,
+    "text": "<target> Ba2Dy0.95Pr0.05Ni0.06Cu2.94O7 <precursors> BaCO3 | CuO | Dy2O3 | NiO | Pr6O11 <type> solid-state <operations> calcin:930:12 <end>"
+  },
+  {
+    "id": 7158,
+    "text": "<target> Li7SiPO8 <precursors> Li2CO3 | PH6NO4 | SiO2 <type> solid-state <operations> calcin:700:12 <end>"
+  },
+  {
+    "id": 8555,
+    "text": "<target> Nd0.08Ti0.93Mn0.02Fe0.05PbO3 <precursors> Fe2O3 | MnO2 | Nd2O3 | PbO | TiO2 <type> solid-state <operations> calcin:1050:1 <end>"
+  },
+  {
+    "id": 30776,
+    "text": "<target> Ca0.9Y0.1Mn0.75Fe0.25O3 <precursors> CaCO3 | Fe2O3 | MnO2 | Y2O3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 18649,
+    "text": "<target> Ba0.838Ca0.162Zr0.092Ti0.902Mn0.006O3 <precursors> BaCO3 | CaCO3 | MnO | TiO2 | ZrO2 <type> solid-state <operations> calcin:1200:2 <end>"
+  },
+  {
+    "id": 13520,
+    "text": "<target> Ca0.05Mn0.05Fe0.95Bi0.95O3 <precursors> Bi2O3 | CaCO3 | Fe2O3 | MnO2 <type> solid-state <operations> calcin:700:null <end>"
+  },
+  {
+    "id": 8302,
+    "text": "<target> BaLu1.94Ce0.06Si3NO10 <precursors> BaCO3 | CeO2 | Lu2O3 | Si3N4 | SiO2 <type> solid-state <operations> calcin:1375:5 <end>"
+  },
+  {
+    "id": 16118,
+    "text": "<target> Gd0.99Eu0.01Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | Eu2O3 | Gd2O3 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 22559,
+    "text": "<target> Yb2Ti1.95Fe0.05O6.975 <precursors> Fe2O3 | TiO2 | Yb2O3 <type> solid-state <operations> calcin:1000:5 <end>"
+  },
+  {
+    "id": 21371,
+    "text": "<target> Eu0.2La2.77Ga5GeBi0.03O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 30588,
+    "text": "<target> Zr0.5Ti0.5PbO3 <precursors> PbCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:1 <end>"
+  },
+  {
+    "id": 15318,
+    "text": "<target> Sr0.196La0.784Cr0.05Mn0.95O3 <precursors> Cr2O3 | La2O3 | Mn2O3 | SrCO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 10263,
+    "text": "<target> Ba0.95Ca0.05Zr0.12Ti0.88O3 <precursors> BaCO3 | CaCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 35061,
+    "text": "<target> Sr0.785Y0.215CoO3 <precursors> Co3O4 | SrCO3 | Y2O3 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 17183,
+    "text": "<target> Sr0.5Sm0.5Fe0.8Co0.2O3 <precursors> Co3O4 | Fe2O3 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 10344,
+    "text": "<target> Li1.02Y0.02Mn1.98O4 <precursors> Li2CO3 | MnO2 | Y2O3 <type> solid-state <operations> calcin:800:8 <end>"
+  },
+  {
+    "id": 22132,
+    "text": "<target> SmCrO3 <precursors> Cr2O3 | Sm2O3 <type> solid-state <operations> calcin:1200:12 <end>"
+  },
+  {
+    "id": 13360,
+    "text": "<target> CaRuO3 <precursors> CaCO3 | Ru <type> solid-state <operations> calcin:700:20 <end>"
+  },
+  {
+    "id": 15025,
+    "text": "<target> Li1.05FePO4 <precursors> Fe(CO2)2 | Li2CO3 | PH9(NO2)2 <type> solid-state <operations> calcin:660:2 <end>"
+  },
+  {
+    "id": 19196,
+    "text": "<target> Nb1.5Zn0.92Bi1.5O6.92 <precursors> Bi2O3 | Nb2O5 | ZnO <type> solid-state <operations> calcin:800:4 <end>"
+  },
+  {
+    "id": 34180,
+    "text": "<target> NaGdTiO4 <precursors> Gd2O3 | Na2CO3 | TiO2 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 32337,
+    "text": "<target> Sr0.6Sm0.4Fe0.2Co0.8O3 <precursors> Co3O4 | Fe2O3 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 21338,
+    "text": "<target> Sr0.5Sm0.5CoO3 <precursors> Co3O4 | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 19509,
+    "text": "<target> Ba3NbWO8.5 <precursors> BaCO3 | Nb2O5 | WO3 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 20064,
+    "text": "<target> Ba0.29Ti0.29Fe0.71Bi0.71O3 <precursors> BaCO3 | Bi2O3 | Fe2O3 | TiO2 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 14998,
+    "text": "<target> Ba0.85Gd0.15Fe10.5O16.75 <precursors> BaCO3 | Fe2O3 | Gd2O3 <type> solid-state <operations> calcin:900:1 <end>"
+  },
+  {
+    "id": 9364,
+    "text": "<target> Pd3Pb <precursors> Pb | Pd <type> solid-state <operations> calcin:575:48 <end>"
+  },
+  {
+    "id": 8426,
+    "text": "<target> Ba0.9Sr0.1Fe0.1Co0.9O3 <precursors> BaCO3 | Co3O4 | Fe2O3 | SrCO3 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 31311,
+    "text": "<target> Ba0.6Sr0.4Nb1.92Mn0.08O6 <precursors> BaCO3 | MnO2 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:1200:2 <end>"
+  },
+  {
+    "id": 35480,
+    "text": "<target> La2Mo1.6S0.4O9 <precursors> La2(SO4)3 | La2O3 | MoO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 11579,
+    "text": "<target> Na0.667Ti0.667Fe0.25Ni0.083O2 <precursors> Fe2O3 | Na2CO3 | NiO | TiO2 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 8498,
+    "text": "<target> Na0.66Mn0.67Ni0.19Zn0.14O2 <precursors> MnO2 | Na2CO3 | NiO | ZnO <type> solid-state <operations> calcin:900:15 <end>"
+  },
+  {
+    "id": 9464,
+    "text": "<target> Li7Mg0.05La3Zr1.975O12 <precursors> La2O3 | LiHO | MgO | ZrO2 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 30689,
+    "text": "<target> Ca3Co2O6 <precursors> CaO | Co3O4 <type> solid-state <operations> calcin:800:24 <end>"
+  },
+  {
+    "id": 23803,
+    "text": "<target> Mg0.15Nb2Zn2.85O8 <precursors> MgO | Nb2O5 | ZnO <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 33962,
+    "text": "<target> Ba8Ta6ZnO24 <precursors> BaCO3 | Ta2O5 | ZnO <type> solid-state <operations> calcin:1000:16 <end>"
+  },
+  {
+    "id": 16202,
+    "text": "<target> BaDy0.1Zr0.9O3 <precursors> BaCO3 | Dy2O3 | ZrO2 <type> solid-state <operations> calcin:1250:10 <end>"
+  },
+  {
+    "id": 17905,
+    "text": "<target> Ba0.985Sr0.015Zr0.02Ti0.98O3 <precursors> BaCO3 | SrCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 11641,
+    "text": "<target> Ba0.9CeO3 <precursors> BaH6(CO)4 | CeO2 <type> solid-state <operations> calcin:1250:10 <end>"
+  },
+  {
+    "id": 17070,
+    "text": "<target> CaW3.76Mo0.24O4 <precursors> CaCO3 | MoO3 | WO3 <type> solid-state <operations> calcin:700:2 <end>"
+  },
+  {
+    "id": 32185,
+    "text": "<target> LiFePO4 <precursors> FePO4 | Li2CO3 <type> solid-state <operations> calcin:700:8 <end>"
+  },
+  {
+    "id": 19373,
+    "text": "<target> SrNd0.7La0.3AlO4 <precursors> Al2O3 | La2O3 | Nd2O3 | SrCO3 <type> solid-state <operations> calcin:1300:3 <end>"
+  },
+  {
+    "id": 18092,
+    "text": "<target> Ba2Fe12Co0.4Cu1.2Zn1.2O22 <precursors> BaCO3 | Co2O3 | CuO | Fe2O3 | ZnO <type> solid-state <operations> calcin:1050:null <end>"
+  },
+  {
+    "id": 13344,
+    "text": "<target> LiSr0.97Eu0.03PO4 <precursors> Eu2O3 | Li2CO3 | PH6NO4 | SrCO3 <type> solid-state <operations> calcin:1290:3 <end>"
+  },
+  {
+    "id": 22643,
+    "text": "<target> Zr0.04Fe0.96BiO3 <precursors> Bi2O3 | Fe2O3 | ZrO2 <type> solid-state <operations> calcin:600:2 <end>"
+  },
+  {
+    "id": 9658,
+    "text": "<target> Sr0.014Ca0.686Nd0.3Ti0.7Al0.3O3 <precursors> Al2O3 | CaCO3 | Nd2O3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1220:3 <end>"
+  },
+  {
+    "id": 7871,
+    "text": "<target> Ca0.2Mg0.4La0.8Ti3Al7.6O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 | TiO2 <type> solid-state <operations> calcin:1500:10 <end>"
+  },
+  {
+    "id": 31746,
+    "text": "<target> LiCoPO4 <precursors> Co3O4 | LiHO | PH6NO4 <type> solid-state <operations> calcin:800:10 <end>"
+  },
+  {
+    "id": 11184,
+    "text": "<target> Ba2Fe11Co0.6Cu0.8Zn0.6O22 <precursors> BaCO3 | Co2O3 | CuO | Fe2O3 | ZnO <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 9024,
+    "text": "<target> Ba2TiO4.02 <precursors> BaCO3 | TiO2 <type> solid-state <operations> calcin:1100:2 <end>"
+  },
+  {
+    "id": 18808,
+    "text": "<target> K0.376Na0.564Li0.06Nb0.94Sb0.06O3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 | Sb2O3 <type> solid-state <operations> calcin:1300:4 <end>"
+  },
+  {
+    "id": 23767,
+    "text": "<target> W0.5Cd0.1PbO3 <precursors> CdO | PbO | WO3 <type> solid-state <operations> calcin:800:16 <end>"
+  },
+  {
+    "id": 11217,
+    "text": "<target> La0.6Mn1.8Bi0.8O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 12325,
+    "text": "<target> Ca0.4La1.6NiO4 <precursors> CaCO3 | La2O3 | NiO <type> solid-state <operations> calcin:1050:2 <end>"
+  },
+  {
+    "id": 7119,
+    "text": "<target> Li0.2Ca0.9Ti4Cu3O12 <precursors> CaCO3 | CuO | Li2CO3 | TiO2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 17364,
+    "text": "<target> Li0.33La0.55TiO3F0.03 <precursors> La2O3 | Li2CO3 | LiF | TiO2 <type> solid-state <operations> calcin:800:12 <end>"
+  },
+  {
+    "id": 17033,
+    "text": "<target> Cs1.33Ba0.667Ti5.336Ga2.664O16 <precursors> BaCO3 | Cs2CO3 | Ga2O3 | TiO2 <type> solid-state <operations> calcin:1150:30 <end>"
+  },
+  {
+    "id": 16137,
+    "text": "<target> Ca0.2La0.7MnAg0.1O3 <precursors> AgNO3 | CaCO3 | La2O3 | MnCO3 <type> solid-state <operations> calcin:600:null <end>"
+  },
+  {
+    "id": 15027,
+    "text": "<target> BaCuB2O5 <precursors> B(HO)3 | Ba(HO)2 | CuO <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 12298,
+    "text": "<target> Eu1.1La1.84Ga5GeBi0.06O14 <precursors> Bi2O3 | Eu2O3 | Ga2O3 | GeO2 | La2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 35447,
+    "text": "<target> Sc0.8Zr0.2MnO3 <precursors> Mn2O3 | Sc2O3 | ZrO2 <type> solid-state <operations> calcin:400:48 <end>"
+  },
+  {
+    "id": 14858,
+    "text": "<target> Ba4P3O12Cl <precursors> BaCO3 | BaCl2 | PH9(NO2)2 <type> solid-state <operations> calcin:1100:null <end>"
+  },
+  {
+    "id": 35764,
+    "text": "<target> BaYCo4O7 <precursors> BaCO3 | Co | Y2O3 <type> solid-state <operations> calcin:900:20 <end>"
+  },
+  {
+    "id": 7724,
+    "text": "<target> Ba0.98Er0.2Ce0.8O3 <precursors> BaH6(CO)4 | CeO2 | Er2O3 <type> solid-state <operations> calcin:1250:10 <end>"
+  },
+  {
+    "id": 23471,
+    "text": "<target> Nd0.03Y2.97Al5O12 <precursors> Al2O3 | Nd2O3 | Y2O3 <type> solid-state <operations> calcin:1200:2 <end>"
+  },
+  {
+    "id": 31175,
+    "text": "<target> Ba3Cu5O <precursors> BaCO3 | CuO <type> solid-state <operations> calcin:980:50 <end>"
+  },
+  {
+    "id": 31435,
+    "text": "<target> K0.455Na0.545NbO3 <precursors> K2CO3 | Na2CO3 | Nb2O5 <type> solid-state <operations> calcin:850:6 <end>"
+  },
+  {
+    "id": 23595,
+    "text": "<target> La0.8Mn1.4Bi0.4O3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 19667,
+    "text": "<target> Sr0.96Ca0.04TiO3 <precursors> CaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1350:10 <end>"
+  },
+  {
+    "id": 13680,
+    "text": "<target> Ca2Gd7.6Ce0.4Si6O26 <precursors> CaCO3 | CeO2 | Gd2O3 | SiO2 <type> solid-state <operations> calcin:1400:6 <end>"
+  },
+  {
+    "id": 23990,
+    "text": "<target> SrMn0.4Co0.6O3 <precursors> Co3O4 | Mn2O3 | SrCO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 35194,
+    "text": "<target> LaFe0.6Co0.4O3 <precursors> Co3O4 | Fe2O3 | La2O3 <type> solid-state <operations> calcin:600:24 <end>"
+  },
+  {
+    "id": 10374,
+    "text": "<target> La0.067WPb0.9O4 <precursors> H2WO4 | La2O3 | PbO <type> solid-state <operations> calcin:700:10 <end>"
+  },
+  {
+    "id": 17835,
+    "text": "<target> Ba2Fe12Co2Cu0.4Zn1.2O22 <precursors> BaCO3 | Co2O3 | CuO | Fe2O3 | ZnO <type> solid-state <operations> calcin:1050:null <end>"
+  },
+  {
+    "id": 23456,
+    "text": "<target> Mn0.05Fe1.95Ni0.44Zn0.56O4 <precursors> Fe2O3 | MnCO3 | NiO | ZnO <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 17339,
+    "text": "<target> Ba0.95Sr0.05Zr0.1Ti0.9O3 <precursors> BaCO3 | SrCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:6 <end>"
+  },
+  {
+    "id": 10172,
+    "text": "<target> Ba0.5Sr0.5Nd2ZnO5 <precursors> BaCO3 | Nd2O3 | SrCO3 | ZnO <type> solid-state <operations> calcin:950:20 <end>"
+  },
+  {
+    "id": 13627,
+    "text": "<target> LiMnO2 <precursors> Li2CO3 | MnCO3 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 21244,
+    "text": "<target> Li5La3Ta2O12 <precursors> La2O3 | Li2CO3 | Ta2O5 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 11554,
+    "text": "<target> Nb0.9BiSb0.1O4 <precursors> Bi2O3 | Nb2O5 | Sb2O5 <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 13272,
+    "text": "<target> Li0.09Ca0.27Nd0.09TiZn0.55O3 <precursors> CaCO3 | Li2CO3 | Nd2O3 | TiO2 | ZnO <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 21985,
+    "text": "<target> Yb0.6Co2O4 <precursors> Co3O4 | Yb2(CO3)3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 24090,
+    "text": "<target> Ca1.7La0.3Ti4Cu2O12 <precursors> CaCO3 | CuO | La2O3 | TiO2 <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 35356,
+    "text": "<target> SrHo0.025Ta2Bi1.975O9 <precursors> Bi2O3 | Ho2O3 | SrCO3 | Ta2O5 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 17385,
+    "text": "<target> BaSc0.6Fe11.4O19 <precursors> BaCO3 | Fe2O3 | Sc2O3 <type> solid-state <operations> calcin:1250:15 <end>"
+  },
+  {
+    "id": 16232,
+    "text": "<target> Sr0.3La0.7Fe0.2Ga0.8O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1000:6 <end>"
+  },
+  {
+    "id": 34683,
+    "text": "<target> Li0.333CaNb0.667O3 <precursors> CaCO3 | Li2CO3 | Nb2O5 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 35888,
+    "text": "<target> CsPr2Ti2NbO10 <precursors> Cs2CO3 | Nb2O5 | Pr6O11 | TiO2 <type> solid-state <operations> calcin:1150:24 <end>"
+  },
+  {
+    "id": 8472,
+    "text": "<target> Mn0.51Fe2.08Zn0.41O4 <precursors> Fe2O3 | MnCO3 | ZnO <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 19478,
+    "text": "<target> TiWBi4O11 <precursors> Bi2O3 | TiO2 | WO3 <type> solid-state <operations> calcin:750:10 <end>"
+  },
+  {
+    "id": 17449,
+    "text": "<target> Lu2.7Gd0.3Al5O12 <precursors> Al2O3 | Gd2O3 | Lu2O3 <type> solid-state <operations> calcin:600:4 <end>"
+  },
+  {
+    "id": 34054,
+    "text": "<target> CaTi3.98Cu3B0.02O12 <precursors> B2O3 | CaCO3 | CuO | TiO2 <type> solid-state <operations> calcin:870:10 <end>"
+  },
+  {
+    "id": 10591,
+    "text": "<target> Li2CaSiO4 <precursors> CaCO3 | Li2CO3 | SiO2 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 16745,
+    "text": "<target> Li3TaO4 <precursors> Li2CO3 | Ta2O5 <type> solid-state <operations> calcin:1000:20 <end>"
+  },
+  {
+    "id": 23615,
+    "text": "<target> Sr0.92Pr0.08FeO3 <precursors> Fe2O3 | Pr6O11 | SrCO3 <type> solid-state <operations> calcin:1300:6 <end>"
+  },
+  {
+    "id": 23612,
+    "text": "<target> Sr0.2Mg0.115La0.8Co0.085Ga0.8O3 <precursors> CoO | Ga2O3 | La2O3 | MgO | SrCO3 <type> solid-state <operations> calcin:1000:6 <end>"
+  },
+  {
+    "id": 30379,
+    "text": "<target> LiMn0.8Co0.8Ni0.6O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 8738,
+    "text": "<target> Mg0.9Tm0.05Mn0.1Fe1.75O4 <precursors> Fe(NO3)3 | Mg(NO3)2 | Mn(NO3)2 | Tm(NO3)2 <type> solid-state <operations> calcin:500:5 <end>"
+  },
+  {
+    "id": 23458,
+    "text": "<target> Nd0.2Ce0.8O1.9 <precursors> Ce(NO3)3 | Nd(NO3)3 <type> solid-state <operations> calcin:400:2 <end>"
+  },
+  {
+    "id": 10826,
+    "text": "<target> SrTi3.9W0.1Bi4O15 <precursors> Bi2O3 | SrCO3 | TiO2 | WO3 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 17985,
+    "text": "<target> Na0.16Sr0.84RuO3 <precursors> Na2CO3 | RuO2 | SrCO3 <type> solid-state <operations> calcin:600:24 <end>"
+  },
+  {
+    "id": 9795,
+    "text": "<target> La0.683Ti0.95Al0.05O3 <precursors> Al2O3 | La2O3 | TiO2 <type> solid-state <operations> calcin:1400:8 <end>"
+  },
+  {
+    "id": 19741,
+    "text": "<target> Sr0.2La0.8Fe0.8Ga0.2O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 35034,
+    "text": "<target> Sr0.85La0.1Y0.05TiO3 <precursors> La2O3 | SrCO3 | TiO2 | Y2O3 <type> solid-state <operations> calcin:1350:6 <end>"
+  },
+  {
+    "id": 9476,
+    "text": "<target> LiTi0.5Nb0.6O3 <precursors> Li2CO3 | Nb2O5 | TiO2 <type> solid-state <operations> calcin:1150:10 <end>"
+  },
+  {
+    "id": 34232,
+    "text": "<target> Ce0.07Zr0.9Ti0.03PbO3 <precursors> CeO2 | PbO | TiO2 | ZrO2 <type> solid-state <operations> calcin:880:2 <end>"
+  },
+  {
+    "id": 8945,
+    "text": "<target> Sr0.8Ca0.2MoO4 <precursors> CaCO3 | MoO3 | SrCO3 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 21016,
+    "text": "<target> Sr1.91Ca2.03Cu3.06Pb0.34Bi1.84O10 <precursors> Bi2O3 | CaCO3 | CuO | PbO | SrCO3 <type> solid-state <operations> calcin:750:10 <end>"
+  },
+  {
+    "id": 11484,
+    "text": "<target> Sr0.85Y0.2Ti0.9O3 <precursors> SrCO3 | TiO2 | Y2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 18043,
+    "text": "<target> La10Al0.5Si5.5O27 <precursors> Al(NO3)3 | La2O3 | SiO2 <type> solid-state <operations> calcin:750:2 <end>"
+  },
+  {
+    "id": 14496,
+    "text": "<target> Ti0.98Nb0.01Al0.01O2 <precursors> Al2O3 | Nb2O5 | TiO2 <type> solid-state <operations> calcin:1000:1 <end>"
+  },
+  {
+    "id": 31953,
+    "text": "<target> Nd0.9VBi0.1O4 <precursors> Bi2O3 | Nd2O3 | V2O5 <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 19592,
+    "text": "<target> Ba0.23Ca0.1La0.67MnO3 <precursors> BaCO3 | CaCO3 | La2O3 | MnO2 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 16233,
+    "text": "<target> La0.6Mn1.6BiO3 <precursors> Bi2O3 | La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 9747,
+    "text": "<target> CaCeNbMn0.9Sn0.7O7 <precursors> CaCO3 | CeO2 | MnO2 | Nb2O5 | SnO2 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 19259,
+    "text": "<target> SrAl2O4 <precursors> Al2O3 | SrCO3 <type> solid-state <operations> calcin:1300:null <end>"
+  },
+  {
+    "id": 18738,
+    "text": "<target> BaCa0.12Y0.88FeCuO5 <precursors> BaCO3 | CaCO3 | CuO | Fe2O3 | Y2O3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 20407,
+    "text": "<target> Ca0.997Pr0.002TiO3 <precursors> CaCO3 | TiO2 <type> solid-state <operations> calcin:1200:2 <end>"
+  },
+  {
+    "id": 17010,
+    "text": "<target> Zn1.95P2O7 <precursors> PH9(NO2)2 | ZnO <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 19186,
+    "text": "<target> Tb0.05Gd0.945Ce0.005Al3B4O12 <precursors> Al(NO3)3 | B(HO)3 | CeO2 | Gd2O3 | Tb4O7 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 13766,
+    "text": "<target> Ca1.803Tb0.197SnO4 <precursors> CaCO3 | SnO2 | Tb4O7 <type> solid-state <operations> calcin:1400:4 <end>"
+  },
+  {
+    "id": 20343,
+    "text": "<target> Ba0.2Mn4Bi1.8O10 <precursors> BaCO3 | Bi2O3 | MnO2 <type> solid-state <operations> calcin:700:3 <end>"
+  },
+  {
+    "id": 19693,
+    "text": "<target> Sr0.46Ca0.54Gd0.08Eu0.08WO4 <precursors> CaO | Eu2O3 | Gd2O3 | SrCO3 | WO3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 13341,
+    "text": "<target> La0.1Ti0.9Mn0.1Pb0.9O3 <precursors> La2O3 | MnO2 | PbO | TiO2 <type> solid-state <operations> calcin:400:6 <end>"
+  },
+  {
+    "id": 23304,
+    "text": "<target> Sr0.5Pr0.5Fe0.8Co0.2O3 <precursors> Co3O4 | Fe2O3 | Pr6O11 | SrCO3 <type> solid-state <operations> calcin:1100:5 <end>"
+  },
+  {
+    "id": 34730,
+    "text": "<target> Sr0.05La0.95Cr0.5Co0.5O3 <precursors> Co3O4 | Cr2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 9878,
+    "text": "<target> Na0.8Ti1.2Fe0.8O4 <precursors> Fe2O3 | Na2CO3 | TiO2 <type> solid-state <operations> calcin:850:12 <end>"
+  },
+  {
+    "id": 19697,
+    "text": "<target> CaW4O16 <precursors> CaCO3 | WO3 <type> solid-state <operations> calcin:1000:6 <end>"
+  },
+  {
+    "id": 30942,
+    "text": "<target> Gd3Ti7Nb2Pb3O26.5 <precursors> Gd2O3 | Nb2O5 | PbO | TiO2 <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 21933,
+    "text": "<target> CaRu4Cu3O12 <precursors> CaCO3 | CuO | RuO2 <type> solid-state <operations> calcin:1050:null <end>"
+  },
+  {
+    "id": 35790,
+    "text": "<target> La0.07Zr0.634Ti0.341Pb0.9Bi0.03O3 <precursors> Bi2O3 | La2O3 | PbO | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 15701,
+    "text": "<target> Ca2Co4BO9 <precursors> B2O3 | CaCO3 | Co2O3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 22644,
+    "text": "<target> Sr2Ca0.5Sm0.5Cu2.25Pb0.75O <precursors> CaCO3 | CuO | PbO | Sm2O3 | SrCO3 <type> solid-state <operations> calcin:850:10 <end>"
+  },
+  {
+    "id": 30721,
+    "text": "<target> Zr2Cr0.333P3O12 <precursors> Cr2O3 | PH9(NO2)2 | ZrO2 <type> solid-state <operations> calcin:1200:24 <end>"
+  },
+  {
+    "id": 18237,
+    "text": "<target> MgTiO3 <precursors> Mg(HO)2 | TiO2 <type> solid-state <operations> calcin:1400:2 <end>"
+  },
+  {
+    "id": 16618,
+    "text": "<target> Sr0.92Y0.08Ti0.99O3 <precursors> SrCO3 | TiO2 | Y2O3 <type> solid-state <operations> calcin:1300:10 <end>"
+  },
+  {
+    "id": 23216,
+    "text": "<target> BaZnB2SiO7 <precursors> B2O3 | BaO | SiO2 | ZnO <type> solid-state <operations> calcin:1250:2 <end>"
+  },
+  {
+    "id": 34239,
+    "text": "<target> Lu0.4La0.2Sc4B4O12 <precursors> B2O3 | La2O3 | Lu2O3 | Sc2O3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 31742,
+    "text": "<target> Na0.1La0.9CoO3 <precursors> Co3O4 | La2O3 | Na2CO3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 31507,
+    "text": "<target> Ca0.2Mg0.2La0.8Al10.8O18 <precursors> Al2O3 | CaCO3 | La2O3 | MgCO3 <type> solid-state <operations> calcin:1500:10 <end>"
+  },
+  {
+    "id": 15079,
+    "text": "<target> Ca6Ti2Ta8O30 <precursors> CaCO3 | Ta2O5 | TiO2 <type> solid-state <operations> calcin:1325:3 <end>"
+  },
+  {
+    "id": 10713,
+    "text": "<target> Gd0.18Zr0.82O2 <precursors> Gd2O3 | ZrO2 <type> solid-state <operations> calcin:1400:10 <end>"
+  },
+  {
+    "id": 8896,
+    "text": "<target> SrNb0.03V0.97O3 <precursors> Nb2O5 | SrCO3 | V2O5 <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 11367,
+    "text": "<target> Sr1.96Eu0.04Al2SiO7 <precursors> Al(HO)3 | Eu2O3 | SiO2 | SrCO3 <type> solid-state <operations> calcin:1250:4 <end>"
+  },
+  {
+    "id": 31014,
+    "text": "<target> CoZnSnO4 <precursors> CoO | SnO2 | ZnO <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 16525,
+    "text": "<target> Li2ZnSiO4 <precursors> Li2CO3 | SiO2 | ZnO <type> solid-state <operations> calcin:1000:3 <end>"
+  },
+  {
+    "id": 9342,
+    "text": "<target> NbInO4 <precursors> In2O3 | Nb2O5 <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 9140,
+    "text": "<target> SrFe1.35Co0.15O <precursors> CoO | Fe2O3 | SrCO3 <type> solid-state <operations> calcin:1100:null <end>"
+  },
+  {
+    "id": 20078,
+    "text": "<target> La9Si6O26 <precursors> La2O3 | SiO2 <type> solid-state <operations> calcin:1200:null <end>"
+  },
+  {
+    "id": 21485,
+    "text": "<target> K0.4La0.6MnO3 <precursors> K2CO3 | La2O3 | MnO2 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 10164,
+    "text": "<target> LiTiO3 <precursors> Li2CO3 | TiO2 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 19577,
+    "text": "<target> Ba0.925Sr0.075TiO3 <precursors> BaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 18832,
+    "text": "<target> Na2SrP2O7 <precursors> Na2CO3 | PH6NO4 | SrCO3 <type> solid-state <operations> calcin:300:16 <end>"
+  },
+  {
+    "id": 21150,
+    "text": "<target> Ba0.07Sr0.03ZrPb0.9O3 <precursors> BaCO3 | Pb3O4 | SrCO3 | ZrO2 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 8764,
+    "text": "<target> Tb0.1FeBi0.9O3 <precursors> Bi2O3 | Fe2O3 | Tb2O3 <type> solid-state <operations> calcin:700:1 <end>"
+  },
+  {
+    "id": 7889,
+    "text": "<target> Ca0.1Pb4.9Ge2.7Si0.3O11 <precursors> CaCO3 | GeO2 | PbO | SiO2 <type> solid-state <operations> calcin:560:null <end>"
+  },
+  {
+    "id": 20534,
+    "text": "<target> Ba0.75Sr1.25Ca0.312Y0.688Cu2.531O <precursors> BaCO3 | CaCO3 | CuO | SrCO3 | Y2O3 <type> solid-state <operations> calcin:970:12 <end>"
+  },
+  {
+    "id": 34684,
+    "text": "<target> Nd2Mo4O15 <precursors> MoO3 | Nd2O3 <type> solid-state <operations> calcin:550:1 <end>"
+  },
+  {
+    "id": 22389,
+    "text": "<target> Na2V3Zn2BiO12 <precursors> Bi2O3 | Na2CO3 | VH4NO3 | ZnO <type> solid-state <operations> calcin:520:4 <end>"
+  },
+  {
+    "id": 8236,
+    "text": "<target> Gd2Mo3O12 <precursors> Gd2O3 | MoO3 <type> solid-state <operations> calcin:800:4 <end>"
+  },
+  {
+    "id": 31233,
+    "text": "<target> CaMg0.3La0.02Ti0.1Ta0.6O3 <precursors> CaCO3 | La2O3 | MgO | Ta2O5 | TiO2 <type> solid-state <operations> calcin:1200:3 <end>"
+  },
+  {
+    "id": 13553,
+    "text": "<target> Ca3.95Eu0.05Si2O7F2 <precursors> CaCO3 | CaF2 | Eu2O3 | SiO2 <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 21883,
+    "text": "<target> BaTi0.6Nb0.2Al0.2O3 <precursors> Al2O3 | BaCO3 | Nb2O5 | TiO2 <type> solid-state <operations> calcin:1150:4 <end>"
+  },
+  {
+    "id": 20354,
+    "text": "<target> Ba0.65Sr0.35TiO3 <precursors> BaH6(CO)4 | SrH6(CO)4 | TiH36(C4O)4 <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 10193,
+    "text": "<target> Na0.73CoO2 <precursors> Co3O4 | Na2CO3 <type> solid-state <operations> calcin:800:24 <end>"
+  },
+  {
+    "id": 30600,
+    "text": "<target> Ba2Gd0.333Sm0.333Nd0.333Cu3O7 <precursors> BaCO3 | CuO | Gd2O3 | Nd2O3 | Sm2O3 <type> solid-state <operations> calcin:880:24 <end>"
+  },
+  {
+    "id": 22156,
+    "text": "<target> BaLu0.2Si3O10 <precursors> BaCO3 | Lu2O3 | SiO2 <type> solid-state <operations> calcin:1375:5 <end>"
+  },
+  {
+    "id": 17675,
+    "text": "<target> Tb0.575Gd0.65Ce0.05Y1.725Al5O12 <precursors> Al(NO3)3 | Ce(NO3)3 | Gd(NO3)3 | Tb4O7 | Y(NO3)3 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 20233,
+    "text": "<target> SrFe0.6Co0.4O3 <precursors> Co(NO3)2 | Fe(NO3)3 | Sr(NO3)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 21070,
+    "text": "<target> Sr0.95Dy0.075Ta2Bi2O9 <precursors> Bi2O3 | Dy2O3 | SrCO3 | Ta2O5 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 8843,
+    "text": "<target> YTaO4 <precursors> Ta2O5 | Y2O3 <type> solid-state <operations> calcin:1400:30 <end>"
+  },
+  {
+    "id": 10341,
+    "text": "<target> Gd0.12FeBi0.88O3 <precursors> Bi2O3 | Fe2O3 | Gd2O3 <type> solid-state <operations> calcin:700:2 <end>"
+  },
+  {
+    "id": 22525,
+    "text": "<target> Ca0.33La0.67Cr0.25Mn0.75O3 <precursors> CaCO3 | Cr2O3 | La2O3 | MnO <type> solid-state <operations> calcin:1200:12 <end>"
+  },
+  {
+    "id": 19415,
+    "text": "<target> Na0.492Ce0.008TiBi0.5O3 <precursors> Bi2O3 | CeO2 | Na2CO3 | TiO2 <type> solid-state <operations> calcin:850:3 <end>"
+  },
+  {
+    "id": 10727,
+    "text": "<target> K25CeBi220O2 <precursors> Bi2O3 | CeO2 | K2CO3 <type> solid-state <operations> calcin:750:5 <end>"
+  },
+  {
+    "id": 8492,
+    "text": "<target> Mn3TeO6 <precursors> MnO | TeO3 <type> solid-state <operations> calcin:297:7 <end>"
+  },
+  {
+    "id": 14802,
+    "text": "<target> BaHf0.09Ti0.91O3 <precursors> BaCO3 | HfO2 | TiO2 <type> solid-state <operations> calcin:1350:3 <end>"
+  },
+  {
+    "id": 12129,
+    "text": "<target> BaFe11O19 <precursors> BaCO3 | Fe2O3 <type> solid-state <operations> calcin:1300:4 <end>"
+  },
+  {
+    "id": 7411,
+    "text": "<target> Ca0.33Gd0.134La0.536MnO <precursors> CaCO3 | Gd2O3 | La2O3 | MnO2 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 16581,
+    "text": "<target> Er1.8Sm0.2Mo4O15 <precursors> Er2O3 | MoO3 | Sm2O3 <type> solid-state <operations> calcin:600:24 <end>"
+  },
+  {
+    "id": 30460,
+    "text": "<target> TiNbBi3O9 <precursors> Bi2O3 | Nb2O5 | TiO2 <type> solid-state <operations> calcin:800:2 <end>"
+  },
+  {
+    "id": 14025,
+    "text": "<target> Ba0.5La0.5CoO3 <precursors> BaCO3 | Co3O4 | La2O3 <type> solid-state <operations> calcin:950:null <end>"
+  },
+  {
+    "id": 17571,
+    "text": "<target> CeZrTiO6 <precursors> CeO2 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 7388,
+    "text": "<target> BaNd2Ti4O12 <precursors> BaCO3 | Nd2O3 | TiO2 <type> solid-state <operations> calcin:1150:4 <end>"
+  },
+  {
+    "id": 10871,
+    "text": "<target> Sr0.4La0.6FeO3 <precursors> Fe(NO3)3 | La2O3 | Sr(NO3)2 <type> solid-state <operations> calcin:1200:12 <end>"
+  },
+  {
+    "id": 7710,
+    "text": "<target> Li2MnO3 <precursors> Li | MnO2 <type> solid-state <operations> calcin:450:5 <end>"
+  },
+  {
+    "id": 10224,
+    "text": "<target> Ca0.3La0.7MnO3 <precursors> CaCO3 | La2O3 | MnCO3 <type> solid-state <operations> calcin:1000:20 <end>"
+  },
+  {
+    "id": 12136,
+    "text": "<target> LiMnCo0.6Ni0.6O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 32330,
+    "text": "<target> Ca0.725Eu0.2Zr0.075Mo0.925Si0.075O4 <precursors> CaCO3 | Eu2O3 | MoO3 | SiO2 | ZrO2 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 32181,
+    "text": "<target> Ba3.6Cu1.2O <precursors> BaCO3 | CuO <type> solid-state <operations> calcin:940:12 <end>"
+  },
+  {
+    "id": 10821,
+    "text": "<target> SrTi0.9Ta0.1O3 <precursors> SrCO3 | Ta2O5 | TiO2 <type> solid-state <operations> calcin:1200:10 <end>"
+  },
+  {
+    "id": 11253,
+    "text": "<target> Na1.96ZnGeO4 <precursors> GeO2 | Na2CO3 | ZnO <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 15139,
+    "text": "<target> Ba0.3Mg0.566La0.7Nb0.434O3 <precursors> BaCO3 | La2O3 | MgO | Nb2O5 <type> solid-state <operations> calcin:1300:4 <end>"
+  },
+  {
+    "id": 7035,
+    "text": "<target> BaBi0.7Sb0.3O3 <precursors> BaCO3 | Bi2O3 | Sb2O3 <type> solid-state <operations> calcin:700:10 <end>"
+  },
+  {
+    "id": 30678,
+    "text": "<target> Sr3.2Nd0.8Fe1.5Co1.5O10 <precursors> Co3O4 | Fe2O3 | Nd2O3 | SrCO3 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 34986,
+    "text": "<target> Ba0.1ZrPb0.9O3 <precursors> BaCO3 | Pb3O4 | ZrO2 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 34006,
+    "text": "<target> Sr0.6La0.4FeO3 <precursors> Fe2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:1000:8 <end>"
+  },
+  {
+    "id": 13886,
+    "text": "<target> Ba0.5Sr0.495Ce0.005Nb1.99Cr0.01O6 <precursors> BaCO3 | CeO2 | Cr2O3 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:1250:4 <end>"
+  },
+  {
+    "id": 13373,
+    "text": "<target> Sr0.7La0.3Fe0.6Ga0.4O3 <precursors> Fe2O3 | Ga2O3 | La2O3 | SrCO3 <type> solid-state <operations> calcin:600:10 <end>"
+  },
+  {
+    "id": 30378,
+    "text": "<target> LiNi0.1Cu1.9O2 <precursors> CuO | Li2CO3 | NiO <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 13105,
+    "text": "<target> Ba0.95La0.05Ti2O5 <precursors> BaCO3 | La(CO2)3 | TiO2 <type> solid-state <operations> calcin:1100:2 <end>"
+  },
+  {
+    "id": 23411,
+    "text": "<target> Li0.01TiAl0.01Pb0.98O3 <precursors> Al2O3 | Li2O | Pb2O3 | TiO2 <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 34757,
+    "text": "<target> BaNd2Ti3.85Al0.2O12 <precursors> Al2O3 | BaCO3 | Nd2O3 | TiO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 13051,
+    "text": "<target> Sr10P6O25 <precursors> PH6NO4 | SrCO3 <type> solid-state <operations> calcin:1300:null <end>"
+  },
+  {
+    "id": 23705,
+    "text": "<target> Ba2Fe12Co0.8Cu1.6Zn1.2O22 <precursors> BaCO3 | Co2O3 | CuO | Fe2O3 | ZnO <type> solid-state <operations> calcin:1050:null <end>"
+  },
+  {
+    "id": 10707,
+    "text": "<target> Mg0.95TiNi0.05O3 <precursors> MgO | NiO | TiO2 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 14189,
+    "text": "<target> Eu1.2La1.8Ga5GeO14 <precursors> Eu2O3 | Ga2O3 | GeO2 | La2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 35313,
+    "text": "<target> Ba0.95Sm0.05Fe12O19 <precursors> BaCO3 | Fe2O3 | Sm2O3 <type> solid-state <operations> calcin:1200:5 <end>"
+  },
+  {
+    "id": 35556,
+    "text": "<target> Ba2Ca2Cu3Hg0.95Sn0.05O8 <precursors> BaO | CaO | CuO | HgO | SnO2 <type> solid-state <operations> calcin:900:24 <end>"
+  },
+  {
+    "id": 7575,
+    "text": "<target> Nb1.333Zn0.667Bi2O7 <precursors> Bi2O3 | Nb2O5 | ZnO <type> solid-state <operations> calcin:750:2 <end>"
+  },
+  {
+    "id": 30715,
+    "text": "<target> BaNb0.05Fe0.95O3 <precursors> BaCO3 | Fe2O3 | Nb2O5 <type> solid-state <operations> calcin:1200:10 <end>"
+  },
+  {
+    "id": 31928,
+    "text": "<target> K0.995La0.005NbO3 <precursors> K2CO3 | La(NO3)3 | Nb2O5 <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 31992,
+    "text": "<target> CaTi0.45Ta0.275Al0.275O3 <precursors> Al2O3 | CaCO3 | Ta2O5 | TiO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 34587,
+    "text": "<target> Ce0.4Y1.6Si3N4O3 <precursors> CeO2 | Si3N4 | Y2O3 <type> solid-state <operations> calcin:1600:2 <end>"
+  },
+  {
+    "id": 9655,
+    "text": "<target> Cd3Zn3B4O12 <precursors> B(HO)3 | CdO | ZnO <type> solid-state <operations> calcin:800:100 <end>"
+  },
+  {
+    "id": 20436,
+    "text": "<target> LiCoO2 <precursors> Co(NO3)2 | Li2O <type> solid-state <operations> calcin:300:3 <end>"
+  },
+  {
+    "id": 10590,
+    "text": "<target> Li30Si85O185 <precursors> Li | SiO2 <type> solid-state <operations> calcin:800:1 <end>"
+  },
+  {
+    "id": 12588,
+    "text": "<target> Sr0.97TiMn0.03O3 <precursors> MnO | SrCO3 | TiO2 <type> solid-state <operations> calcin:1000:5 <end>"
+  },
+  {
+    "id": 15103,
+    "text": "<target> Ca0.25Ti0.99Fe0.01Cu0.75O2.995 <precursors> CaCO3 | CuO | Fe2O3 | TiO2 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 18722,
+    "text": "<target> BaY0.1Zr0.9O2.95 <precursors> BaCO3 | Y2O3 | ZrO2 <type> solid-state <operations> calcin:1400:10 <end>"
+  },
+  {
+    "id": 8757,
+    "text": "<target> Ba0.4Sr0.6PbO3 <precursors> BaCO3 | PbO | SrCO3 <type> solid-state <operations> calcin:750:12 <end>"
+  },
+  {
+    "id": 17584,
+    "text": "<target> NdCr0.5Fe0.5O3 <precursors> Cr2O3 | Fe2O3 | Nd2O3 <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 32079,
+    "text": "<target> La0.4Mn1.6O3 <precursors> La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 23077,
+    "text": "<target> Ba0.6Sr0.4Tb0.02La3.98W7O28 <precursors> BaCO3 | La2O3 | SrCO3 | Tb4O7 | WO3 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 17829,
+    "text": "<target> Li0.01Zr0.6Ti0.4Al0.01Pb0.98O3 <precursors> Al2O3 | Li2O | Pb2O3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 9884,
+    "text": "<target> LiMn0.4Co0.4O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 17689,
+    "text": "<target> Sr0.6TiPb0.4O3 <precursors> Pb3O4 | SrCO3 | TiO2 <type> solid-state <operations> calcin:850:5 <end>"
+  },
+  {
+    "id": 13976,
+    "text": "<target> SrNb0.1Fe0.2Co0.7O3 <precursors> Co3O4 | Fe3O4 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:1200:10 <end>"
+  },
+  {
+    "id": 20118,
+    "text": "<target> Ba0.25Sr1.75Ti0.8Nb0.4Fe0.8O6 <precursors> BaCO3 | Fe2O3 | Nb2O5 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1250:10 <end>"
+  },
+  {
+    "id": 20072,
+    "text": "<target> K0.455Na0.5Li0.045Ta0.1Nb0.9O3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 | Ta2O5 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 13413,
+    "text": "<target> La0.4MnO3 <precursors> La2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 17924,
+    "text": "<target> Sr5Ta4O15 <precursors> SrCO3 | Ta2O5 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 7940,
+    "text": "<target> Mg0.04CuGa0.96O2 <precursors> Cu2O | Ga2O3 | MgO <type> solid-state <operations> calcin:1000:14 <end>"
+  },
+  {
+    "id": 15213,
+    "text": "<target> Ba0.985Mg0.015Zr0.02Ti0.98O3 <precursors> BaCO3 | MgCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 19013,
+    "text": "<target> Na0.24Yb0.16Co2O4 <precursors> Co3O4 | Na2CO3 | Yb2(CO3)3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 31246,
+    "text": "<target> Sm0.6Co2O4 <precursors> Co3O4 | Sm2(CO3)3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 21455,
+    "text": "<target> BaTi0.4W0.3Ni0.3O3 <precursors> BaCO3 | Ni2O3 | TiO2 | WO3 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 9869,
+    "text": "<target> Ca0.8FeBi0.2O3 <precursors> Bi2O3 | CaCO3 | Fe2O3 <type> solid-state <operations> calcin:810:null <end>"
+  },
+  {
+    "id": 34889,
+    "text": "<target> Na0.455Yb0.07Er0.02Nb2Bi2.455O9 <precursors> Bi2O3 | Er2O3 | Na2CO3 | Nb2O5 | Yb2O3 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 11544,
+    "text": "<target> RbLaTa2O7 <precursors> La2O3 | Rb2CO3 | Ta2O5 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 30413,
+    "text": "<target> Sr1.95Nd8.033Si6O26 <precursors> Nd2O3 | SiO2 | SrCO3 <type> solid-state <operations> calcin:1200:10 <end>"
+  },
+  {
+    "id": 19343,
+    "text": "<target> CaMg0.8Al10.2O18 <precursors> Al2O3 | CaCO3 | MgCO3 <type> solid-state <operations> calcin:1500:10 <end>"
+  },
+  {
+    "id": 22951,
+    "text": "<target> Ba2Fe12Co1.2Cu0.4Zn3.2O22 <precursors> BaCO3 | Co2O3 | CuO | Fe2O3 | ZnO <type> solid-state <operations> calcin:1050:null <end>"
+  },
+  {
+    "id": 17939,
+    "text": "<target> BaDy0.2Zr0.8O3 <precursors> BaCO3 | Dy2O3 | ZrO2 <type> solid-state <operations> calcin:1250:10 <end>"
+  },
+  {
+    "id": 20409,
+    "text": "<target> La15Nb10Al175O310 <precursors> Al2O3 | La2O3 | Nb2O5 <type> solid-state <operations> calcin:600:3 <end>"
+  },
+  {
+    "id": 18461,
+    "text": "<target> Sr0.4La0.6Mn0.7Co0.3O3 <precursors> Co2O3 | La2O3 | MnO2 | SrCO3 <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 10984,
+    "text": "<target> Mg0.5ZrNb2Zn0.5O8 <precursors> MgO | Nb2O5 | ZnO | ZrO2 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 22874,
+    "text": "<target> Mn0.5Fe2.5O4 <precursors> FeO | MnO2 <type> solid-state <operations> calcin:850:24 <end>"
+  },
+  {
+    "id": 33984,
+    "text": "<target> Li3.997Ti4.993Al0.01O12 <precursors> Al2O3 | Li2CO3 | TiO2 <type> solid-state <operations> calcin:950:36 <end>"
+  },
+  {
+    "id": 9816,
+    "text": "<target> Sr3Nb2ZnO9 <precursors> Nb2O5 | SrCO3 | ZnO <type> solid-state <operations> calcin:1000:30 <end>"
+  },
+  {
+    "id": 10407,
+    "text": "<target> La3Ga5SnO14 <precursors> Ga2O3 | La2O3 | SnO2 <type> solid-state <operations> calcin:1420:10 <end>"
+  },
+  {
+    "id": 21551,
+    "text": "<target> Ba5P3O12Cl <precursors> BaCO3 | BaCl2 | PH9(NO2)2 <type> solid-state <operations> calcin:950:null <end>"
+  },
+  {
+    "id": 16001,
+    "text": "<target> Ba0.4La0.6InO3 <precursors> BaCO3 | In2O3 | La2O3 <type> solid-state <operations> calcin:1100:1 <end>"
+  },
+  {
+    "id": 8064,
+    "text": "<target> Ba2Fe12Cu1.6Zn2O22 <precursors> BaCO3 | CuO | Fe2O3 | ZnO <type> solid-state <operations> calcin:1050:3 <end>"
+  },
+  {
+    "id": 8300,
+    "text": "<target> Sr0.25La0.75Cr0.2Mn0.5Al0.3O3 <precursors> Al2O3 | Cr2O3 | La2O3 | MnO2 | SrCO3 <type> solid-state <operations> calcin:1100:6 <end>"
+  },
+  {
+    "id": 11127,
+    "text": "<target> Fe3.92Co0.08Bi2O9 <precursors> Bi2O3 | Co3O4 | Fe2O3 <type> solid-state <operations> calcin:800:12 <end>"
+  },
+  {
+    "id": 10423,
+    "text": "<target> Sr2MoCoO6 <precursors> CoCO3 | Mo7H24(NO4)6 | SrCO3 <type> solid-state <operations> calcin:1300:10 <end>"
+  },
+  {
+    "id": 19016,
+    "text": "<target> Ba2Y0.5Cu3B0.5O <precursors> B2O3 | BaCO3 | CuO | Y2O3 <type> solid-state <operations> calcin:950:8 <end>"
+  },
+  {
+    "id": 15934,
+    "text": "<target> CaAl19O29.5 <precursors> Al(HO)3 | CaCO3 <type> solid-state <operations> calcin:1100:null <end>"
+  },
+  {
+    "id": 20723,
+    "text": "<target> Ca2.97Nd0.03Ga2Ge3O12 <precursors> CaCO3 | Ga2O3 | GeO2 | Nd2O3 <type> solid-state <operations> calcin:1200:6 <end>"
+  },
+  {
+    "id": 31808,
+    "text": "<target> Sr0.3FeBi0.7O3 <precursors> Bi2O3 | Fe2O3 | SrO <type> solid-state <operations> calcin:1100:5 <end>"
+  },
+  {
+    "id": 8834,
+    "text": "<target> Sr0.15La0.85Fe0.025Co0.975O3 <precursors> Co3O4 | Fe | La2O3 | SrCO3 <type> solid-state <operations> calcin:980:null <end>"
+  },
+  {
+    "id": 32168,
+    "text": "<target> Sr0.55Y0.8Ti0.6O3 <precursors> SrCO3 | TiO2 | Y2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 13549,
+    "text": "<target> Li0.35Ti0.1Mn0.05Fe2.05Zn0.3O4 <precursors> Fe2O3 | Li2CO3 | Mn3O4 | TiO2 | ZnO <type> solid-state <operations> calcin:800:2 <end>"
+  },
+  {
+    "id": 31069,
+    "text": "<target> Ba1.6CaTi2Sn0.6O7.8 <precursors> BaCO3 | CaCO3 | SnO2 | TiO2 <type> solid-state <operations> calcin:1300:4 <end>"
+  },
+  {
+    "id": 16702,
+    "text": "<target> Li4SrEuSi2O8 <precursors> Eu2O3 | Li2CO3 | SiO2 | SrCO3 <type> solid-state <operations> calcin:900:5 <end>"
+  },
+  {
+    "id": 23607,
+    "text": "<target> Sr2Ca2.5Cu3.5Pb0.5Bi2O10 <precursors> Bi2O3 | CaCO3 | CuO | PbO | SrCO3 <type> solid-state <operations> calcin:800:30 <end>"
+  },
+  {
+    "id": 31363,
+    "text": "<target> BaTiO3 <precursors> Ba(NO3)2 | TiO2 <type> solid-state <operations> calcin:1050:2 <end>"
+  },
+  {
+    "id": 7685,
+    "text": "<target> Ba0.3Sr0.7TiO3 <precursors> Ba(NO3)2 | Sr(NO3)2 | TiO2 <type> solid-state <operations> calcin:1050:2 <end>"
+  },
+  {
+    "id": 20933,
+    "text": "<target> Ba0.6Sr0.4Zr0.05Ti0.95O3 <precursors> BaCO3 | SrCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1300:2 <end>"
+  },
+  {
+    "id": 13910,
+    "text": "<target> Mg0.2Ti0.4O <precursors> MgO | TiO2 <type> solid-state <operations> calcin:1000:1 <end>"
+  },
+  {
+    "id": 10175,
+    "text": "<target> Ca0.2La0.8Cr0.9Al0.1O3 <precursors> Al2O3 | CaCO3 | Cr2O3 | La2O3 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 17954,
+    "text": "<target> Sr2NbFe0.9Co0.1O6 <precursors> Co3O4 | Fe2O3 | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:1300:24 <end>"
+  },
+  {
+    "id": 31900,
+    "text": "<target> Sm0.05Ce0.95O1.975 <precursors> Ce(NO3)3 | Sm(NO3)3 <type> solid-state <operations> calcin:650:1 <end>"
+  },
+  {
+    "id": 18241,
+    "text": "<target> K0.5Na0.5Nb0.99V0.01O3 <precursors> K2CO3 | Na2CO3 | Nb2O5 | V2O5 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 35865,
+    "text": "<target> Yb0.06Er0.04La1.9Mo2O9 <precursors> Er2O3 | La2O3 | MoO3 | Yb2O3 <type> solid-state <operations> calcin:970:13 <end>"
+  },
+  {
+    "id": 14717,
+    "text": "<target> Ba0.992La0.008Ti0.992Ga0.008O3 <precursors> BaCO3 | Ga2O3 | La2O3 | TiO2 <type> solid-state <operations> calcin:1100:12 <end>"
+  },
+  {
+    "id": 17865,
+    "text": "<target> Ca0.9Pr0.05Nb1.2Mn0.8O9 <precursors> CaCO3 | MnO2 | Nb2O5 | Pr2O3 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 34212,
+    "text": "<target> CsCaLaTiNb2O10 <precursors> CaCO3 | Cs2CO3 | La2O3 | Nb2O5 | TiO2 <type> solid-state <operations> calcin:1150:24 <end>"
+  },
+  {
+    "id": 10626,
+    "text": "<target> Mn1.6Bi0.6O3 <precursors> Bi2O3 | Mn2O3 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 22839,
+    "text": "<target> Sr0.3La1.7CuS0.3O4 <precursors> CuO | CuSO4 | La2O3 | SrCO3 <type> solid-state <operations> calcin:950:null <end>"
+  },
+  {
+    "id": 14776,
+    "text": "<target> Ca0.4Mg0.6La0.6Ga0.4O3 <precursors> CaCO3 | Ga2O3 | La2O3 | MgO <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 7363,
+    "text": "<target> Ba3MgTaNbO9 <precursors> BaCO3 | MgO | Nb2O5 | Ta2O5 <type> solid-state <operations> calcin:1000:30 <end>"
+  },
+  {
+    "id": 18633,
+    "text": "<target> Sr0.12La0.88CoO3 <precursors> Co3O4 | La2O3 | SrCO3 <type> solid-state <operations> calcin:950:24 <end>"
+  },
+  {
+    "id": 9616,
+    "text": "<target> Zr0.8TiSn0.2O4 <precursors> SnO2 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 17785,
+    "text": "<target> Sr0.99B6Bi0.01O10 <precursors> B(HO)3 | Bi2O3 | SrCO3 <type> solid-state <operations> calcin:500:5 <end>"
+  },
+  {
+    "id": 23485,
+    "text": "<target> Na0.2Nb0.2Fe0.8Bi0.8O3 <precursors> Bi2O3 | Fe2O3 | Na2CO3 | Nb2O5 <type> solid-state <operations> calcin:750:4 <end>"
+  },
+  {
+    "id": 18706,
+    "text": "<target> K4Eu2Ta10O30 <precursors> Eu2O3 | K2CO3 | Ta2O5 <type> solid-state <operations> calcin:1200:10 <end>"
+  },
+  {
+    "id": 13665,
+    "text": "<target> Sr2MgNbO6 <precursors> MgO | Nb2O5 | SrCO3 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 11151,
+    "text": "<target> Eu0.7La2.3Ga5GeO14 <precursors> Eu2O3 | Ga2O3 | GeO2 | La2O3 <type> solid-state <operations> calcin:1250:5 <end>"
+  },
+  {
+    "id": 9185,
+    "text": "<target> YMn0.9Fe0.1O3 <precursors> Fe2O3 | Mn2O3 | Y2O3 <type> solid-state <operations> calcin:1200:null <end>"
+  },
+  {
+    "id": 20844,
+    "text": "<target> Sr0.999TiO2.999 <precursors> SrCO3 | TiO2 <type> solid-state <operations> calcin:1150:2 <end>"
+  },
+  {
+    "id": 10381,
+    "text": "<target> Fe2Co0.4Ni0.6O4 <precursors> CoCO3 | Fe2O3 | NiO <type> solid-state <operations> calcin:1250:12 <end>"
+  },
+  {
+    "id": 17004,
+    "text": "<target> Sr2.4Y0.4Si6O18 <precursors> SiO2 | SrCO3 | Y2O3 <type> solid-state <operations> calcin:1300:8 <end>"
+  },
+  {
+    "id": 35552,
+    "text": "<target> Mg0.63Ti0.37O1.37 <precursors> MgO | TiO2 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 21237,
+    "text": "<target> Na0.35Ca0.3La0.35WO4 <precursors> CaCO3 | La2O3 | Na2CO3 | WO3 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 14552,
+    "text": "<target> La0.9Mn0.54Al0.56O3 <precursors> Al2O3 | La2O3 | MnO2 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 11852,
+    "text": "<target> Sr3V2O8 <precursors> SrCO3 | V2O5 <type> solid-state <operations> calcin:950:4 <end>"
+  },
+  {
+    "id": 15008,
+    "text": "<target> Ca4La6Si6O24F2 <precursors> Ca2P2O7 | CaCO3 | CaF2 | La2O3 | SiO2 <type> solid-state <operations> calcin:1000:24 <end>"
+  },
+  {
+    "id": 21822,
+    "text": "<target> Na0.83Ba0.17Ti0.17Nb0.83O3 <precursors> BaCO3 | Na2CO3 | Nb2O5 | TiO2 <type> solid-state <operations> calcin:1000:2 <end>"
+  },
+  {
+    "id": 22661,
+    "text": "<target> La0.5Y3Fe4.5O12 <precursors> Fe2O3 | La2O3 | Y2O3 <type> solid-state <operations> calcin:1400:24 <end>"
+  },
+  {
+    "id": 17790,
+    "text": "<target> Li2Ba1.79Ce0.1Mn0.11Si2O7 <precursors> BaCO3 | CeO2 | Li2CO3 | MnCO3 | SiO2 <type> solid-state <operations> calcin:1100:3 <end>"
+  },
+  {
+    "id": 34767,
+    "text": "<target> Sr0.8La0.2Fe0.6Ni0.4O3 <precursors> Fe2O3 | La2O3 | NiO | SrCO3 <type> solid-state <operations> calcin:1200:24 <end>"
+  },
+  {
+    "id": 10880,
+    "text": "<target> NaTa0.9Cr0.1O3 <precursors> Cr2O3 | Na2CO3 | Ta2O5 <type> solid-state <operations> calcin:900:1 <end>"
+  },
+  {
+    "id": 12923,
+    "text": "<target> NdCrO3 <precursors> Cr2O3 | Nd2O3 <type> solid-state <operations> calcin:1200:10 <end>"
+  },
+  {
+    "id": 12162,
+    "text": "<target> Ca0.55Ta0.1Nb0.4Fe0.5Pb0.45O3 <precursors> CaCO3 | Fe2O3 | Nb2O5 | PbO | Ta2O5 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 34124,
+    "text": "<target> NdPrNiO4 <precursors> Nd2O3 | NiO | Pr6O11 <type> solid-state <operations> calcin:800:10 <end>"
+  },
+  {
+    "id": 16673,
+    "text": "<target> BaTi0.7In0.3O2.85 <precursors> BaCO3 | In2O3 | TiO2 <type> solid-state <operations> calcin:1200:24 <end>"
+  },
+  {
+    "id": 15711,
+    "text": "<target> La0.2Ti0.6Ta0.2O2 <precursors> La2O3 | Ta2O5 | TiO2 <type> solid-state <operations> calcin:500:2 <end>"
+  },
+  {
+    "id": 9612,
+    "text": "<target> CaTi4Bi4O15 <precursors> Bi(HO)3 | CaCO3 | Ti(HO)4 <type> solid-state <operations> calcin:1050:2 <end>"
+  },
+  {
+    "id": 10859,
+    "text": "<target> LiMn0.6Co0.8Ni0.4O2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 35961,
+    "text": "<target> Sr0.6Pr1.4MnO4 <precursors> MnO2 | Pr6O11 | SrCO3 <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 24132,
+    "text": "<target> K0.452Na0.495Li0.058NbO3 <precursors> K2CO3 | Li2CO3 | Na2CO3 | Nb2O5 <type> solid-state <operations> calcin:750:4 <end>"
+  },
+  {
+    "id": 7959,
+    "text": "<target> Li1.95Zr0.95Ta0.05O3 <precursors> Li2CO3 | Ta2O5 | ZrO2 <type> solid-state <operations> calcin:1000:12 <end>"
+  },
+  {
+    "id": 19998,
+    "text": "<target> BaNdCo1.6Ni0.4O5 <precursors> Ba(NO3)2 | Co(NO3)2 | Nd2O3 | Ni(NO3)2 <type> solid-state <operations> calcin:1000:10 <end>"
+  },
+  {
+    "id": 16136,
+    "text": "<target> Nb2In2O12 <precursors> In2O3 | Nb2O5 <type> solid-state <operations> calcin:1230:48 <end>"
+  },
+  {
+    "id": 8135,
+    "text": "<target> Sr0.9La0.1Ti0.5Mn0.5O3 <precursors> La2O3 | MnCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1000:null <end>"
+  },
+  {
+    "id": 32133,
+    "text": "<target> LiMn0.8Ni0.2O2 <precursors> Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 35843,
+    "text": "<target> LiBa2Mg2V3O12 <precursors> BaCO3 | Li2CO3 | MgO | V2O5 <type> solid-state <operations> calcin:800:4 <end>"
+  },
+  {
+    "id": 9814,
+    "text": "<target> LiCo0.8Ni0.2O2 <precursors> Co3O4 | Li2CO3 | NiO <type> solid-state <operations> calcin:850:24 <end>"
+  },
+  {
+    "id": 31610,
+    "text": "<target> SrTi0.92Nb0.08O3 <precursors> Nb2O5 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1200:12 <end>"
+  },
+  {
+    "id": 11026,
+    "text": "<target> Sr5Ni4O11 <precursors> NiO | SrCO3 <type> solid-state <operations> calcin:1100:24 <end>"
+  },
+  {
+    "id": 14375,
+    "text": "<target> Ca10Y <precursors> CaCO3 | Y2O3 <type> solid-state <operations> calcin:450:3 <end>"
+  },
+  {
+    "id": 31411,
+    "text": "<target> Sr0.975Eu0.025Ta2Bi2O9 <precursors> Bi2O3 | Eu2O3 | SrCO3 | Ta2O5 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 12601,
+    "text": "<target> ZnGa2O4 <precursors> Ga2O3 | ZnO <type> solid-state <operations> calcin:450:2 <end>"
+  },
+  {
+    "id": 31842,
+    "text": "<target> Ti3FeBi4O15 <precursors> Bi2O3 | Fe2O3 | TiO2 <type> solid-state <operations> calcin:800:16 <end>"
+  },
+  {
+    "id": 13468,
+    "text": "<target> Nd0.1VBi0.9O4 <precursors> Bi2O3 | Nd2O3 | V2O5 <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 17400,
+    "text": "<target> Na2MnSiO4 <precursors> MnH6(CO)4 | NaH3(CO)2 | SiO2 <type> solid-state <operations> calcin:900:48 <end>"
+  },
+  {
+    "id": 30981,
+    "text": "<target> SrTi3.94W0.06Bi4O15 <precursors> Bi2O3 | SrCO3 | TiO2 | WO3 <type> solid-state <operations> calcin:900:3 <end>"
+  },
+  {
+    "id": 35671,
+    "text": "<target> NdScZr2O7 <precursors> Nd2O3 | Sc2O3 | ZrO2 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 15427,
+    "text": "<target> Ba0.98Ca0.02Zr0.06Ti0.94O3 <precursors> BaCO3 | CaCO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:1200:2 <end>"
+  },
+  {
+    "id": 21665,
+    "text": "<target> Na0.5Eu0.4TiBi0.5O3 <precursors> Bi2O3 | Eu2O3 | Na2CO3 | TiO2 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 30966,
+    "text": "<target> LiCoO2 <precursors> Co2O3 | Li2CO3 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 8401,
+    "text": "<target> SrTa0.4Nb1.6Bi2O9 <precursors> Bi2O3 | Nb2O5 | SrCO3 | Ta2O5 <type> solid-state <operations> calcin:850:3 <end>"
+  },
+  {
+    "id": 33944,
+    "text": "<target> Sr2CaCu2Bi2O8 <precursors> Bi2O3 | CaCO3 | CuO | SrO <type> solid-state <operations> calcin:830:12 <end>"
+  },
+  {
+    "id": 7169,
+    "text": "<target> Na0.02La0.66TiO3 <precursors> La2O3 | NaCO3 | TiO2 <type> solid-state <operations> calcin:1100:2 <end>"
+  },
+  {
+    "id": 15064,
+    "text": "<target> ZrNb2CoO8 <precursors> CoO | Nb2O5 | ZrO2 <type> solid-state <operations> calcin:1100:4 <end>"
+  },
+  {
+    "id": 35429,
+    "text": "<target> Ta0.998V0.002InO4 <precursors> In2O3 | Ta2O5 | V2O5 <type> solid-state <operations> calcin:1100:6 <end>"
+  },
+  {
+    "id": 7590,
+    "text": "<target> Lu2ScAl5O12 <precursors> Al2O3 | Lu2O3 | Sc2O3 <type> solid-state <operations> calcin:1500:20 <end>"
+  },
+  {
+    "id": 15715,
+    "text": "<target> LiBa3Ti5Sb3O21 <precursors> BaCO3 | Li2CO3 | Sb2O3 | TiO2 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 15731,
+    "text": "<target> LiEu0.5W0.5Mo1.5Bi0.5O8 <precursors> Bi(NO3)3 | Eu2O3 | Li2CO3 | MoO3 | WO3 <type> solid-state <operations> calcin:750:5 <end>"
+  },
+  {
+    "id": 24005,
+    "text": "<target> Ba0.13Sr0.57Ca0.3TiO3 <precursors> BaCO3 | CaCO3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1150:10 <end>"
+  },
+  {
+    "id": 36010,
+    "text": "<target> La0.5MnAg0.5O3 <precursors> Ag2O | La2O3 | MnO3 <type> solid-state <operations> calcin:900:48 <end>"
+  },
+  {
+    "id": 23927,
+    "text": "<target> W0.5Mo0.5Ag0.5Bi0.5O4 <precursors> Ag2CO3 | Bi2O3 | MoO3 | WO3 <type> solid-state <operations> calcin:500:4 <end>"
+  },
+  {
+    "id": 18247,
+    "text": "<target> Ba2Fe12Zn2O22 <precursors> BaCO3 | Fe2O3 | ZnO <type> solid-state <operations> calcin:1080:4 <end>"
+  },
+  {
+    "id": 14007,
+    "text": "<target> Li0.35Fe2.35Zn0.3O4 <precursors> Fe2O | Li2O | ZnO <type> solid-state <operations> calcin:800:6 <end>"
+  },
+  {
+    "id": 10123,
+    "text": "<target> Er1.8Y0.2Mo4O15 <precursors> Er2O3 | MoO3 | Y2O3 <type> solid-state <operations> calcin:600:24 <end>"
+  },
+  {
+    "id": 21268,
+    "text": "<target> LiFePO4 <precursors> Fe(CO2)2 | Li2CO3 | PH6NO4 <type> solid-state <operations> calcin:330:10 <end>"
+  },
+  {
+    "id": 18351,
+    "text": "<target> LiMn0.8Ni0.6O2 <precursors> Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 12882,
+    "text": "<target> Ba0.394Ca0.591Er0.015TiO3 <precursors> BaCO3 | CaCO3 | Er2O3 | TiO2 <type> solid-state <operations> calcin:950:4 <end>"
+  },
+  {
+    "id": 15932,
+    "text": "<target> Mg0.5Sm0.02Nd0.98Sn0.5O3 <precursors> MgO | Nd2O3 | Sm2O3 | SnO2 <type> solid-state <operations> calcin:1200:4 <end>"
+  },
+  {
+    "id": 20495,
+    "text": "<target> K0.11Na0.39Zr0.05Ti0.95Bi0.5O3 <precursors> Bi2O3 | K2CO3 | Na2CO3 | TiO2 | ZrO2 <type> solid-state <operations> calcin:850:2 <end>"
+  },
+  {
+    "id": 14364,
+    "text": "<target> Sr2V0.25MoFe0.75O6 <precursors> Fe2O3 | MoO3 | SrCO3 | V2O5 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 19518,
+    "text": "<target> Y1.99Bi0.01O3 <precursors> Bi2O3 | Y2O3 <type> solid-state <operations> calcin:1300:4 <end>"
+  },
+  {
+    "id": 35769,
+    "text": "<target> LiMn0.6Co0.4NiO2 <precursors> Co(HO)2 | Li2CO3 | MnCO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 15849,
+    "text": "<target> Ba0.6MgLa0.4O3 <precursors> BaCO3 | La2O3 | MgO <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 30419,
+    "text": "<target> Sr0.2La0.8Fe0.025Co0.975O3 <precursors> Co3O4 | Fe | La2O3 | SrCO3 <type> solid-state <operations> calcin:980:null <end>"
+  },
+  {
+    "id": 17191,
+    "text": "<target> Ca3Co4O9 <precursors> Ca(NO3)2 | Co(NO3)2 <type> solid-state <operations> calcin:800:2 <end>"
+  },
+  {
+    "id": 20018,
+    "text": "<target> Ba0.8Mg0.4La0.2Ga0.6O3 <precursors> BaCO3 | Ga2O3 | La2O3 | MgO <type> solid-state <operations> calcin:950:10 <end>"
+  },
+  {
+    "id": 9147,
+    "text": "<target> Na0.425Sm0.15Nb2Bi2.425O9 <precursors> Bi2O3 | Na2CO3 | Nb2O5 | Sm2O3 <type> solid-state <operations> calcin:900:4 <end>"
+  },
+  {
+    "id": 11661,
+    "text": "<target> Na0.6Co2O4 <precursors> Co3O4 | Na2CO3 <type> solid-state <operations> calcin:880:null <end>"
+  },
+  {
+    "id": 23157,
+    "text": "<target> NaBa3.97Ce0.03B3O9 <precursors> B(HO)3 | BaCO3 | CeO2 | Na2CO3 <type> solid-state <operations> calcin:950:8 <end>"
+  },
+  {
+    "id": 15474,
+    "text": "<target> Sm0.2Ce0.8O1.9 <precursors> Ce(NO3)3 | Sm2O3 <type> solid-state <operations> calcin:600:2 <end>"
+  },
+  {
+    "id": 20752,
+    "text": "<target> Zr0.07Ti0.93NiZnO4 <precursors> NiO | TiO2 | ZnO | ZrO2 <type> solid-state <operations> calcin:900:2 <end>"
+  },
+  {
+    "id": 7207,
+    "text": "<target> Sr2Ca0.75Ce0.25Cu2Bi2O8 <precursors> Bi2O3 | CaCO3 | CeO2 | CuO | SrCO3 <type> solid-state <operations> calcin:750:12 <end>"
+  },
+  {
+    "id": 14504,
+    "text": "<target> SrV2Co2O8 <precursors> Co(CO2)2 | SrCO3 | V2O5 <type> solid-state <operations> calcin:800:null <end>"
+  },
+  {
+    "id": 20582,
+    "text": "<target> Ce0.3Y2.7Fe5O12 <precursors> CeO2 | Fe2O3 | Y2O3 <type> solid-state <operations> calcin:1200:2 <end>"
+  },
+  {
+    "id": 14471,
+    "text": "<target> Ba0.33Ti0.33Fe0.97Ga0.03Bi0.704O3.99 <precursors> BaCO3 | Bi2O3 | Fe2O3 | Ga2O3 | TiO2 <type> solid-state <operations> calcin:700:2 <end>"
+  },
+  {
+    "id": 31878,
+    "text": "<target> Li4La0.15Ti4.85O12 <precursors> La(NO3)3 | Li2CO3 | TiO2 <type> solid-state <operations> calcin:850:24 <end>"
+  },
+  {
+    "id": 20636,
+    "text": "<target> Ba2YB2O6Cl <precursors> B(HO)3 | BaCO3 | BaCl2 | Y2O3 <type> solid-state <operations> calcin:900:6 <end>"
+  },
+  {
+    "id": 13867,
+    "text": "<target> Li3Ba2La1.8Y1.2Mo8O32 <precursors> BaCO3 | La2O3 | Li2CO3 | MoO3 | Y2O3 <type> solid-state <operations> calcin:600:6 <end>"
+  },
+  {
+    "id": 11212,
+    "text": "<target> LaNb0.97Al0.03O4 <precursors> Al2O3 | La2O3 | Nb2O5 <type> solid-state <operations> calcin:700:1 <end>"
+  },
+  {
+    "id": 30287,
+    "text": "<target> Sr2W0.5CuTe0.5O6 <precursors> CuO | SrCO3 | TeO2 | WO3 <type> solid-state <operations> calcin:900:12 <end>"
+  },
+  {
+    "id": 21682,
+    "text": "<target> Gd2.8Eu0.2TaO7 <precursors> Eu2O3 | Gd2O3 | Ta2O5 <type> solid-state <operations> calcin:1400:6 <end>"
+  },
+  {
+    "id": 14116,
+    "text": "<target> CeTiTaO6 <precursors> CeO2 | Ta2O5 | TiO2 <type> solid-state <operations> calcin:1300:5 <end>"
+  },
+  {
+    "id": 31367,
+    "text": "<target> Na0.9CoO2 <precursors> Co3O4 | Na2Co3 <type> solid-state <operations> calcin:850:null <end>"
+  },
+  {
+    "id": 35222,
+    "text": "<target> LiNi0.2O2 <precursors> Li2CO3 | Ni(HO)2 <type> solid-state <operations> calcin:900:10 <end>"
+  },
+  {
+    "id": 31047,
+    "text": "<target> Mg0.067Zr0.38Ti0.42Nb0.133PbO3 <precursors> MgO | Nb2O5 | PbO | TiO2 | ZrO2 <type> solid-state <operations> calcin:1000:4 <end>"
+  },
+  {
+    "id": 9289,
+    "text": "<target> Sr2Ca2Cu3Bi2O10 <precursors> Bi2O3 | CaCO3 | CuO | SrCO3 <type> solid-state <operations> calcin:820:null <end>"
+  },
+  {
+    "id": 12147,
+    "text": "<target> SrNd4Ti5O17 <precursors> Nd2O3 | SrCO3 | TiO2 <type> solid-state <operations> calcin:1350:6 <end>"
+  },
+  {
+    "id": 12011,
+    "text": "<target> Y0.002Al1.998O3 <precursors> Al2O3 | Y(NO3)3 <type> solid-state <operations> calcin:1200:3 <end>"
+  },
+  {
+    "id": 12291,
+    "text": "<target> La9NiO <precursors> La(NO3)3 | Ni(NO3)2 <type> solid-state <operations> calcin:800:2 <end>"
+  },
+  {
+    "id": 34681,
+    "text": "<target> Li2SrSiO4 <precursors> Li2CO3 | SiO2 | SrCO3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 19132,
+    "text": "<target> La5Re3NiO16 <precursors> La2O3 | NiO | ReO3 <type> solid-state <operations> calcin:900:null <end>"
+  },
+  {
+    "id": 34957,
+    "text": "<target> Nd0.031La0.019NbBi0.95O4 <precursors> Bi2O3 | La2O3 | Nb2O5 | Nd2O3 <type> solid-state <operations> calcin:800:3 <end>"
+  },
+  {
+    "id": 14203,
+    "text": "<target> MgTi0.97Sn0.03O3 <precursors> MgO | SnO2 | TiO2 <type> solid-state <operations> calcin:1150:8 <end>"
+  },
+  {
+    "id": 11288,
+    "text": "<target> Gd1.7TaGaO7 <precursors> Ga2O3 | Gd2O3 | Ta2O5 <type> solid-state <operations> calcin:1500:6 <end>"
+  },
+  {
+    "id": 19709,
+    "text": "<target> Ca2.925Eu0.075P2O8 <precursors> CaCO3 | Eu2O3 | PH9(NO2)2 <type> solid-state <operations> calcin:1120:6 <end>"
+  }
+]

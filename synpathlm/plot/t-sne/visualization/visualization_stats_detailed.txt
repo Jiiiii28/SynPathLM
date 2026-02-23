@@ -1,0 +1,34 @@
+t-SNE Visualization - Detailed Statistics
+==================================================
+
+Total Tokens: 118
+
+Main Categories:
+  element: 87
+  number: 10
+  operation: 5
+  other: 1
+  punctuation: 7
+  reaction_type: 3
+  special: 5
+
+Element Groups:
+  actinide: 9
+  alkali_metal: 5
+  alkaline_earth: 5
+  lanthanide: 15
+  metalloid: 6
+  nonmetal: 11
+  post_transition: 7
+  transition_metal: 29
+
+Color Mapping:
+  alkali_metal: #1f77b4
+  alkaline_earth: #aec7e8
+  transition_metal: #ff7f0e
+  post_transition: #ffbb78
+  metalloid: #2ca02c
+  nonmetal: #98df8a
+  lanthanide: #d62728
+  actinide: #ff9896
+  number: #06D6A0

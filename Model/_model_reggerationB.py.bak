@@ -1,0 +1,299 @@
+"""
+Adapted from:
+https://github.com/karpathy/nanoGPT/blob/eba36e84649f3c6d840a93092cb779a260544d08/model.py
+"""
+import math
+from dataclasses import dataclass
+
+import torch
+from torch import Tensor
+import torch.nn as nn
+from torch.nn import functional as F
+
+
+@dataclass
+class GPTConfig:
+    block_size: int = 256
+    vocab_size: int = 138
+    n_layer: int = 6
+    n_head: int = 6
+    # n_emd - n_emd2 - 64 - 1
+    n_embd: int = 384
+    reg_hidden: int = 256
+    dropout: float = 0.1
+    bias: bool = True
+    
+
+
+class LayerNorm(nn.Module):
+    def __init__(self, ndim: int, bias: bool):
+        super().__init__()
+        self.weight = nn.Parameter(torch.ones(ndim))
+        self.bias = nn.Parameter(torch.zeros(ndim)) if bias else None
+
+    def forward(self, input: Tensor) -> Tensor:
+        return F.layer_norm(input, self.weight.shape, self.weight, self.bias, 1e-5)
+
+
+class CausalSelfAttention(nn.Module):
+    def __init__(self, config: GPTConfig):
+        super().__init__()
+        assert config.n_embd % config.n_head == 0
+        self.c_attn = nn.Linear(config.n_embd, 3 * config.n_embd, bias=config.bias)
+        self.c_proj = nn.Linear(config.n_embd, config.n_embd, bias=config.bias)
+        self.attn_dropout = nn.Dropout(config.dropout)
+        self.resid_dropout = nn.Dropout(config.dropout)
+        self.n_head = config.n_head
+        self.n_embd = config.n_embd
+        self.dropout = config.dropout
+        self.flash = hasattr(torch.nn.functional, "scaled_dot_product_attention")
+        if not self.flash:
+            print("警告: 使用慢速注意力。Flash Attention需要PyTorch >= 2.0")
+            self.register_buffer("bias", torch.tril(torch.ones(config.block_size, config.block_size))
+                                        .view(1, 1, config.block_size, config.block_size))
+
+    def forward(self, x: Tensor) -> Tensor:
+        B, T, C = x.size()
+        q, k, v = self.c_attn(x).split(self.n_embd, dim=2)
+        k = k.view(B, T, self.n_head, C // self.n_head).transpose(1, 2)
+        q = q.view(B, T, self.n_head, C // self.n_head).transpose(1, 2)
+        v = v.view(B, T, self.n_head, C // self.n_head).transpose(1, 2)
+
+        if self.flash:
+            y = torch.nn.functional.scaled_dot_product_attention(q, k, v, attn_mask=None, dropout_p=self.dropout, is_causal=True)
+        else:
+            att = (q @ k.transpose(-2, -1)) * (1.0 / math.sqrt(k.size(-1)))
+            att = att.masked_fill(self.bias[:,:,:T,:T] == 0, float("-inf"))
+            att = F.softmax(att, dim=-1)
+            att = self.attn_dropout(att)
+            y = att @ v
+        y = y.transpose(1, 2).contiguous().view(B, T, C)
+        y = self.resid_dropout(self.c_proj(y))
+        return y
+
+
+def gelu(x: Tensor) -> Tensor:
+    return 0.5 * x * (1.0 + torch.tanh(math.sqrt(2.0 / math.pi) * (x + 0.044715 * torch.pow(x, 3.0))))
+
+
+class MLP(nn.Module):
+    def __init__(self, config: GPTConfig):
+        super().__init__()
+        self.c_fc = nn.Linear(config.n_embd, 4 * config.n_embd, bias=config.bias)
+        self.c_proj = nn.Linear(4 * config.n_embd, config.n_embd, bias=config.bias)
+        self.dropout = nn.Dropout(config.dropout)
+
+    def forward(self, x: Tensor) -> Tensor:
+        x = self.c_fc(x)
+        x = gelu(x)
+        x = self.c_proj(x)
+        x = self.dropout(x)
+        return x
+
+
+class Block(nn.Module):
+    def __init__(self, config: GPTConfig):
+        super().__init__()
+        self.ln_1 = LayerNorm(config.n_embd, bias=config.bias)
+        self.attn = CausalSelfAttention(config)
+        self.ln_2 = LayerNorm(config.n_embd, bias=config.bias)
+        self.mlp = MLP(config)
+
+    def forward(self, x: Tensor) -> Tensor:
+        x = x + self.attn(self.ln_1(x))
+        x = x + self.mlp(self.ln_2(x))
+        return x
+
+
+class GPT(nn.Module):
+    def __init__(self, config: GPTConfig):
+        super().__init__()
+        assert config.vocab_size is not None
+        assert config.block_size is not None
+        self.config = config
+
+        # Transformer编码器部分保持不变
+        self.transformer = nn.ModuleDict(dict(
+            wte=nn.Embedding(config.vocab_size, config.n_embd),
+            wpe=nn.Embedding(config.block_size, config.n_embd),
+            drop=nn.Dropout(config.dropout),
+            h=nn.ModuleList([Block(config) for _ in range(config.n_layer)]),
+            ln_f=LayerNorm(config.n_embd, bias=config.bias),
+        ))
+        
+        # 初始
+        # 移除语言模型头，添加回归头
+        self.reg_head = nn.Sequential(
+            nn.Linear(config.n_embd, config.reg_hidden),
+            nn.LayerNorm(config.reg_hidden),  # 添加层归一化
+            nn.ReLU(),
+            nn.Dropout(config.dropout),
+
+            nn.Linear(config.reg_hidden, 64),  # 默认64
+            nn.LayerNorm(64),   # 添加层归一化
+            nn.ReLU(),
+            nn.Dropout(config.dropout),
+            
+            nn.Linear(64, 1)  # 输出一个标量值（温度）
+        )
+
+        # 混合
+        # self.reg_head = nn.Sequential(
+        #     nn.Linear(config.n_embd, config.reg_hidden),
+        #     nn.LayerNorm(config.reg_hidden),
+        #     nn.GELU(),  # 第一层使用GELU
+        #     nn.Dropout(config.dropout),
+
+        #     nn.Linear(config.reg_hidden, 64),
+        #     nn.LayerNorm(64),
+        #     nn.SiLU(),  # 第二层使用SiLU
+        #     nn.Dropout(config.dropout),
+            
+        #     nn.Linear(64, 1)
+        # )
+
+        # 自适应激活函数
+        # class AdaptiveActivation(nn.Module):
+        #     def __init__(self, features):
+        #         super().__init__()
+        #         self.alpha = nn.Parameter(torch.ones(features))
+                
+        #     def forward(self, x):
+        #         return self.alpha * F.gelu(x)
+
+        # self.reg_head = nn.Sequential(
+        #     nn.Linear(config.n_embd, config.reg_hidden),
+        #     nn.LayerNorm(config.reg_hidden),
+        #     AdaptiveActivation(config.reg_hidden),  # 自适应GELU
+        #     nn.Dropout(config.dropout),
+
+        #     nn.Linear(config.reg_hidden, 64),
+        #     nn.LayerNorm(64),
+        #     AdaptiveActivation(64),  # 自适应GELU
+        #     nn.Dropout(config.dropout),
+            
+        #     nn.Linear(64, 1)
+        # )
+     
+        
+        # 初始化所有参数
+        self.apply(self._init_weights)
+        
+        # 对残差投影应用特殊的缩放初始化
+        for pn, p in self.named_parameters():
+            if pn.endswith("c_proj.weight"):
+                torch.nn.init.normal_(p, mean=0.0, std=0.02/math.sqrt(2 * config.n_layer))
+
+        # 打印模型参数总数（单位：百万）
+        print("参数数量: %.2fM" % (self.get_num_params()/1e6,))
+
+    def get_num_params(self, non_embedding: bool = True) -> int:
+        n_params = sum(p.numel() for p in self.parameters())
+        if non_embedding:
+            n_params -= self.transformer.wpe.weight.numel()
+        return n_params
+
+    def _init_weights(self, module):
+        if isinstance(module, nn.Linear):
+            torch.nn.init.normal_(module.weight, mean=0.0, std=0.02)
+            if module.bias is not None:
+                torch.nn.init.zeros_(module.bias)
+        elif isinstance(module, nn.Embedding):
+            torch.nn.init.normal_(module.weight, mean=0.0, std=0.02)
+
+    def forward(self, idx, targets=None):
+        device = idx.device
+        b, t = idx.size()
+        assert t <= self.config.block_size, f"无法前向传播长度为{t}的序列，块大小仅为{self.config.block_size}"
+        
+        pos = torch.arange(0, t, dtype=torch.long, device=device).unsqueeze(0)
+
+        # 前向传播GPT编码器
+        tok_emb = self.transformer.wte(idx)
+        pos_emb = self.transformer.wpe(pos)
+        x = self.transformer.drop(tok_emb + pos_emb)
+        for block in self.transformer.h:
+            x = block(x)
+        x = self.transformer.ln_f(x) # 最终层归一化
+        
+        # 使用平均池化获取序列表示
+        sequence_representation = x.mean(dim=1)
+        
+        # 回归预测
+        prediction = self.reg_head(sequence_representation).squeeze(-1)
+        
+        # 计算损失
+        loss = None
+        if targets is not None:
+            # 原版
+            loss = F.mse_loss(prediction, targets)
+
+            # # Huber
+            # loss = F.huber_loss(prediction, targets, delta=1.0)
+
+            # 组合损失函数：MSE + MAE + Huber
+            # mse_loss = F.mse_loss(prediction, targets)
+            # mae_loss = F.l1_loss(prediction, targets)
+            # huber_loss = F.huber_loss(prediction, targets, delta=1.0)
+            # # 加权组合：主要使用MSE，少量MAE和Huber
+            # loss = 0.6 * mse_loss + 0.2 * mae_loss + 0.2
+        
+        return prediction, loss
+
+    def crop_block_size(self, block_size: int):
+        assert block_size <= self.config.block_size
+        self.config.block_size = block_size
+        self.transformer.wpe.weight = nn.Parameter(self.transformer.wpe.weight[:block_size])
+        for block in self.transformer.h:
+            if hasattr(block.attn, 'bias'):
+                block.attn.bias = block.attn.bias[:,:,:block_size,:block_size]
+
+    def configure_optimizers(self, weight_decay, learning_rate, betas):
+        decay = set()
+        no_decay = set()
+        whitelist_weight_modules = (torch.nn.Linear, )
+        blacklist_weight_modules = (torch.nn.LayerNorm, LayerNorm, torch.nn.Embedding)
+        for mn, m in self.named_modules():
+            for pn, p in m.named_parameters():
+                fpn = "%s.%s" % (mn, pn) if mn else pn
+                if pn.endswith("bias"):
+                    no_decay.add(fpn)
+                elif pn.endswith("weight") and isinstance(m, whitelist_weight_modules):
+                    decay.add(fpn)
+                elif pn.endswith("weight") and isinstance(m, blacklist_weight_modules):
+                    no_decay.add(fpn)
+
+        param_dict = {pn: p for pn, p in self.named_parameters()}
+        inter_params = decay & no_decay
+        union_params = decay | no_decay
+        assert len(inter_params) == 0, "参数 %s 同时出现在decay/no_decay集合中！" % (str(inter_params), )
+        assert len(param_dict.keys() - union_params) == 0, "参数 %s 没有被分离到decay/no_decay集合中的任何一个！" \
+                                                    % (str(param_dict.keys() - union_params), )
+
+        optim_groups = [
+            {"params": [param_dict[pn] for pn in sorted(list(decay))], "weight_decay": weight_decay},
+            {"params": [param_dict[pn] for pn in sorted(list(no_decay))], "weight_decay": 0.0},
+        ]
+
+        optimizer = torch.optim.AdamW(optim_groups, lr=learning_rate, betas=betas)
+        return optimizer
+
+    def estimate_mfu(self, fwdbwd_per_iter, dt):
+        """ 以A100 bfloat16峰值FLOPS为单位估计模型浮点运算利用率(MFU) """
+        # 首先估计我们每次迭代所做的浮点运算数量。
+        # 参见PaLM论文附录B作为参考: https://arxiv.org/abs/2204.02311
+        N = self.get_num_params()
+        cfg = self.config
+        L, H, Q, T = cfg.n_layer, cfg.n_head, cfg.n_embd//cfg.n_head, cfg.block_size
+        flops_per_token = 6*N + 12*L*H*Q*T
+        flops_per_fwdbwd = flops_per_token * T
+        flops_per_iter = flops_per_fwdbwd * fwdbwd_per_iter
+        # 将我们的浮点运算吞吐量表示为A100 bfloat16峰值浮点运算的比率
+        flops_achieved = flops_per_iter * (1.0/dt)  # 每秒
+        flops_promised = 312e12  # A100 GPU bfloat16峰值浮点运算为312 TFLOPS
+        mfu = flops_achieved / flops_promised
+        return mfu
+
+
+
+ 
