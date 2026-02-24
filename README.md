@@ -40,9 +40,12 @@ pip install -r requirements.txt
 If PyTorch 2.0.1 is not already present in your environment, please install the appropriate version following the instructions on the [PyTorch official website](https://pytorch.org/get-started/locally/).
 
 ## Data Acquisition
+The full datasets used in the paper are available online. Data must be downloaded to an appropriate data folder before and preprocessed before any of the notebooks can be run. The data used in this work is from the following papers:
 
-- The original solid-state reaction and sol-gel reaction datasets can be obtained from [CederGroupHub/text-mined-synthesis_public](https://github.com/CederGroupHub/text-mined-synthesis_public)
-- The original solution-based synthesis dataset can be obtained from [CederGroupHub/text-mined-synthesis_public](https://github.com/CederGroupHub/text-mined-synthesis_public)
+- Kononova, O., Huo, H., He, T., Rong Z., Botari, T., Sun, W., Tshitoyan, V. and Ceder, G. Text-mined dataset of inorganic materials synthesis recipes. Sci Data 6, 203 (2019). (https://doi.org/10.1038/s41597-019-0224-1)
+Github link to dataset: (https://github.com/CederGroupHub/text-mined-synthesis_public)
+- Wang, Z., Kononova, O., Cruse, K., He, T., Huo, H., Fei, Y., Zeng, Y., Sun, Y., Cai, Z., Sun, W. and Ceder, G. Dataset of solution-based inorganic materials synthesis procedures extracted from the scientific literature. Sci Data 9, 231 (2022). (https://doi.org/10.1038/s41597-022-01317-2)
+Github link to dataset: (https://github.com/CederGroupHub/text-mined-solution-synthesis_public)
 
 ## Model Training
 
