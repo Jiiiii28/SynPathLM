@@ -1,10 +1,10 @@
 # SynPathLM
 
-SynPathLM is a Transformer-based large language model for end-to-end prediction of inorganic material synthesis pathways. The model can accomplish the following tasks based on the chemical formula of the target material (optionally combined with precursor information):
+SynPathLM is a Transformer-based language model for end-to-end prediction of inorganic material synthesis pathways. The model can accomplish the following tasks based on the chemical formula of the target material (optionally combined with precursor information):
 
-- **Precursor Recommendation**: Predict the precursor combination (including chemical formulas and stoichiometries) required to synthesize the target material.
+- **Precursor Recommendation**: Predict the precursor combination required to synthesize the target material.
 - **Reaction Type Classification**: Distinguish between three typical synthesis routes: solid-state synthesis, sol-gel synthesis, and solution-based synthesis.
-- **Synthesis Condition Prediction**: Predict the temperatures of key heat treatment steps (calcination and sintering) in solid-state reactions.
+- **Synthesis Condition Prediction**: Predict the temperatures of key heat treatment steps.
 
 This repository contains the complete code for training, evaluating, and using SynPathLM, enabling the reproduction of all experiments in the paper *Predicting Inorganic Material Synthesis Pathways based on Language Models*. The model definition, training, and inference code are adapted from implementations of [nanoGPT](https://github.com/karpathy/nanoGPT) and [CrystaLLM](https://github.com/lantunes/CrystaLLM).
 
